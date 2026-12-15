@@ -67,6 +67,23 @@
       <p><a href="gallery/04-yellow-vs-white-sakuga-30s.md">查看海报、首帧与提示词 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/05-elf-knight-forest-30s.md">
+        <img src="assets/gallery/05-elf-knight-forest-cover.jpg" alt="05 白衣精灵骑士与活体森林" width="100%" />
+      </a>
+      <p>
+        <strong>05 · 白衣精灵骑士与活体森林</strong><br />
+        <sub>作者 <a href="https://x.com/imhealmachine">@imhealmachine</a> · 30s · 奇幻动作短片</sub>
+      </p>
+      <p>前 5 秒静动三连钩子，活体环境反派与快切转悬疑慢推。</p>
+      <p><a href="gallery/05-elf-knight-forest-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/imhealmachine/status/2132610163685347562">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <p><br /><br /><strong>持续收录中……</strong></p>
+      <p>欢迎提交新的 Kling 4.5 优质作品与实测提示词，持续沉淀可复用画廊资产。</p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -126,7 +143,8 @@ feis-kling45-preview-prompt/
 │   ├── 01-skyebrows-sakuga-fight.md             # 社区精选：@Skyebrows 45s 剧场版格斗 30 动作链
 │   ├── 02-tennis-girl-45s.md                    # 原创实测：45s 二维手绘网球女孩对决（含海报与真首帧）
 │   ├── 03-red-vs-gold-sakuga-30s.md             # 原创实测：30s《红与白的终焉战线》1080p 贴身近景格斗
-│   └── 04-yellow-vs-white-sakuga-30s.md         # 原创实测：30s《最果ての騒乱ラプソディ》24 步瞬移格斗
+│   ├── 04-yellow-vs-white-sakuga-30s.md         # 原创实测：30s《最果ての騒乱ラプソディ》24 步瞬移格斗
+│   └── 05-elf-knight-forest-30s.md              # 社区精选：@imhealmachine 30s 精灵骑士与活体森林奇幻动作
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
