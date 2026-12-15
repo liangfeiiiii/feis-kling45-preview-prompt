@@ -92,6 +92,26 @@ Kling 4.5 Preview 把单次视频生成推到了 **45 秒连续直出**、**约 
 
 ---
 
+## 端到端创作工作流
+
+为了避免拿 45 秒 1080p 盲抽浪费算力，同时防止首帧与提示词左右手打架或大远景冻成静帧，本技能固化了 4 步闭环生产流程：先对照首帧实图核对左右手持物、肤色、人群密度与第 0 秒构图，再套用 4 段式高信噪比结构出词，接着用 480p Draft 草稿模式低成本验证节奏与卡点（有静帧或糊脸即局部修词重跑），最后回传满意的 `draftId` 一键升频渲染 1080p 成片。
+
+<p align="center">
+  <img src="assets/diagrams/workflow-draft-to-1080p.svg" alt="Kling 4.5 Preview 端到端创作工作流" width="100%" />
+</p>
+
+---
+
+## 四段式提示词架构与控时红线
+
+Kling 4.5 Preview 支持约 16,000 tokens 的超长脚本，但信息信噪比和单镜控时决定成片上限。整篇提示词按「首帧素材绑定 → 全局设定与空间约束 → 时间轴分镜/动作链 → 全局声音与硬性开关」四段展开，正文彻底清空否定词，并按镜头类型动态分配时长（建立与大远景镜压在 `1.0–1.8s` 防静帧，核心动作给足 `2.0–3.5s` 或按 `1.5s/步` 写短爆句因果链，贴脸子弹时间严控 `1.0–1.5s`）。
+
+<p align="center">
+  <img src="assets/diagrams/prompt-architecture.svg" alt="四段式高信噪比提示词架构与控时红线" width="100%" />
+</p>
+
+---
+
 ## 仓库目录结构
 
 ```text
@@ -100,7 +120,8 @@ feis-kling45-preview-prompt/
 ├── README.md                                    # 项目说明与快速上手指南
 ├── LICENSE                                      # MIT 许可证
 ├── assets/
-│   └── gallery/                                 # 优秀作品画廊视频首帧封面图
+│   ├── diagrams/                                # README 流程与架构纯代码 SVG 矢量图
+│   └── gallery/                                 # 优秀作品画廊海报封面与视频真首帧
 ├── gallery/
 │   ├── 01-skyebrows-sakuga-fight.md             # 社区精选：@Skyebrows 45s 剧场版格斗 30 动作链
 │   ├── 02-tennis-girl-45s.md                    # 原创实测：45s 二维手绘网球女孩对决（含海报与真首帧）
