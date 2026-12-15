@@ -43,6 +43,25 @@
       <a href="gallery/02-tennis-girl-45s.md">查看海报、真首帧与完整 45 秒提示词 ↗</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="gallery/03-red-vs-gold-sakuga-30s.md">
+        <img src="assets/gallery/03-red-vs-gold-cover.jpg" alt="03 红与白的终焉战线 30秒剧场版近景格斗" width="100%" />
+      </a>
+      <br />
+      <strong>03 · 《红与白的终焉战线》30 秒双女主贴身近景格斗（1080p 实测）</strong>
+      <br />
+      <sub>1888×1072 全高清实测 · 19 步短爆句 · 1.2s 贴脸子弹时间与碎玻璃雨定格</sub>
+      <br />
+      <a href="gallery/03-red-vs-gold-sakuga-30s.md">查看海报、真首帧与完整 30 秒提示词 ↗</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br /><br />
+      <strong>持续收录中……</strong>
+      <br /><br />
+      <sub>欢迎丢来新的实测成片或 X 优质案例，持续沉淀为可复用的 Kling 4.5 提示词资产库。</sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -79,7 +98,8 @@ feis-kling45-preview-prompt/
 │   └── gallery/                                 # 优秀作品画廊视频首帧封面图
 ├── gallery/
 │   ├── 01-skyebrows-sakuga-fight.md             # 社区精选：@Skyebrows 45s 剧场版格斗 30 动作链
-│   └── 02-tennis-girl-45s.md                    # 原创实测：45s 二维手绘网球女孩对决（含海报与真首帧）
+│   ├── 02-tennis-girl-45s.md                    # 原创实测：45s 二维手绘网球女孩对决（含海报与真首帧）
+│   └── 03-red-vs-gold-sakuga-30s.md             # 原创实测：30s《红与白的终焉战线》1080p 贴身近景格斗
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
