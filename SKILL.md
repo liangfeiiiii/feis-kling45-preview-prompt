@@ -7,7 +7,7 @@ description: 非叔 Kling 4.5 Preview（可灵 4.5 Preview）长视频与首尾�
 
 将用户的白话创意、单首帧/首尾帧参考图或粗糙的长脚本，转化为可直接丢进 **Kling 4.5 Preview** 跑出高连贯性、音画同步、镜头不跳轴成片的高信噪比提示词。
 
-深度查阅模型底层能力、15 项质量检查清单与排错方案时，读取 `references/model-architecture-and-guide.md`；查阅去否定词正向替代词表、运镜词典与原生音频语法时，读取 `references/camera-motion-audio-vocab.md`；查阅官方与社区资料出处时，读取 `references/sources-and-references.md`；查看单首帧 45 秒动画、叙事短片与产品广告完整案例时，读取 `examples/` 目录下的独立范例文件。
+深度查阅模型底层能力、15 项质量检查清单与排错方案时，读取 `references/model-architecture-and-guide.md`；查阅去否定词正向替代词表、运镜词典与原生音频语法时，读取 `references/camera-motion-audio-vocab.md`；查阅完整资料出处时，读取 `references/sources-and-references.md`；查看单首帧 45 秒动画、叙事短片与产品广告完整案例时，读取 `examples/` 目录下的独立范例文件。本技能核心技术规格与提示词框架提炼自 [Kling 4.5 Preview 官方发布公告](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access)、[Runware Kling 4.5 Preview 提示词指南](https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting) 与 [fal.ai Kling v4.5 Preview 文档](https://fal.ai/models/kling/v4.5-preview/image-to-video)，并结合真机 480p Draft 实测校准。
 
 ---
 

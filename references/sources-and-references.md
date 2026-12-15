@@ -4,17 +4,19 @@
 
 ---
 
-## 一、官方发布与平台接入文档（核心技术事实来源）
+## 一、官方发布与平台接入文档（核心技术事实直达链接）
 
-1. **Kling AI 官方平台与发布公告**
-   - 平台入口：`https://app.klingai.com` / `https://kling.ai`
+1. **Kling AI 官方发布公告（Kling 4.5 Preview 上线博客）**
+   - 直达链接：[https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access)
+   - 官网入口：[https://kling.ai/](https://kling.ai/)
    - 核实内容：Kling 4.5 Preview 全球订阅上线、单次最高 45 秒连续视频生成、最高约 16,000 tokens 复杂提示词理解、480p Draft Mode 草稿模式与 1080p 渲染工作流、原生多语种音频与口型同步、API Precision Mode、MCP 与 CLI 生态支持。
-2. **Runware 官方模型文档（`klingai:kling-video@4.5-preview`）**
-   - 来源平台：`https://runware.ai`（Kling 4.5 Preview 接入与提示词指南页）
+2. **Runware 官方合作文档 · Kling 4.5 Preview 提示词指南（Prompting Guide）**
+   - 提示词指南直达：[https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting](https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting)
+   - 模型总览指南：[https://runware.ai/docs/models/klingai-video-4-5-preview/guides](https://runware.ai/docs/models/klingai-video-4-5-preview/guides)
    - 核实内容：3–45 秒时长区间、文生视频与图生视频（单首帧 / 单尾帧 / 首尾帧桥接）输入形态、`draftId` 从 480p 草稿无损升频至 1080p 的生产流程、时间戳分镜写法（`0–3 s: ... 3–7 s: ...`）与内嵌原生音频示例。
-3. **API 平台技术规格文档（fal.ai / Krea / APIModels）**
-   - 来源平台：`https://fal.ai`、`https://krea.ai`、`https://apimodels.app`
-   - 核实内容：提示词字符上限（英文约 26,000–52,000 字符，非英文/中文约 11,000–22,000 字符）、480p Draft 与 1080p 计费阶梯参考、原生音频与多镜头运镜控制能力说明。
+3. **fal.ai 官方模型与参数文档（Kling v4.5 Preview Image-to-Video）**
+   - 直达链接：[https://fal.ai/models/kling/v4.5-preview/image-to-video](https://fal.ai/models/kling/v4.5-preview/image-to-video)
+   - 核实内容：图生视频接口字段、提示词字符上限规格、480p Draft 与 1080p 参数及原生音频开关说明。
 
 ---
 

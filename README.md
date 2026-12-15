@@ -73,9 +73,10 @@ git clone https://github.com/liangfeiiiii/feis-kling45-preview-prompt.git ~/.gem
 
 本技能明确区分官方技术规格与社区实战经验，完整溯源清单见 [references/sources-and-references.md](references/sources-and-references.md)：
 
-1. **Kling AI 官方平台与发布公告**（`app.klingai.com` / `kling.ai`）：45 秒单次直出、约 16,000 tokens 理解、480p Draft Mode 与 1080p 渲染、原生多语种音频与口型同步。
-2. **Runware / fal.ai / Krea 官方接入文档**（`klingai:kling-video@4.5-preview`）：输入模式、字符上限、`draftId` 升频流程与时间戳分镜示例。
-3. **Kling 4.5 官方提示词结构与创作者社区实测清单**：正向描述原则、参考图职责绑定、对白停顿控制与 15 项长视频分镜质检维度。
+1. **[Kling 4.5 Preview 官方发布公告](https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access)**（`kling.ai`）：45 秒单次直出、约 16,000 tokens 理解、480p Draft Mode 与 1080p 渲染、原生多语种音频与口型同步。
+2. **[Runware · Kling 4.5 Preview 提示词指南](https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting)** & **[模型总览](https://runware.ai/docs/models/klingai-video-4-5-preview/guides)**：3–45 秒时长、首尾帧输入、`draftId` 升频流程与时间戳分镜写法。
+3. **[fal.ai · Kling v4.5 Preview 图生视频文档](https://fal.ai/models/kling/v4.5-preview/image-to-video)**：API 参数规格、提示词上限与原生音频开关。
+4. **日文/中文创作者社区实测规范与 480p 真机测试**：正向视觉替代、参考图职责绑定、15 项质检维度以及按镜头类型控时防静帧规则。
 
 ---
 
