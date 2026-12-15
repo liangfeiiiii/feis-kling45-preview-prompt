@@ -185,4 +185,6 @@ git clone https://github.com/liangfeiiiii/feis-kling45-preview-prompt.git ~/.gem
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE) 开源。
+本项目基于 [MIT License](LICENSE) 开源，允许自由使用、修改和分发（包括商业用途），前提是保留原始版权声明与许可声明。完整条款请参阅 [LICENSE](LICENSE) 文件。
+
+Copyright © 2026 FS Design
