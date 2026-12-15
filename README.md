@@ -56,10 +56,15 @@
       <a href="gallery/03-red-vs-gold-sakuga-30s.md">查看海报、真首帧与完整 30 秒提示词 ↗</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <br /><br />
-      <strong>持续收录中……</strong>
-      <br /><br />
-      <sub>欢迎丢来新的实测成片或 X 优质案例，持续沉淀为可复用的 Kling 4.5 提示词资产库。</sub>
+      <a href="gallery/04-yellow-vs-white-sakuga-30s.md">
+        <img src="assets/gallery/04-yellow-vs-white-cover.jpg" alt="04 最果ての騒乱ラプソディ 30秒超高速瞬移格斗" width="100%" />
+      </a>
+      <br />
+      <strong>04 · 《最果ての騒乱ラプソディ》30 秒双女主超高速瞬移格斗（原创实测）</strong>
+      <br />
+      <sub>24 步短爆句因果链 · 高频折线瞬移 · 1 秒子弹时间与三柱连断塌顶</sub>
+      <br />
+      <a href="gallery/04-yellow-vs-white-sakuga-30s.md">查看海报、真首帧与完整 30 秒提示词 ↗</a>
     </td>
   </tr>
 </table>
@@ -99,7 +104,8 @@ feis-kling45-preview-prompt/
 ├── gallery/
 │   ├── 01-skyebrows-sakuga-fight.md             # 社区精选：@Skyebrows 45s 剧场版格斗 30 动作链
 │   ├── 02-tennis-girl-45s.md                    # 原创实测：45s 二维手绘网球女孩对决（含海报与真首帧）
-│   └── 03-red-vs-gold-sakuga-30s.md             # 原创实测：30s《红与白的终焉战线》1080p 贴身近景格斗
+│   ├── 03-red-vs-gold-sakuga-30s.md             # 原创实测：30s《红与白的终焉战线》1080p 贴身近景格斗
+│   └── 04-yellow-vs-white-sakuga-30s.md         # 原创实测：30s《最果ての騒乱ラプソディ》24 步瞬移格斗
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
