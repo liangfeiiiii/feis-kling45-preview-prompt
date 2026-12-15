@@ -36,9 +36,9 @@
         <img src="assets/gallery/02-tennis-girl-cover.jpg" alt="02 45秒二维手绘网球女孩对决" width="100%" />
       </a>
       <br />
-      <strong>02 · 45 秒二维手绘网球女孩对决（原创实测）</strong>
+      <strong>02 · 45 秒二维手绘网球女孩对决</strong>
       <br />
-      <sub>单首帧 480p 实测通过 · 3 锚点多角色零漂移 · 撞网急停反差喜剧</sub>
+      <sub>作者 <strong>非叔的AIGC</strong> · 单首帧 480p 实测通过 · 3 锚点多角色零漂移 · 撞网急停反差喜剧</sub>
       <br />
       <a href="gallery/02-tennis-girl-45s.md">查看海报、真首帧与完整 45 秒提示词 ↗</a>
     </td>
@@ -49,9 +49,9 @@
         <img src="assets/gallery/03-red-vs-gold-cover.jpg" alt="03 红与白的终焉战线 30秒剧场版近景格斗" width="100%" />
       </a>
       <br />
-      <strong>03 · 《红与白的终焉战线》30 秒双女主贴身近景格斗（1080p 实测）</strong>
+      <strong>03 · 《红与白的终焉战线》30 秒双女主贴身近景格斗</strong>
       <br />
-      <sub>1888×1072 全高清实测 · 19 步短爆句 · 1.2s 贴脸子弹时间与碎玻璃雨定格</sub>
+      <sub>作者 <strong>非叔的AIGC</strong> · 1888×1072 1080p 实测 · 19 步短爆句 · 1.2s 贴脸子弹时间与碎玻璃雨定格</sub>
       <br />
       <a href="gallery/03-red-vs-gold-sakuga-30s.md">查看海报、真首帧与完整 30 秒提示词 ↗</a>
     </td>
@@ -60,9 +60,9 @@
         <img src="assets/gallery/04-yellow-vs-white-cover.jpg" alt="04 最果ての騒乱ラプソディ 30秒超高速瞬移格斗" width="100%" />
       </a>
       <br />
-      <strong>04 · 《最果ての騒乱ラプソディ》30 秒双女主超高速瞬移格斗（原创实测）</strong>
+      <strong>04 · 《最果ての騒乱ラプソディ》30 秒双女主超高速瞬移格斗</strong>
       <br />
-      <sub>24 步短爆句因果链 · 高频折线瞬移 · 1 秒子弹时间与三柱连断塌顶</sub>
+      <sub>作者 <strong>非叔的AIGC</strong> · 24 步短爆句因果链 · 高频折线瞬移 · 1 秒子弹时间与三柱连断塌顶</sub>
       <br />
       <a href="gallery/04-yellow-vs-white-sakuga-30s.md">查看海报、真首帧与完整 30 秒提示词 ↗</a>
     </td>
