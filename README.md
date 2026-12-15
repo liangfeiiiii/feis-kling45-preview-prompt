@@ -14,6 +14,34 @@
 
 ---
 
+## 优秀作品画廊（Community Gallery）
+
+持续收录 X 及社区实测惊艳的 Kling 4.5 Preview 优质作品与完整提示词拆解，点击封面直达原提示词与技巧提炼：
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="gallery/01-skyebrows-sakuga-fight.md">
+        <img src="assets/gallery/01-skyebrows-sakuga-fight.jpg" alt="01 45秒剧场版手绘格斗作画" width="100%" />
+      </a>
+      <br />
+      <strong>01 · 45 秒剧场版手绘格斗作画（30 动作因果链）</strong>
+      <br />
+      <sub>作者 <a href="https://x.com/Skyebrows">@Skyebrows</a> · 首帧图生视频 · 持续战损物理与零静帧反作用力链</sub>
+      <br />
+      <a href="gallery/01-skyebrows-sakuga-fight.md">查看完整提示词与拆解 ↗</a> · <a href="https://x.com/Skyebrows/status/2132574470049255778">原帖视频 ↗</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <br /><br />
+      <strong>持续收录中……</strong>
+      <br /><br />
+      <sub>看到惊艳的 Kling 4.5 Preview 作品与提示词，随时丢进画廊自动抓取首帧封面并沉淀可复用技法。</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 为什么做这个 Skill
 
 Kling 4.5 Preview 把单次视频生成推到了 **45 秒连续直出**、**约 16,000 tokens 提示词容量**与**原生音画同步**，但目前 Preview 阶段很多入口仅开放**文生视频**与**首尾帧（单首帧）**。拿旧版本堆画质大词、堆否定词、或者 45 秒里硬塞 20 个 1 秒碎镜的写法去跑，极易出现画面漂移、吞帧、音画错位和反向触发 3D 塑料感的问题。
@@ -42,6 +70,10 @@ feis-kling45-preview-prompt/
 ├── SKILL.md                                     # 全局 Agent Skill 主文件（4步出词流 + 5大铁律 + 交付自检）
 ├── README.md                                    # 项目说明与快速上手指南
 ├── LICENSE                                      # MIT 许可证
+├── assets/
+│   └── gallery/                                 # 优秀作品画廊视频首帧封面图
+├── gallery/
+│   └── 01-skyebrows-sakuga-fight.md             # 社区精选作品与大师级提示词拆解（持续更新）
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
