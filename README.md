@@ -32,10 +32,15 @@
       <a href="gallery/01-skyebrows-sakuga-fight.md">查看完整提示词与拆解 ↗</a> · <a href="https://x.com/Skyebrows/status/2132574470049255778">原帖视频 ↗</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <br /><br />
-      <strong>持续收录中……</strong>
-      <br /><br />
-      <sub>看到惊艳的 Kling 4.5 Preview 作品与提示词，随时丢进画廊自动抓取首帧封面并沉淀可复用技法。</sub>
+      <a href="gallery/02-tennis-girl-45s.md">
+        <img src="assets/gallery/02-tennis-girl-cover.jpg" alt="02 45秒二维手绘网球女孩对决" width="100%" />
+      </a>
+      <br />
+      <strong>02 · 45 秒二维手绘网球女孩对决（原创实测）</strong>
+      <br />
+      <sub>单首帧 480p 实测通过 · 3 锚点多角色零漂移 · 撞网急停反差喜剧</sub>
+      <br />
+      <a href="gallery/02-tennis-girl-45s.md">查看海报、真首帧与完整 45 秒提示词 ↗</a>
     </td>
   </tr>
 </table>
@@ -73,7 +78,8 @@ feis-kling45-preview-prompt/
 ├── assets/
 │   └── gallery/                                 # 优秀作品画廊视频首帧封面图
 ├── gallery/
-│   └── 01-skyebrows-sakuga-fight.md             # 社区精选作品与大师级提示词拆解（持续更新）
+│   ├── 01-skyebrows-sakuga-fight.md             # 社区精选：@Skyebrows 45s 剧场版格斗 30 动作链
+│   └── 02-tennis-girl-45s.md                    # 原创实测：45s 二维手绘网球女孩对决（含海报与真首帧）
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
