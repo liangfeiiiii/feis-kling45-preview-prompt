@@ -1,0 +1,84 @@
+<div align="center">
+
+# feis-kling45-preview-prompt
+
+> **可灵 Kling 4.5 Preview 长视频与首尾帧提示词专家技能**
+> 把白话创意、单首帧参考图或粗糙的长脚本，直接重构为 3 至 45 秒高连贯、音画同步、镜头不跳轴的 Kling 4.5 Preview 结构化提示词
+
+[![Agent Skill](https://img.shields.io/badge/AI-Agent%20Skill-1D1D1F)](SKILL.md)
+[![45s Video](https://img.shields.io/badge/单次直出-3--45秒长分镜-2997FF)](references/model-architecture-and-guide.md)
+[![Draft Mode](https://img.shields.io/badge/生产工作流-480p%20Draft%20%E2%86%92%201080p-30D158)](references/model-architecture-and-guide.md)
+[![License](https://img.shields.io/badge/License-MIT-FF8C00)](LICENSE)
+
+</div>
+
+---
+
+## 为什么做这个 Skill
+
+Kling 4.5 Preview 把单次视频生成推到了 **45 秒连续直出**、**约 16,000 tokens 提示词容量**与**原生音画同步**，但目前 Preview 阶段很多入口仅开放**文生视频**与**首尾帧（单首帧）**。拿旧版本堆画质大词、堆否定词、或者 45 秒里硬塞 20 个 1 秒碎镜的写法去跑，极易出现画面漂移、吞帧、音画错位和反向触发 3D 塑料感的问题。
+
+本技能结合 Kling 4.5 Preview 官方发布规范、平台接入文档与一线创作者实测方法论，沉淀出一套完整的提示词架构、去否定词正向转译词表、单首帧防漂移铁律与 480p Draft 到 1080p 的低成本生产工作流。
+
+---
+
+## 核心能力速览
+
+| 维度 | Kling 4.5 Preview 能力边界 | 本 Skill 对应策略 |
+| :--- | :--- | :--- |
+| **时长与分镜** | 单次连续生成 `3–45` 秒 | 45 秒剧本严格控制在 `12–15` 镜（每镜 2.5–4.5 秒），单镜一动一镜 |
+| **输入形态** | 文生视频、单首帧、单尾帧、首尾帧桥接 | 针对单首帧拍多角色场景，启用「新角色 3 锚点 + 固定空间坐标系」策略 |
+| **提示词结构** | 支持约 16,000 tokens 超长剧本 | 固化官方兼容 4 段式：`首帧绑定 → 全局设定与空间约束 → 时间轴分镜 → 全局声音与开关` |
+| **否定词处理** | 正文否定词易反向激活不需要的元素 | 正文零否定词全转正向视觉描写，仅文末保留无字幕/无对白/无水印等全局开关 |
+| **原生音频** | 同步生成环境音、音效、BGM 与口型台词 | 关键音效、音乐骤停与台词直接内嵌到对应秒数分镜，拒绝文末分离引用 |
+| **成本控制** | 支持 480p Draft 草稿模式与 `draftId` 升频 | 标配先跑 480p 验节奏、轴线与卡点，锁定后再渲染 1080p 成片 |
+
+---
+
+## 仓库目录结构
+
+```text
+feis-kling45-preview-prompt/
+├── SKILL.md                                     # 全局 Agent Skill 主文件（4步出词流 + 5大铁律 + 交付自检）
+├── README.md                                    # 项目说明与快速上手指南
+├── LICENSE                                      # MIT 许可证
+├── references/
+│   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
+│   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
+│   └── sources-and-references.md                # 官方文档、API平台与社区方法论完整资料出处
+└── examples/
+    ├── 01-tennis-duel-45s-firstframe.md         # 45 秒二维手绘网球对决（单首帧优化重构版 + 首帧 MJ/Niji 词）
+    ├── 02-narrative-drama-30s.md                # 30 秒雨夜便利店电影级叙事短片（微表情与中文口型同步）
+    └── 03-product-commercial-15s.md             # 15 秒手动咖啡机纪录片质感产品片（物理机械细节）
+```
+
+---
+
+## 安装为全局 Skill
+
+将本仓库克隆或复制到你的 AI Agent 全局 Skills 目录即可自动生效：
+
+```bash
+# Antigravity / Gemini 全局 Skills 目录示例
+git clone https://github.com/liangfeiiiii/feis-kling45-preview-prompt.git ~/.gemini/config/skills/feis-kling45-preview-prompt
+```
+
+安装完成后，在任意对话中直接触发：
+- 「帮我用 Kling 4.5 preview 写一段 45 秒的单首帧分镜提示词……」
+- 「按 feis-kling45-preview-prompt 帮我优化这段可灵 4.5 提示词，去掉否定词并把音效嵌进时间轴」
+
+---
+
+## 资料来源与参考出处
+
+本技能明确区分官方技术规格与社区实战经验，完整溯源清单见 [references/sources-and-references.md](references/sources-and-references.md)：
+
+1. **Kling AI 官方平台与发布公告**（`app.klingai.com` / `kling.ai`）：45 秒单次直出、约 16,000 tokens 理解、480p Draft Mode 与 1080p 渲染、原生多语种音频与口型同步。
+2. **Runware / fal.ai / Krea 官方接入文档**（`klingai:kling-video@4.5-preview`）：输入模式、字符上限、`draftId` 升频流程与时间戳分镜示例。
+3. **Kling 4.5 官方提示词结构与创作者社区实测清单**：正向描述原则、参考图职责绑定、对白停顿控制与 15 项长视频分镜质检维度。
+
+---
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 开源。
