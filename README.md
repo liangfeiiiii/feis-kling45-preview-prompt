@@ -80,8 +80,15 @@
       <p><a href="gallery/05-elf-knight-forest-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/imhealmachine/status/2132610163685347562">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
-      <p><br /><br /><strong>持续收录中……</strong></p>
-      <p>欢迎提交新的 Kling 4.5 优质作品与实测提示词，持续沉淀可复用画廊资产。</p>
+      <a href="gallery/06-ukiyoe-ronin-fox-45s.md">
+        <img src="assets/gallery/06-ukiyoe-ronin-fox-cover.jpg" alt="06 浮世绘剑戟水月破金面" width="100%" />
+      </a>
+      <p>
+        <strong>06 · 浮世绘剑戟：水月破金面</strong><br />
+        <sub>作者 <a href="https://x.com/MANISH1027512">古一 @MANISH1027512</a> · 45s · 9:16 竖屏首尾帧</sub>
+      </p>
+      <p>运动中起止首尾帧，水滴静寂破月与迟到半拍巨浪轰鸣。</p>
+      <p><a href="gallery/06-ukiyoe-ronin-fox-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MANISH1027512/status/2132761462506663976">原帖视频 ↗</a></p>
     </td>
   </tr>
 </table>
@@ -144,7 +151,8 @@ feis-kling45-preview-prompt/
 │   ├── 02-tennis-girl-45s.md                    # 原创实测：45s 二维手绘网球女孩对决（含海报与真首帧）
 │   ├── 03-red-vs-gold-sakuga-30s.md             # 原创实测：30s《红与白的终焉战线》1080p 贴身近景格斗
 │   ├── 04-yellow-vs-white-sakuga-30s.md         # 原创实测：30s《最果ての騒乱ラプソディ》24 步瞬移格斗
-│   └── 05-elf-knight-forest-30s.md              # 社区精选：@imhealmachine 30s 精灵骑士与活体森林奇幻动作
+│   ├── 05-elf-knight-forest-30s.md              # 社区精选：@imhealmachine 30s 精灵骑士与活体森林奇幻动作
+│   └── 06-ukiyoe-ronin-fox-45s.md               # 社区精选：古一 45s 竖屏浮世绘剑戟《水月破金面》
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
