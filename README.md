@@ -104,6 +104,30 @@
       <p><a href="gallery/07-akuai33-table-tennis-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/akuai33/status/2132032184437637246">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/08-techhalla-paper-avalanche-45s.md">
+        <img src="assets/gallery/08-techhalla-paper-avalanche-cover.jpg" alt="08 剪纸定格雪崩逃生" width="100%" />
+      </a>
+      <p>
+        <strong>08 · 剪纸定格雪崩逃生</strong><br />
+        <sub>作者 <a href="https://x.com/techhalla">TechHalla @techhalla</a> · 45s · 13 分镜单首帧</sub>
+      </p>
+      <p>先锁剪纸材质世界再排 13 镜逃生线，12fps 定格加纯环境音卡点。</p>
+      <p><a href="gallery/08-techhalla-paper-avalanche-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/techhalla/status/2132440401092997335">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/09-goodmanprotocol-cobalt-armor-45s.md">
+        <img src="assets/gallery/09-goodmanprotocol-cobalt-armor-cover.jpg" alt="09 钴蓝机甲着装" width="100%" />
+      </a>
+      <p>
+        <strong>09 · 钴蓝机甲着装</strong><br />
+        <sub>作者 <a href="https://x.com/Goodmanprotocol">Saul Goodman @Goodmanprotocol</a> · 45s · 双参考图</sub>
+      </p>
+      <p>双图锁脸锁徽记，机甲模块自下而上逐件拼装，着装顺序就是叙事。</p>
+      <p><a href="gallery/09-goodmanprotocol-cobalt-armor-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Goodmanprotocol/status/2132544359795146935">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
     </td>
   </tr>
 </table>
@@ -168,7 +192,9 @@ feis-kling45-preview-prompt/
 │   ├── 04-yellow-vs-white-sakuga-30s.md         # 原创实测：30s《最果ての騒乱ラプソディ》24 步瞬移格斗
 │   ├── 05-elf-knight-forest-30s.md              # 社区精选：@imhealmachine 30s 精灵骑士与活体森林奇幻动作
 │   ├── 06-ukiyoe-ronin-fox-45s.md               # 社区精选：古一 45s 竖屏浮世绘剑戟《水月破金面》
-│   └── 07-akuai33-table-tennis-45s.md           # 社区精选：JIN 45s 手绘乒乓球对决 20 分镜单首帧
+│   ├── 07-akuai33-table-tennis-45s.md           # 社区精选：JIN 45s 手绘乒乓球对决 20 分镜单首帧
+│   ├── 08-techhalla-paper-avalanche-45s.md      # 社区精选：TechHalla 45s 剪纸定格雪崩逃生 13 分镜单首帧
+│   └── 09-goodmanprotocol-cobalt-armor-45s.md   # 社区精选：Saul Goodman 45s 钴蓝机甲着装双参考图
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
