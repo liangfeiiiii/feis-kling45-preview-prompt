@@ -91,6 +91,21 @@
       <p><a href="gallery/06-ukiyoe-ronin-fox-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MANISH1027512/status/2132761462506663976">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/07-akuai33-table-tennis-45s.md">
+        <img src="assets/gallery/07-akuai33-table-tennis-cover.jpg" alt="07 手绘乒乓球对决" width="100%" />
+      </a>
+      <p>
+        <strong>07 · 手绘乒乓球对决</strong><br />
+        <sub>作者 <a href="https://x.com/akuai33">JIN @akuai33</a> · 45s · 20 分镜单首帧</sub>
+      </p>
+      <p>先锁首帧画风再快切 20 镜，透视畸变把小球速度感拉满。风格源头致谢 Tapnow 创作者 KF。</p>
+      <p><a href="gallery/07-akuai33-table-tennis-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/akuai33/status/2132032184437637246">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+    </td>
+  </tr>
 </table>
 
 ---
@@ -152,7 +167,8 @@ feis-kling45-preview-prompt/
 │   ├── 03-red-vs-gold-sakuga-30s.md             # 原创实测：30s《红与白的终焉战线》1080p 贴身近景格斗
 │   ├── 04-yellow-vs-white-sakuga-30s.md         # 原创实测：30s《最果ての騒乱ラプソディ》24 步瞬移格斗
 │   ├── 05-elf-knight-forest-30s.md              # 社区精选：@imhealmachine 30s 精灵骑士与活体森林奇幻动作
-│   └── 06-ukiyoe-ronin-fox-45s.md               # 社区精选：古一 45s 竖屏浮世绘剑戟《水月破金面》
+│   ├── 06-ukiyoe-ronin-fox-45s.md               # 社区精选：古一 45s 竖屏浮世绘剑戟《水月破金面》
+│   └── 07-akuai33-table-tennis-45s.md           # 社区精选：JIN 45s 手绘乒乓球对决 20 分镜单首帧
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
