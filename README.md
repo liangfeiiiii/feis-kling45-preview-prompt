@@ -343,6 +343,30 @@
       <p>参考《雾山五行》水墨美学，画风死锁加五段大招调度。</p>
       <p><a href="gallery/27-liyue-ink-wuxia-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/liyue_ai/status/2132846705657971043">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/28-skyebrows-eye-for-hawk-45s.md">
+        <img src="assets/gallery/28-skyebrows-eye-for-hawk-cover.jpg" alt="28 白与黑剧场版作画对决" width="100%" />
+      </a>
+      <p>
+        <strong>28 · 白与黑剧场版作画对决</strong><br />
+        <sub>作者 <a href="https://x.com/Skyebrows">Skye Freeman @Skyebrows</a> · 45s · 设定表首帧</sub>
+      </p>
+      <p>参考《剑风传奇》，3140 赞，无音乐纯音效八段调度。</p>
+      <p><a href="gallery/28-skyebrows-eye-for-hawk-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Skyebrows/status/2133264283098362262">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/29-craftiankeskin-boy-alien-45s.md">
+        <img src="assets/gallery/29-craftiankeskin-boy-alien-cover.jpg" alt="29 男孩与外星生物上学" width="100%" />
+      </a>
+      <p>
+        <strong>29 · 男孩与外星生物上学</strong><br />
+        <sub>作者 <a href="https://x.com/craftian_keskin">Keskin @craftian_keskin</a> · 45s · 3:4 竖幅</sub>
+      </p>
+      <p>原创 2D 手绘短片，一致性专节加七段叙事时间码。</p>
+      <p><a href="gallery/29-craftiankeskin-boy-alien-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/craftian_keskin/status/2133897607651242323">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -427,7 +451,9 @@ feis-kling45-preview-prompt/
 │   ├── 24-eiycamara-flooded-shrine-45s.md       # 社区精选：eIycamara 水淹神社千拳蓄势
 │   ├── 25-openart-out-of-ink-30s.md             # 社区精选：OpenArt 跑出漫画格 OUT OF INK
 │   ├── 26-berryxia-final-second-42s.md          # 社区精选：berryxia 手绘篮球终场一秒
-│   └── 27-liyue-ink-wuxia-45s.md                # 社区精选：李岳 水墨武侠参考雾山五行
+│   ├── 27-liyue-ink-wuxia-45s.md                # 社区精选：李岳 水墨武侠参考雾山五行
+│   ├── 28-skyebrows-eye-for-hawk-45s.md         # 社区精选：Skyebrows 白与黑对决参考剑风传奇
+│   └── 29-craftiankeskin-boy-alien-45s.md       # 社区精选：Keskin 男孩与外星生物上学
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
