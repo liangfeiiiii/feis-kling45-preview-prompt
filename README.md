@@ -235,6 +235,30 @@
       <p><a href="gallery/18-glitterpixely-swordswomen-op-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/GlitterPixely/status/2132486054884122638">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/19-glitterpixely-witch-broom-30s.md">
+        <img src="assets/gallery/19-glitterpixely-witch-broom-cover.jpg" alt="19 女巫学骑扫帚" width="100%" />
+      </a>
+      <p>
+        <strong>19 · 女巫学骑扫帚</strong><br />
+        <sub>作者 <a href="https://x.com/GlitterPixely">Glitter Gal @GlitterPixely</a> · 30s · 首尾帧一镜到底</sub>
+      </p>
+      <p>工具链全公开，结构化提示词加音乐提示词，445 赞。</p>
+      <p><a href="gallery/19-glitterpixely-witch-broom-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/GlitterPixely/status/2133501236662190133">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/20-glitterpixely-kitchen-cat-45s.md">
+        <img src="assets/gallery/20-glitterpixely-kitchen-cat-cover.jpg" alt="20 厨房猫与少女混乱作画" width="100%" />
+      </a>
+      <p>
+        <strong>20 · 厨房猫与少女混乱作画</strong><br />
+        <sub>作者 <a href="https://x.com/GlitterPixely">Glitter Gal @GlitterPixely</a> · 45s · 9:16 JSON 提示词</sub>
+      </p>
+      <p>竖屏 JSON 提示词，夸张作画与日语对白写进字段。</p>
+      <p><a href="gallery/20-glitterpixely-kitchen-cat-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/GlitterPixely/status/2132308542375837805">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -308,7 +332,9 @@ feis-kling45-preview-prompt/
 │   ├── 15-heyrobinai-neon-ronin-45s.md          # 社区精选：heyrobinai 45s 霓虹雨夜浪人对决
 │   ├── 16-eattheethos-redcoat-train-45s.md      # 社区精选：eattheethos 45s 红大衣追火车一镜到底
 │   ├── 17-maxescu-gothic-duchess-45s.md         # 社区精选：maxescu 45s 哥特蝙蝠公爵夫人 50 镜头
-│   └── 18-glitterpixely-swordswomen-op-45s.md   # 社区精选：GlitterPixely 45s 三剑客动画片头 JSON 提示词
+│   ├── 18-glitterpixely-swordswomen-op-45s.md   # 社区精选：GlitterPixely 45s 三剑客动画片头 JSON 提示词
+│   ├── 19-glitterpixely-witch-broom-30s.md      # 社区精选：GlitterPixely 30s 女巫学骑扫帚工具链全公开
+│   └── 20-glitterpixely-kitchen-cat-45s.md      # 社区精选：GlitterPixely 45s 厨房猫竖屏 JSON 提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
