@@ -379,6 +379,44 @@
       <p><a href="gallery/30-zdk-infinity-castle-fight-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/zdk003zdk/status/2133896344322650144">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/31-mayz1169-greninja-lucario-45s.md">
+        <img src="assets/gallery/31-mayz1169-greninja-lucario-45s-cover.jpg" alt="31 雨夜神社双雄对决" width="100%" />
+      </a>
+      <p>
+        <strong>31 · 雨夜神社双雄对决</strong><br />
+        <sub>作者 <a href="https://x.com/Mayz1169">Kiki @Mayz1169</a> · 45s · 参考宝可梦</sub>
+      </p>
+      <p>首帧承接既有动作，五幕战术对决，无音乐纯音效。</p>
+      <p><a href="gallery/31-mayz1169-greninja-lucario-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Mayz1169/status/2133874438185828515">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/32-pound75423-doraemon-kaguya-45s.md">
+        <img src="assets/gallery/32-pound75423-doraemon-kaguya-45s-cover.jpg" alt="32 哆啦A梦对辉夜" width="100%" />
+      </a>
+      <p>
+        <strong>32 · 哆啦A梦对辉夜</strong><br />
+        <sub>作者 <a href="https://x.com/pound75423">Good FortuneX @pound75423</a> · 45s · 中文提示词</sub>
+      </p>
+      <p>繁体中文结构化提示词，道具喜剧攻防链，左右站位锁死。</p>
+      <p><a href="gallery/32-pound75423-doraemon-kaguya-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/pound75423/status/2133842640332616105">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/33-aichugo-vagabond-ichijoji-30s.md">
+        <img src="assets/gallery/33-aichugo-vagabond-ichijoji-30s-cover.jpg" alt="33 一乘寺一对七十" width="100%" />
+      </a>
+      <p>
+        <strong>33 · 一乘寺一对七十</strong><br />
+        <sub>作者 <a href="https://x.com/AIC_Hugo">Hugo @AIC_Hugo</a> · 30s · 无参考图</sub>
+      </p>
+      <p>参考《浪客行》，无参考图靠文字锁铅笔水彩速写风格。</p>
+      <p><a href="gallery/33-aichugo-vagabond-ichijoji-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/AIC_Hugo/status/2133834658768929130">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 ---
@@ -464,7 +502,10 @@ feis-kling45-preview-prompt/
 │   ├── 27-liyue-ink-wuxia-45s.md                # 社区精选：李岳 水墨武侠参考雾山五行
 │   ├── 28-skyebrows-eye-for-hawk-45s.md         # 社区精选：Skyebrows 白与黑对决参考剑风传奇
 │   ├── 29-craftiankeskin-boy-alien-45s.md       # 社区精选：Keskin 男孩与外星生物上学
-│   └── 30-zdk-infinity-castle-fight-45s.md      # 社区精选：Diko 无限城 18 镜对决长文章开源
+│   ├── 30-zdk-infinity-castle-fight-45s.md      # 社区精选：Diko 无限城 18 镜对决长文章开源
+│   ├── 31-mayz1169-greninja-lucario-45s.md      # 社区精选：Kiki 雨夜神社双雄对决参考宝可梦
+│   ├── 32-pound75423-doraemon-kaguya-45s.md    # 社区精选：Good FortuneX 哆啦A梦对辉夜中文提示词
+│   └── 33-aichugo-vagabond-ichijoji-30s.md      # 社区精选：Hugo 一乘寺一对七十参考浪客行
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
