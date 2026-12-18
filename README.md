@@ -526,7 +526,6 @@
   <tr>
     <td width="50%" align="left" valign="top">
       <a href="gallery/43-endfolding79421-red-sonja-snake-god-45s.md">
-      └── 44-leayaana-glacier-avalanche-29s.md # 社区精选：Leayana 冰川断裂雪崩拟真手机实拍
         <img src="assets/gallery/43-endfolding79421-red-sonja-snake-god-45s-cover.jpg" alt="43 红发索尼娅对蛇神" width="100%" />
       </a>
       <p>
@@ -646,7 +645,8 @@ feis-kling45-preview-prompt/
 │   ├── 40-pixeldojoai-ramen-stand-16s.md         # 社区精选：PixelDojo 雪夜拉面摊单段提示词
 │   ├── 41-linaidreams-plastic-chair-dunk-30s.md  # 社区精选：LinAiDreams 塑料椅扣篮翻车 YAML 提示词
 │   ├── 42-charltontechie-flooded-torii-duel-45s.md # 社区精选：Charlton 水没鸟居 sakuga 双剑对决长提示词
-│   └── 43-endfolding79421-red-sonja-snake-god-45s.md # 社区精选：FoldingEnd 红发索尼娅对蛇神一镜到底
+│   ├── 43-endfolding79421-red-sonja-snake-god-45s.md # 社区精选：FoldingEnd 红发索尼娅对蛇神一镜到底
+│   └── 44-leayaana-glacier-avalanche-29s.md # 社区精选：Leayana 冰川断裂雪崩拟真手机实拍
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
