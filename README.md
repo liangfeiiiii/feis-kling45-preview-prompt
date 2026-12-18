@@ -259,6 +259,20 @@
       <p><a href="gallery/20-glitterpixely-kitchen-cat-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/GlitterPixely/status/2132308542375837805">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/21-lansenai-spiral-syndrome-45s.md">
+        <img src="assets/gallery/21-lansenai-spiral-syndrome-cover.jpg" alt="21 螺旋综合征" width="100%" />
+      </a>
+      <p>
+        <strong>21 · 螺旋综合征 SPIRAL SYNDROME</strong><br />
+        <sub>作者 <a href="https://x.com/lansenai">澜森 @lansenai</a> · 45s · 单首帧</sub>
+      </p>
+      <p>六段式中文提示词，世界螺旋扭曲、少女不动，无 BGM。</p>
+      <p><a href="gallery/21-lansenai-spiral-syndrome-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/lansenai/status/2133104033355448503">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 ---
@@ -334,7 +348,8 @@ feis-kling45-preview-prompt/
 │   ├── 17-maxescu-gothic-duchess-45s.md         # 社区精选：maxescu 45s 哥特蝙蝠公爵夫人 50 镜头
 │   ├── 18-glitterpixely-swordswomen-op-45s.md   # 社区精选：GlitterPixely 45s 三剑客动画片头 JSON 提示词
 │   ├── 19-glitterpixely-witch-broom-30s.md      # 社区精选：GlitterPixely 30s 女巫学骑扫帚工具链全公开
-│   └── 20-glitterpixely-kitchen-cat-45s.md      # 社区精选：GlitterPixely 45s 厨房猫竖屏 JSON 提示词
+│   ├── 20-glitterpixely-kitchen-cat-45s.md      # 社区精选：GlitterPixely 45s 厨房猫竖屏 JSON 提示词
+│   └── 21-lansenai-spiral-syndrome-45s.md       # 社区精选：澜森 45s 螺旋综合征六段式中文提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
