@@ -1,6 +1,6 @@
 # 12｜45 秒手绘怪兽大乱斗 MONSTER RUMBLE（Yun @Yun_HDY · 72 张分镜表）
 
-![MONSTER RUMBLE 首帧](../assets/gallery/12-yun-monster-rumble-firstframe.jpg)
+![作者公开的工作流拼图：上为成片画面，下为 72 张分镜表](../assets/gallery/12-yun-monster-rumble-firstframe.jpg)
 
 - **原作者**：Yun（[@Yun_HDY](https://x.com/Yun_HDY)）
 - **原帖与视频直达**：[https://x.com/Yun_HDY/status/2133541561375817912](https://x.com/Yun_HDY/status/2133541561375817912)
@@ -9,7 +9,7 @@
 - **模型与规格**：Kling 4.5 Preview · `45 秒` · `72 个动作分镜` · 两张分镜表作首尾帧 · `16:9`
 - **核心标签**：`分镜表驱动` · `手绘 2D 动作` · `72 关键姿势` · `首尾帧`
 
-> 出处说明：作者用 GPT 生成 72 张动作分镜，拼成两张 6x6 分镜表，分别作 Kling 的首帧和尾帧，提示词要求模型按从左到右的顺序把每格读成关键姿势，展开成全屏战斗。
+> 出处说明：作者 Yun 是 CozyClay 创始人，原帖同时在推广 CozyClay desktop；72 张动作分镜由作者在 CozyClay 里用 GPT-6.3 Astra 生成，拼成两张 6x6 分镜表，分别作 Kling 的首帧和尾帧，提示词要求模型按从左到右的顺序把每格读成关键姿势，展开成全屏战斗。上图是作者公开的工作流拼图，上为成片画面，下为 72 张分镜表，不是首帧。
 
 ---
 
