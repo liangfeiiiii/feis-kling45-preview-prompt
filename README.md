@@ -331,6 +331,20 @@
       <p><a href="gallery/26-berryxia-final-second-42s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/berryxia/status/2132706147828384061">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/27-liyue-ink-wuxia-45s.md">
+        <img src="assets/gallery/27-liyue-ink-wuxia-cover.jpg" alt="27 水墨武侠高燃打斗" width="100%" />
+      </a>
+      <p>
+        <strong>27 · 水墨武侠高燃打斗</strong><br />
+        <sub>作者 <a href="https://x.com/liyue_ai">李岳 @liyue_ai</a> · 45s · 中文提示词</sub>
+      </p>
+      <p>参考《雾山五行》水墨美学，画风死锁加五段大招调度。</p>
+      <p><a href="gallery/27-liyue-ink-wuxia-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/liyue_ai/status/2132846705657971043">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 ---
@@ -412,7 +426,8 @@ feis-kling45-preview-prompt/
 │   ├── 23-ozansihay-ebru-turkiye-30s.md         # 社区精选：Ozan Sihay 30s Ebru 水纹画土耳其旅游片
 │   ├── 24-eiycamara-flooded-shrine-45s.md       # 社区精选：eIycamara 水淹神社千拳蓄势
 │   ├── 25-openart-out-of-ink-30s.md             # 社区精选：OpenArt 跑出漫画格 OUT OF INK
-│   └── 26-berryxia-final-second-42s.md          # 社区精选：berryxia 手绘篮球终场一秒
+│   ├── 26-berryxia-final-second-42s.md          # 社区精选：berryxia 手绘篮球终场一秒
+│   └── 27-liyue-ink-wuxia-45s.md                # 社区精选：李岳 水墨武侠参考雾山五行
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
