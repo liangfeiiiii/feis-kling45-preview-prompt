@@ -283,6 +283,19 @@
       <p><a href="gallery/22-iamemily2050-shrine-blade-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/IamEmily2050/status/2132223767879569417">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/23-ozansihay-ebru-turkiye-30s.md">
+        <img src="assets/gallery/23-ozansihay-ebru-turkiye-cover.jpg" alt="23 Ebru 水纹画土耳其旅游片" width="100%" />
+      </a>
+      <p>
+        <strong>23 · Ebru 水纹画土耳其旅游片</strong><br />
+        <sub>作者 <a href="https://x.com/ozansihay">Ozan Sihay @ozansihay</a> · 30s · 单条提示词</sub>
+      </p>
+      <p>颜料在水面流动变形出地标，六段时间码一镜到底，6531 赞。</p>
+      <p><a href="gallery/23-ozansihay-ebru-turkiye-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ozansihay/status/2133164375494009126">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -360,7 +373,8 @@ feis-kling45-preview-prompt/
 │   ├── 19-glitterpixely-witch-broom-30s.md      # 社区精选：GlitterPixely 30s 女巫学骑扫帚工具链全公开
 │   ├── 20-glitterpixely-kitchen-cat-45s.md      # 社区精选：GlitterPixely 45s 厨房猫竖屏 JSON 提示词
 │   ├── 21-lansenai-spiral-syndrome-45s.md       # 社区精选：澜森 45s 螺旋综合征六段式中文提示词
-│   └── 22-iamemily2050-shrine-blade-45s.md      # 社区精选：Emily 45s 神社薙刀少女 JSON 提示词
+│   ├── 22-iamemily2050-shrine-blade-45s.md      # 社区精选：Emily 45s 神社薙刀少女 JSON 提示词
+│   └── 23-ozansihay-ebru-turkiye-30s.md         # 社区精选：Ozan Sihay 30s Ebru 水纹画土耳其旅游片
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
