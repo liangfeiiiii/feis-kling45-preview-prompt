@@ -199,7 +199,41 @@
       <p>时间轴切到秒的动漫对决，提示词在原帖正文。</p>
       <p><a href="gallery/15-heyrobinai-neon-ronin-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/heyrobinai/status/2133199020679975152">原帖视频 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/16-eattheethos-redcoat-train-45s.md">
+        <img src="assets/gallery/16-eattheethos-redcoat-train-cover.jpg" alt="16 红大衣追火车一镜到底" width="100%" />
+      </a>
+      <p>
+        <strong>16 · 红大衣追火车一镜到底</strong><br />
+        <sub>作者 <a href="https://x.com/eattheethos">Kyle Salazar @eattheethos</a> · 45s · 文生视频一镜到底</sub>
+      </p>
+      <p>无起始帧单条提示词，红大衣女子穿门追火车一镜到底。</p>
+      <p><a href="gallery/16-eattheethos-redcoat-train-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/eattheethos/status/2133014676091142508">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/17-maxescu-gothic-duchess-45s.md">
+        <img src="assets/gallery/17-maxescu-gothic-duchess-cover.jpg" alt="17 哥特蝙蝠公爵夫人赶日出" width="100%" />
+      </a>
+      <p>
+        <strong>17 · 哥特蝙蝠公爵夫人赶日出</strong><br />
+        <sub>作者 <a href="https://x.com/maxescu">Alex Patrascu @maxescu</a> · 45s · 50 镜头快切</sub>
+      </p>
+      <p>45 秒 50 镜头哥特喜剧，中途切换动画风格。</p>
+      <p><a href="gallery/17-maxescu-gothic-duchess-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/maxescu/status/2133161774132101134">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/18-glitterpixely-swordswomen-op-45s.md">
+        <img src="assets/gallery/18-glitterpixely-swordswomen-op-cover.jpg" alt="18 三剑客动画片头排版测试" width="100%" />
+      </a>
+      <p>
+        <strong>18 · 三剑客动画片头排版测试</strong><br />
+        <sub>作者 <a href="https://x.com/GlitterPixely">Glitter Gal @GlitterPixely</a> · 45s · JSON 提示词</sub>
+      </p>
+      <p>JSON 结构化提示词，测标题卡与角色名卡排版。</p>
+      <p><a href="gallery/18-glitterpixely-swordswomen-op-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/GlitterPixely/status/2132486054884122638">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -271,7 +305,10 @@ feis-kling45-preview-prompt/
 │   ├── 12-yun-monster-rumble-45s.md             # 社区精选：Yun 45s 手绘怪兽大乱斗 72 张分镜表
 │   ├── 13-craftcapitallab-winter-picturebook-45s.md # 社区精选：ててつろう 45s 冬日绘本三コマ打ち
 │   ├── 14-blackfalconsw-tatsunoko-scifi-45s.md   # 社区精选：blackfalconsw 45s 龙之子风科幻
-│   └── 15-heyrobinai-neon-ronin-45s.md          # 社区精选：heyrobinai 45s 霓虹雨夜浪人对决
+│   ├── 15-heyrobinai-neon-ronin-45s.md          # 社区精选：heyrobinai 45s 霓虹雨夜浪人对决
+│   ├── 16-eattheethos-redcoat-train-45s.md      # 社区精选：eattheethos 45s 红大衣追火车一镜到底
+│   ├── 17-maxescu-gothic-duchess-45s.md         # 社区精选：maxescu 45s 哥特蝙蝠公爵夫人 50 镜头
+│   └── 18-glitterpixely-swordswomen-op-45s.md   # 社区精选：GlitterPixely 45s 三剑客动画片头 JSON 提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
