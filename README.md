@@ -139,6 +139,20 @@
       <p><a href="gallery/10-techhalla-summer89-43s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/techhalla/status/2132623978258923588">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/11-mdmadeit-skyrunner-20s.md">
+        <img src="assets/gallery/11-mdmadeit-skyrunner-cover.jpg" alt="11 屋顶钩索跑酷" width="100%" />
+      </a>
+      <p>
+        <strong>11 · 屋顶钩索跑酷</strong><br />
+        <sub>作者 <a href="https://x.com/mdmadeit">MD @mdmadeit</a> · 20s · 首尾帧桥接</sub>
+      </p>
+      <p>MJ 首尾帧定格跳楼与落地，Kling 补 20 秒钩索跑酷，5215 赞。</p>
+      <p><a href="gallery/11-mdmadeit-skyrunner-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/mdmadeit/status/2132631621824028955">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 ---
@@ -204,7 +218,8 @@ feis-kling45-preview-prompt/
 │   ├── 07-akuai33-table-tennis-45s.md           # 社区精选：JIN 45s 手绘乒乓球对决 20 分镜单首帧
 │   ├── 08-techhalla-paper-avalanche-45s.md      # 社区精选：TechHalla 45s 剪纸定格雪崩逃生 13 分镜单首帧
 │   ├── 09-goodmanprotocol-cobalt-armor-45s.md   # 社区精选：Saul Goodman 45s 钴蓝机甲着装双参考图
-│   └── 10-techhalla-summer89-43s.md             # 社区精选：TechHalla 43s 蒸汽波夏日磁带叙事单参考图
+│   ├── 10-techhalla-summer89-43s.md             # 社区精选：TechHalla 43s 蒸汽波夏日磁带叙事单参考图
+│   └── 11-mdmadeit-skyrunner-20s.md            # 社区精选：MD 20s 屋顶钩索跑酷首尾帧桥接
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
