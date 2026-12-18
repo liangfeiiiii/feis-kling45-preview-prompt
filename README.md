@@ -571,6 +571,19 @@
       <p><a href="gallery/46-magsimich-anime-fight-guide-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/magsimich/status/2133521935325614472">原帖长文章 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/47-tsukasa-oni-no-ko-45s.md">
+        <img src="assets/gallery/47-tsukasa-oni-no-ko-45s-cover.jpg" alt="47 鬼の子山峡决战" width="100%" />
+      </a>
+      <p>
+        <strong>47 · 《鬼の子》山峡决战</strong><br />
+        <sub>作者 <a href="https://x.com/tsukasa_i_140">つかさ @tsukasa_i_140</a> · 45s · 日文提示词</sub>
+      </p>
+      <p>原创赛璐璐决战：水的时间差规则先行，22 镜编号时间码。</p>
+      <p><a href="gallery/47-tsukasa-oni-no-ko-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/tsukasa_i_140/status/2133759096478376198">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -672,7 +685,8 @@ feis-kling45-preview-prompt/
 │   ├── 43-endfolding79421-red-sonja-snake-god-45s.md # 社区精选：FoldingEnd 红发索尼娅对蛇神一镜到底
 │   ├── 44-leayaana-glacier-avalanche-29s.md # 社区精选：Leayana 冰川断裂雪崩拟真手机实拍
 │   ├── 45-leayaana-orc-cathedral-lollipop-45s.md # 社区精选：Leayana 兽人大教堂夺棒棒糖 JSON 提示词
-│   └── 46-magsimich-anime-fight-guide-45s.md # 社区精选：magsimich 动漫对决三段母提示词指南
+│   ├── 46-magsimich-anime-fight-guide-45s.md # 社区精选：magsimich 动漫对决三段母提示词指南
+│   └── 47-tsukasa-oni-no-ko-45s.md # 社区精选：つかさ《鬼の子》山峡决战日文提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
