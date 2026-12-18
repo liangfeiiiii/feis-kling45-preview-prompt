@@ -511,6 +511,30 @@
       <p>YAML 字段拆手机实拍感的一镜翻车喜剧。</p>
       <p><a href="gallery/41-linaidreams-plastic-chair-dunk-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/LinAiDreams/status/2133321521338941889">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/42-charltontechie-flooded-torii-duel-45s.md">
+        <img src="assets/gallery/42-charltontechie-flooded-torii-duel-45s-cover.jpg" alt="42 水没鸟居双剑对决" width="100%" />
+      </a>
+      <p>
+        <strong>42 · 水没鸟居双剑对决</strong><br />
+        <sub>作者 <a href="https://x.com/charltontechie">Charlton @charltontechie</a> · 45s · 地理地图锁</sub>
+      </p>
+      <p>一万九千字符的 sakuga 长提示词，地图与道具状态逐镜锁死。</p>
+      <p><a href="gallery/42-charltontechie-flooded-torii-duel-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/charltontechie/status/2133971421349237104">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/43-endfolding79421-red-sonja-snake-god-45s.md">
+        <img src="assets/gallery/43-endfolding79421-red-sonja-snake-god-45s-cover.jpg" alt="43 红发索尼娅对蛇神" width="100%" />
+      </a>
+      <p>
+        <strong>43 · 红发索尼娅对蛇神</strong><br />
+        <sub>作者 <a href="https://x.com/EndFolding79421">FoldingEnd A.I. @EndFolding79421</a> · 45s · 一镜到底</sub>
+      </p>
+      <p>真人黑暗奇幻一镜长片，配乐也按时间段同步写。</p>
+      <p><a href="gallery/43-endfolding79421-red-sonja-snake-god-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/EndFolding79421/status/2133968570644082857">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -609,7 +633,9 @@ feis-kling45-preview-prompt/
 │   ├── 38-heyabhishek-piece-of-bread-30s.md      # 社区精选：Abhishek 一块面包首尾帧情感短片
 │   ├── 39-itspixieverse-cassia-silverbell-44s.md # 社区精选：PIXEL 银铃骑士双角色对决
 │   ├── 40-pixeldojoai-ramen-stand-16s.md         # 社区精选：PixelDojo 雪夜拉面摊单段提示词
-│   └── 41-linaidreams-plastic-chair-dunk-30s.md  # 社区精选：LinAiDreams 塑料椅扣篮翻车 YAML 提示词
+│   ├── 41-linaidreams-plastic-chair-dunk-30s.md  # 社区精选：LinAiDreams 塑料椅扣篮翻车 YAML 提示词
+│   ├── 42-charltontechie-flooded-torii-duel-45s.md # 社区精选：Charlton 水没鸟居 sakuga 双剑对决长提示词
+│   └── 43-endfolding79421-red-sonja-snake-god-45s.md # 社区精选：FoldingEnd 红发索尼娅对蛇神一镜到底
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
