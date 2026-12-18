@@ -463,6 +463,54 @@
       <p>不到两千字符的完整样本，11 段时间码加喜剧收尾。</p>
       <p><a href="gallery/37-awesomevisuals-samurai-cat-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/awesome_visuals/status/2133934063111283042">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/38-heyabhishek-piece-of-bread-30s.md">
+        <img src="assets/gallery/38-heyabhishek-piece-of-bread-30s-cover.jpg" alt="38 一块面包" width="100%" />
+      </a>
+      <p>
+        <strong>38 · 一块面包</strong><br />
+        <sub>作者 <a href="https://x.com/HeyAbhishek">Abhishek @HeyAbhishek</a> · 30s · 首尾帧</sub>
+      </p>
+      <p>分镜图加首尾帧，2 秒一段的情感文戏。</p>
+      <p><a href="gallery/38-heyabhishek-piece-of-bread-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HeyAbhishek/status/2133536970647474415">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/39-itspixieverse-cassia-silverbell-44s.md">
+        <img src="assets/gallery/39-itspixieverse-cassia-silverbell-44s-cover.jpg" alt="39 银铃骑士" width="100%" />
+      </a>
+      <p>
+        <strong>39 · 银铃骑士</strong><br />
+        <sub>作者 <a href="https://x.com/itsPixieVerse">PIXEL @itsPixieVerse</a> · 44s · 13段时间码</sub>
+      </p>
+      <p>全局光独立成节的双角色奇幻对决。</p>
+      <p><a href="gallery/39-itspixieverse-cassia-silverbell-44s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itsPixieVerse/status/2133643267644497963">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/40-pixeldojoai-ramen-stand-16s.md">
+        <img src="assets/gallery/40-pixeldojoai-ramen-stand-16s-cover.jpg" alt="40 雪夜拉面摊" width="100%" />
+      </a>
+      <p>
+        <strong>40 · 雪夜拉面摊</strong><br />
+        <sub>作者 <a href="https://x.com/PixelDojoAI">PixelDojo @PixelDojoAI</a> · 16s · 单段提示词</sub>
+      </p>
+      <p>无时间码单段动作链，一句台词打完全场。</p>
+      <p><a href="gallery/40-pixeldojoai-ramen-stand-16s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/PixelDojoAI/status/2133707275110142288">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/41-linaidreams-plastic-chair-dunk-30s.md">
+        <img src="assets/gallery/41-linaidreams-plastic-chair-dunk-30s-cover.jpg" alt="41 塑料椅扣篮翻车" width="100%" />
+      </a>
+      <p>
+        <strong>41 · 塑料椅扣篮翻车</strong><br />
+        <sub>作者 <a href="https://x.com/LinAiDreams">@LinAiDreams</a> · 30s · YAML提示词</sub>
+      </p>
+      <p>YAML 字段拆手机实拍感的一镜翻车喜剧。</p>
+      <p><a href="gallery/41-linaidreams-plastic-chair-dunk-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/LinAiDreams/status/2133321521338941889">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -557,7 +605,11 @@ feis-kling45-preview-prompt/
 │   ├── 34-ponzponz15-nested-worlds-23s.md        # 社区精选：ぽんず 嵌套微缩世界一镜变焦
 │   ├── 35-imastudio-ccd-cafe-13s.md              # 社区精选：Ima Studio CCD 咖啡馆日常
 │   ├── 36-trendyvers-bronze-bell-45s.md          # 社区精选：Trendy 云端巨钟双武者决斗
-│   └── 37-awesomevisuals-samurai-cat-30s.md      # 社区精选：武士猫对忍者浣熊短提示词样本
+│   ├── 37-awesomevisuals-samurai-cat-30s.md      # 社区精选：武士猫对忍者浣熊短提示词样本
+│   ├── 38-heyabhishek-piece-of-bread-30s.md      # 社区精选：Abhishek 一块面包首尾帧情感短片
+│   ├── 39-itspixieverse-cassia-silverbell-44s.md # 社区精选：PIXEL 银铃骑士双角色对决
+│   ├── 40-pixeldojoai-ramen-stand-16s.md         # 社区精选：PixelDojo 雪夜拉面摊单段提示词
+│   └── 41-linaidreams-plastic-chair-dunk-30s.md  # 社区精选：LinAiDreams 塑料椅扣篮翻车 YAML 提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
