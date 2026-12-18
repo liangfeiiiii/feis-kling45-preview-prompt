@@ -175,6 +175,30 @@
       <p>无台词冬日绘本，三コマ打ち手绘帧率，9.4 万播放。</p>
       <p><a href="gallery/13-craftcapitallab-winter-picturebook-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/craftcapitallab/status/2132813066618470659">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/14-blackfalconsw-tatsunoko-scifi-45s.md">
+        <img src="assets/gallery/14-blackfalconsw-tatsunoko-scifi-cover.jpg" alt="14 龙之子风科幻大片" width="100%" />
+      </a>
+      <p>
+        <strong>14 · 龙之子风科幻大片</strong><br />
+        <sub>作者 <a href="https://x.com/blackfalconsw">@blackfalconsw</a> · 45s</sub>
+      </p>
+      <p>MASTER VIDEO PROMPT 全文公开，龙之子视觉锚点。</p>
+      <p><a href="gallery/14-blackfalconsw-tatsunoko-scifi-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/blackfalconsw/status/2133490248008990935">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/15-heyrobinai-neon-ronin-45s.md">
+        <img src="assets/gallery/15-heyrobinai-neon-ronin-cover.jpg" alt="15 霓虹雨夜浪人对决" width="100%" />
+      </a>
+      <p>
+        <strong>15 · 霓虹雨夜浪人对决</strong><br />
+        <sub>作者 <a href="https://x.com/heyrobinai">Robin @heyrobinai</a> · 45s · 单条直出</sub>
+      </p>
+      <p>时间轴切到秒的动漫对决，提示词在原帖正文。</p>
+      <p><a href="gallery/15-heyrobinai-neon-ronin-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/heyrobinai/status/2133199020679975152">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -245,7 +269,9 @@ feis-kling45-preview-prompt/
 │   ├── 10-techhalla-summer89-43s.md             # 社区精选：TechHalla 43s 蒸汽波夏日磁带叙事单参考图
 │   ├── 11-mdmadeit-skyrunner-20s.md            # 社区精选：MD 20s 屋顶钩索跑酷首尾帧桥接
 │   ├── 12-yun-monster-rumble-45s.md             # 社区精选：Yun 45s 手绘怪兽大乱斗 72 张分镜表
-│   └── 13-craftcapitallab-winter-picturebook-45s.md # 社区精选：ててつろう 45s 冬日绘本三コマ打ち
+│   ├── 13-craftcapitallab-winter-picturebook-45s.md # 社区精选：ててつろう 45s 冬日绘本三コマ打ち
+│   ├── 14-blackfalconsw-tatsunoko-scifi-45s.md   # 社区精选：blackfalconsw 45s 龙之子风科幻
+│   └── 15-heyrobinai-neon-ronin-45s.md          # 社区精选：heyrobinai 45s 霓虹雨夜浪人对决
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
