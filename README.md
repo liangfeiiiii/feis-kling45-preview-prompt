@@ -547,6 +547,30 @@
       <p><a href="gallery/44-leayaana-glacier-avalanche-29s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/leayaana/status/2134002711708545059">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/45-leayaana-orc-cathedral-lollipop-45s.md">
+        <img src="assets/gallery/45-leayaana-orc-cathedral-lollipop-45s-cover.jpg" alt="45 兽人大教堂夺棒棒糖" width="100%" />
+      </a>
+      <p>
+        <strong>45 · 兽人大教堂夺棒棒糖</strong><br />
+        <sub>作者 <a href="https://x.com/leayaana">Leayana @leayaana</a> · 45s · JSON提示词</sub>
+      </p>
+      <p>千军万马守一根棒棒糖，16 镜 JSON 中段切第一人称跑酷。</p>
+      <p><a href="gallery/45-leayaana-orc-cathedral-lollipop-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/leayaana/status/2133624380936863798">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/46-magsimich-anime-fight-guide-45s.md">
+        <img src="assets/gallery/46-magsimich-anime-fight-guide-45s-cover.jpg" alt="46 动漫对决三段母提示词指南" width="100%" />
+      </a>
+      <p>
+        <strong>46 · 动漫对决三段母提示词指南</strong><br />
+        <sub>作者 <a href="https://x.com/magsimich">magsimich @magsimich</a> · 45s · 母提示词模板</sub>
+      </p>
+      <p>2160 赞长文章：剧本、分镜表、Kling 终稿三段母提示词整套复用。</p>
+      <p><a href="gallery/46-magsimich-anime-fight-guide-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/magsimich/status/2133521935325614472">原帖长文章 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -646,7 +670,9 @@ feis-kling45-preview-prompt/
 │   ├── 41-linaidreams-plastic-chair-dunk-30s.md  # 社区精选：LinAiDreams 塑料椅扣篮翻车 YAML 提示词
 │   ├── 42-charltontechie-flooded-torii-duel-45s.md # 社区精选：Charlton 水没鸟居 sakuga 双剑对决长提示词
 │   ├── 43-endfolding79421-red-sonja-snake-god-45s.md # 社区精选：FoldingEnd 红发索尼娅对蛇神一镜到底
-│   └── 44-leayaana-glacier-avalanche-29s.md # 社区精选：Leayana 冰川断裂雪崩拟真手机实拍
+│   ├── 44-leayaana-glacier-avalanche-29s.md # 社区精选：Leayana 冰川断裂雪崩拟真手机实拍
+│   ├── 45-leayaana-orc-cathedral-lollipop-45s.md # 社区精选：Leayana 兽人大教堂夺棒棒糖 JSON 提示词
+│   └── 46-magsimich-anime-fight-guide-45s.md # 社区精选：magsimich 动漫对决三段母提示词指南
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
