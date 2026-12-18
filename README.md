@@ -128,6 +128,15 @@
       <p><a href="gallery/09-goodmanprotocol-cobalt-armor-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Goodmanprotocol/status/2132544359795146935">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/10-techhalla-summer89-43s.md">
+        <img src="assets/gallery/10-techhalla-summer89-cover.jpg" alt="10 蒸汽波夏日 SUMMER '89" width="100%" />
+      </a>
+      <p>
+        <strong>10 · 蒸汽波夏日《SUMMER '89》</strong><br />
+        <sub>作者 <a href="https://x.com/techhalla">TechHalla @techhalla</a> · 43s · 10 时间段单参考图</sub>
+      </p>
+      <p>磁带 Side A 到 Side B 闭环叙事，火车车窗翻页动画里白马撞进现实。</p>
+      <p><a href="gallery/10-techhalla-summer89-43s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/techhalla/status/2132623978258923588">原帖视频 ↗</a></p>
     </td>
   </tr>
 </table>
@@ -194,7 +203,8 @@ feis-kling45-preview-prompt/
 │   ├── 06-ukiyoe-ronin-fox-45s.md               # 社区精选：古一 45s 竖屏浮世绘剑戟《水月破金面》
 │   ├── 07-akuai33-table-tennis-45s.md           # 社区精选：JIN 45s 手绘乒乓球对决 20 分镜单首帧
 │   ├── 08-techhalla-paper-avalanche-45s.md      # 社区精选：TechHalla 45s 剪纸定格雪崩逃生 13 分镜单首帧
-│   └── 09-goodmanprotocol-cobalt-armor-45s.md   # 社区精选：Saul Goodman 45s 钴蓝机甲着装双参考图
+│   ├── 09-goodmanprotocol-cobalt-armor-45s.md   # 社区精选：Saul Goodman 45s 钴蓝机甲着装双参考图
+│   └── 10-techhalla-summer89-43s.md             # 社区精选：TechHalla 43s 蒸汽波夏日磁带叙事单参考图
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
