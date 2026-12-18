@@ -151,6 +151,30 @@
       <p>MJ 首尾帧定格跳楼与落地，Kling 补 20 秒钩索跑酷，5215 赞。</p>
       <p><a href="gallery/11-mdmadeit-skyrunner-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/mdmadeit/status/2132631621824028955">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/12-yun-monster-rumble-45s.md">
+        <img src="assets/gallery/12-yun-monster-rumble-cover.jpg" alt="12 手绘怪兽大乱斗" width="100%" />
+      </a>
+      <p>
+        <strong>12 · 手绘怪兽大乱斗</strong><br />
+        <sub>作者 <a href="https://x.com/Yun_HDY">Yun @Yun_HDY</a> · 45s · 72 张分镜表</sub>
+      </p>
+      <p>两张 6x6 分镜表作首尾帧，72 个姿势展开成手绘动作大片。</p>
+      <p><a href="gallery/12-yun-monster-rumble-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Yun_HDY/status/2133541561375817912">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/13-craftcapitallab-winter-picturebook-45s.md">
+        <img src="assets/gallery/13-craftcapitallab-winter-picturebook-cover.jpg" alt="13 冬日绘本短片" width="100%" />
+      </a>
+      <p>
+        <strong>13 · 冬日绘本短片</strong><br />
+        <sub>作者 <a href="https://x.com/craftcapitallab">ててつろう @craftcapitallab</a> · 45s · 三コマ打ち</sub>
+      </p>
+      <p>无台词冬日绘本，三コマ打ち手绘帧率，9.4 万播放。</p>
+      <p><a href="gallery/13-craftcapitallab-winter-picturebook-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/craftcapitallab/status/2132813066618470659">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -219,7 +243,9 @@ feis-kling45-preview-prompt/
 │   ├── 08-techhalla-paper-avalanche-45s.md      # 社区精选：TechHalla 45s 剪纸定格雪崩逃生 13 分镜单首帧
 │   ├── 09-goodmanprotocol-cobalt-armor-45s.md   # 社区精选：Saul Goodman 45s 钴蓝机甲着装双参考图
 │   ├── 10-techhalla-summer89-43s.md             # 社区精选：TechHalla 43s 蒸汽波夏日磁带叙事单参考图
-│   └── 11-mdmadeit-skyrunner-20s.md            # 社区精选：MD 20s 屋顶钩索跑酷首尾帧桥接
+│   ├── 11-mdmadeit-skyrunner-20s.md            # 社区精选：MD 20s 屋顶钩索跑酷首尾帧桥接
+│   ├── 12-yun-monster-rumble-45s.md             # 社区精选：Yun 45s 手绘怪兽大乱斗 72 张分镜表
+│   └── 13-craftcapitallab-winter-picturebook-45s.md # 社区精选：ててつろう 45s 冬日绘本三コマ打ち
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
