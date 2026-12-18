@@ -367,7 +367,17 @@
       <p>原创 2D 手绘短片，一致性专节加七段叙事时间码。</p>
       <p><a href="gallery/29-craftiankeskin-boy-alien-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/craftian_keskin/status/2133897607651242323">原帖视频 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/30-zdk-infinity-castle-fight-45s.md">
+        <img src="assets/gallery/30-zdk-infinity-castle-fight-cover.jpg" alt="30 无限城 18 镜对决" width="100%" />
+      </a>
+      <p>
+        <strong>30 · 无限城 18 镜对决</strong><br />
+        <sub>作者 <a href="https://x.com/zdk003zdk">Diko @zdk003zdk</a> · 45s · 18 镜</sub>
+      </p>
+      <p>长文章开源的完整打斗提示词，双人同动与冲击帧分级。</p>
+      <p><a href="gallery/30-zdk-infinity-castle-fight-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/zdk003zdk/status/2133896344322650144">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -453,7 +463,8 @@ feis-kling45-preview-prompt/
 │   ├── 26-berryxia-final-second-42s.md          # 社区精选：berryxia 手绘篮球终场一秒
 │   ├── 27-liyue-ink-wuxia-45s.md                # 社区精选：李岳 水墨武侠参考雾山五行
 │   ├── 28-skyebrows-eye-for-hawk-45s.md         # 社区精选：Skyebrows 白与黑对决参考剑风传奇
-│   └── 29-craftiankeskin-boy-alien-45s.md       # 社区精选：Keskin 男孩与外星生物上学
+│   ├── 29-craftiankeskin-boy-alien-45s.md       # 社区精选：Keskin 男孩与外星生物上学
+│   └── 30-zdk-infinity-castle-fight-45s.md      # 社区精选：Diko 无限城 18 镜对决长文章开源
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
