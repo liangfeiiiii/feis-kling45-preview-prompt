@@ -415,6 +415,54 @@
       <p>参考《浪客行》，无参考图靠文字锁铅笔水彩速写风格。</p>
       <p><a href="gallery/33-aichugo-vagabond-ichijoji-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/AIC_Hugo/status/2133834658768929130">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/34-ponzponz15-nested-worlds-23s.md">
+        <img src="assets/gallery/34-ponzponz15-nested-worlds-23s-cover.jpg" alt="34 嵌套微缩世界" width="100%" />
+      </a>
+      <p>
+        <strong>34 · 嵌套微缩世界一镜变焦</strong><br />
+        <sub>作者 <a href="https://x.com/ponzponz15">ぽんず @ponzponz15</a> · 23s · 一镜到底</sub>
+      </p>
+      <p>宏距变焦穿过层层微缩世界，秒级锚点控节奏。</p>
+      <p><a href="gallery/34-ponzponz15-nested-worlds-23s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ponzponz15/status/2133613376442085645">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/35-imastudio-ccd-cafe-13s.md">
+        <img src="assets/gallery/35-imastudio-ccd-cafe-13s-cover.jpg" alt="35 CCD咖啡馆日常" width="100%" />
+      </a>
+      <p>
+        <strong>35 · CCD 咖啡馆日常</strong><br />
+        <sub>作者 <a href="https://x.com/ImaStudio_ai">Ima Studio @ImaStudio_ai</a> · 13s · 参考图首帧</sub>
+      </p>
+      <p>真实感来自不完美，CCD 手持加五段微表情时间轴。</p>
+      <p><a href="gallery/35-imastudio-ccd-cafe-13s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ImaStudio_ai/status/2133872376689435125">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/36-trendyvers-bronze-bell-45s.md">
+        <img src="assets/gallery/36-trendyvers-bronze-bell-45s-cover.jpg" alt="36 云端巨钟决斗" width="100%" />
+      </a>
+      <p>
+        <strong>36 · 云端巨钟双武者决斗</strong><br />
+        <sub>作者 <a href="https://x.com/trendyvers">Trendy @trendyvers</a> · 45s · 13镜头</sub>
+      </p>
+      <p>场景崩塌当倒计时，物理连续性独立成节。</p>
+      <p><a href="gallery/36-trendyvers-bronze-bell-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/trendyvers/status/2133473521313661030">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/37-awesomevisuals-samurai-cat-30s.md">
+        <img src="assets/gallery/37-awesomevisuals-samurai-cat-30s-cover.jpg" alt="37 武士猫对忍者浣熊" width="100%" />
+      </a>
+      <p>
+        <strong>37 · 武士猫对忍者浣熊</strong><br />
+        <sub>作者 <a href="https://x.com/awesome_visuals">@awesome_visuals</a> · 30s · 短提示词</sub>
+      </p>
+      <p>不到两千字符的完整样本，11 段时间码加喜剧收尾。</p>
+      <p><a href="gallery/37-awesomevisuals-samurai-cat-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/awesome_visuals/status/2133934063111283042">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -505,7 +553,11 @@ feis-kling45-preview-prompt/
 │   ├── 30-zdk-infinity-castle-fight-45s.md      # 社区精选：Diko 无限城 18 镜对决长文章开源
 │   ├── 31-mayz1169-greninja-lucario-45s.md      # 社区精选：Kiki 雨夜神社双雄对决参考宝可梦
 │   ├── 32-pound75423-doraemon-kaguya-45s.md    # 社区精选：Good FortuneX 哆啦A梦对辉夜中文提示词
-│   └── 33-aichugo-vagabond-ichijoji-30s.md      # 社区精选：Hugo 一乘寺一对七十参考浪客行
+│   ├── 33-aichugo-vagabond-ichijoji-30s.md      # 社区精选：Hugo 一乘寺一对七十参考浪客行
+│   ├── 34-ponzponz15-nested-worlds-23s.md        # 社区精选：ぽんず 嵌套微缩世界一镜变焦
+│   ├── 35-imastudio-ccd-cafe-13s.md              # 社区精选：Ima Studio CCD 咖啡馆日常
+│   ├── 36-trendyvers-bronze-bell-45s.md          # 社区精选：Trendy 云端巨钟双武者决斗
+│   └── 37-awesomevisuals-samurai-cat-30s.md      # 社区精选：武士猫对忍者浣熊短提示词样本
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
