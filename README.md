@@ -526,6 +526,7 @@
   <tr>
     <td width="50%" align="left" valign="top">
       <a href="gallery/43-endfolding79421-red-sonja-snake-god-45s.md">
+      └── 44-leayaana-glacier-avalanche-29s.md # 社区精选：Leayana 冰川断裂雪崩拟真手机实拍
         <img src="assets/gallery/43-endfolding79421-red-sonja-snake-god-45s-cover.jpg" alt="43 红发索尼娅对蛇神" width="100%" />
       </a>
       <p>
@@ -535,7 +536,17 @@
       <p>真人黑暗奇幻一镜长片，配乐也按时间段同步写。</p>
       <p><a href="gallery/43-endfolding79421-red-sonja-snake-god-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/EndFolding79421/status/2133968570644082857">原帖视频 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+        <td width="50%" align="left" valign="top">
+      <a href="gallery/44-leayaana-glacier-avalanche-29s.md">
+        <img src="assets/gallery/44-leayaana-glacier-avalanche-29s-cover.jpg" alt="44 冰川断裂雪崩" width="100%" />
+      </a>
+      <p>
+        <strong>44 · 冰川断裂雪崩吞没镜头</strong><br />
+        <sub>作者 <a href="https://x.com/leayaana">Leayana @leayaana</a> · 29s · JSON提示词</sub>
+      </p>
+      <p>不到两千字符的短 JSON，竖屏拟真手机实拍雪崩全过程。</p>
+      <p><a href="gallery/44-leayaana-glacier-avalanche-29s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/leayaana/status/2134002711708545059">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
