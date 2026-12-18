@@ -583,6 +583,41 @@
       <p>原创赛璐璐决战：水的时间差规则先行，22 镜编号时间码。</p>
       <p><a href="gallery/47-tsukasa-oni-no-ko-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/tsukasa_i_140/status/2133759096478376198">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/48-abulu8-flooded-server-cathedral-45s.md">
+        <img src="assets/gallery/48-abulu8-flooded-server-cathedral-45s-cover.jpg" alt="48 积木定格服务器大教堂" width="100%" />
+      </a>
+      <p>
+        <strong>48 · 积木定格《FLOODED SERVER CATHEDRAL》</strong><br />
+        <sub>作者 <a href="https://x.com/abulu8">Syed Abuthahir @abulu8</a> · 45s · 角色参考锁</sub>
+      </p>
+      <p>乐高式积木小人穿越被淹服务器大教堂，参考《黑客帝国》，18 镜时间码。</p>
+      <p><a href="gallery/48-abulu8-flooded-server-cathedral-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/abulu8/status/2134064397677219878">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/49-itspixieverse-glass-crucible-45s.md">
+        <img src="assets/gallery/49-itspixieverse-glass-crucible-45s-cover.jpg" alt="49 熔金大剑对决" width="100%" />
+      </a>
+      <p>
+        <strong>49 · 《THE GLASS CRUCIBLE》熔金大剑对决</strong><br />
+        <sub>作者 <a href="https://x.com/itsPixieVerse">PIXEL @itsPixieVerse</a> · 45s · 首尾帧</sub>
+      </p>
+      <p>手办质感双骑士对决，沙地熔成玻璃，13 段时间码加台词收尾。</p>
+      <p><a href="gallery/49-itspixieverse-glass-crucible-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itsPixieVerse/status/2134057484101062676">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/50-edizkan-how-clouds-are-made-30s.md">
+        <img src="assets/gallery/50-edizkan-how-clouds-are-made-30s-cover.jpg" alt="50 云是怎么造出来的" width="100%" />
+      </a>
+      <p>
+        <strong>50 · 《So this is how clouds are made…》</strong><br />
+        <sub>作者 <a href="https://x.com/edizkan_">Edizkan @edizkan_</a> · 30s · 一镜到底</sub>
+      </p>
+      <p>单参考图一镜到底：白毛小兽潜入水下，气泡升空变成云。</p>
+      <p><a href="gallery/50-edizkan-how-clouds-are-made-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/edizkan_/status/2134057117195583896">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -686,7 +721,10 @@ feis-kling45-preview-prompt/
 │   ├── 44-leayaana-glacier-avalanche-29s.md # 社区精选：Leayana 冰川断裂雪崩拟真手机实拍
 │   ├── 45-leayaana-orc-cathedral-lollipop-45s.md # 社区精选：Leayana 兽人大教堂夺棒棒糖 JSON 提示词
 │   ├── 46-magsimich-anime-fight-guide-45s.md # 社区精选：magsimich 动漫对决三段母提示词指南
-│   └── 47-tsukasa-oni-no-ko-45s.md # 社区精选：つかさ《鬼の子》山峡决战日文提示词
+│   ├── 47-tsukasa-oni-no-ko-45s.md # 社区精选：つかさ《鬼の子》山峡决战日文提示词
+│   ├── 48-abulu8-flooded-server-cathedral-45s.md # 社区精选：abulu8 积木定格服务器大教堂参考黑客帝国
+│   ├── 49-itspixieverse-glass-crucible-45s.md # 社区精选：PIXEL 熔金大剑对决首尾帧
+│   └── 50-edizkan-how-clouds-are-made-30s.md # 社区精选：Edizkan 白毛小兽一镜到底造云
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
