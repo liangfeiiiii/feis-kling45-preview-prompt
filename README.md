@@ -776,6 +776,30 @@
       <p><a href="gallery/63-ginacostag-skate-hillside-town-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ginacostag_/status/2134310235301142830">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/64-primee32-tall-boyfriend-stool-20s.md">
+        <img src="assets/gallery/64-primee32-tall-boyfriend-stool-20s-cover.jpg" alt="64 高个男友够不着踩凳反转" width="100%" />
+      </a>
+      <p>
+        <strong>64 · 高个男友够不着、踩凳反转俯视他</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 20s · 写实真人竖屏一镜</sub>
+      </p>
+      <p>身高差先量化，左右站位锁死，五段时间码不等长。</p>
+      <p><a href="gallery/64-primee32-tall-boyfriend-stool-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2134385897705545834">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/65-itspixieverse-dawncrest-storm-knight-45s.md">
+        <img src="assets/gallery/65-itspixieverse-dawncrest-storm-knight-45s-cover.jpg" alt="65 风暴骑士 DAWNCREST 游戏CG预告" width="100%" />
+      </a>
+      <p>
+        <strong>65 · 风暴骑士《DAWNCREST》单首帧游戏 CG 预告</strong><br />
+        <sub>作者 <a href="https://x.com/itsPixieVerse">PIXEL @itsPixieVerse</a> · 45s · 风格化3D游戏CG</sub>
+      </p>
+      <p>单首帧续接开场，全局光线抽段，13 段分镜每段带音效。</p>
+      <p><a href="gallery/65-itspixieverse-dawncrest-storm-knight-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itsPixieVerse/status/2134386839683563809">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -895,7 +919,9 @@ feis-kling45-preview-prompt/
 │   ├── 60-primee32-kitchen-comeback-20s.md # 社区精选：Primee32 写实真人厨房三连拍反击竖屏短剧
 │   ├── 61-andikur-knife-fight-15s.md    # 社区精选：Andikur 2.5D无描边概念画刀战
 │   ├── 62-imhealmachine-cut-to-black-45s.md # 社区精选：imhealmachine 水墨女剑客拆楼两版提示词
-│   └── 63-ginacostag-skate-hillside-town-45s.md # 社区精选：Gina Acosta 少女滑板滑下山城一镜到底短提示词
+│   ├── 63-ginacostag-skate-hillside-town-45s.md # 社区精选：Gina Acosta 少女滑板滑下山城一镜到底短提示词
+│   ├── 64-primee32-tall-boyfriend-stool-20s.md  # 社区精选：Primee32 高个男友够不着踩凳反转竖屏一镜
+│   └── 65-itspixieverse-dawncrest-storm-knight-45s.md # 社区精选：PIXEL 风暴骑士单首帧游戏CG预告
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
