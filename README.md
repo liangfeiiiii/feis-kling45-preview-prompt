@@ -655,6 +655,17 @@
       <p>一张关键帧单次直出：9 段时间码写完雨夜机甲决战，结尾一句台词收束。</p>
       <p><a href="gallery/53-sexinfochina-warhammer40k-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/sexinfochina/status/2134120868808908812">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/54-iamzvai-tokusatsu-evolution-45s.md">
+        <img src="assets/gallery/54-iamzvai-tokusatsu-evolution-45s-cover.jpg" alt="54 特摄进化变身符文光环对决" width="100%" />
+      </a>
+      <p>
+        <strong>54 · 无武器特摄进化变身 30 镜</strong><br />
+        <sub>作者 <a href="https://x.com/iamzvai">iamzv @iamzvai</a> · 45s · 5 图参考</sub>
+      </p>
+      <p>5 张参考图分工锁变身前后：30 镜每镜 1.5 秒，能力 A/B 编号逐级解锁。</p>
+      <p><a href="gallery/54-iamzvai-tokusatsu-evolution-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/iamzvai/status/2134151748591710358">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -764,7 +775,8 @@ feis-kling45-preview-prompt/
 │   ├── 50-edizkan-how-clouds-are-made-30s.md # 社区精选：Edizkan 白毛小兽一镜到底造云
 │   ├── 51-janmexico-ember-kitchen-45s.md # 社区精选：Jan 写实美食广告火焰厨房14镜
 │   ├── 52-tomw852-out-of-my-way-45s.md # 社区精选：TomW 精灵少女重力 sakuga 拆地铁怪
-│   └── 53-sexinfochina-warhammer40k-45s.md # 社区精选：AI大骆驼 战锤40K三幕长镜头单关键帧
+│   ├── 53-sexinfochina-warhammer40k-45s.md # 社区精选：AI大骆驼 战锤40K三幕长镜头单关键帧
+│   └── 54-iamzvai-tokusatsu-evolution-45s.md # 社区精选：iamzv 无武器特摄进化变身30镜5图参考
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
