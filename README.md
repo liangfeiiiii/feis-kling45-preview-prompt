@@ -643,6 +643,19 @@
       <p><a href="gallery/52-tomw852-out-of-my-way-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Tomw852/status/2134093104445628747">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/53-sexinfochina-warhammer40k-45s.md">
+        <img src="assets/gallery/53-sexinfochina-warhammer40k-45s-cover.jpg" alt="53 战锤40K极限战士列队" width="100%" />
+      </a>
+      <p>
+        <strong>53 · 战锤 40K 三幕长镜头《For the Emperor》</strong><br />
+        <sub>作者 <a href="https://x.com/sexinfochina">AI大骆驼 @sexinfochina</a> · 45s · 单关键帧</sub>
+      </p>
+      <p>一张关键帧单次直出：9 段时间码写完雨夜机甲决战，结尾一句台词收束。</p>
+      <p><a href="gallery/53-sexinfochina-warhammer40k-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/sexinfochina/status/2134120868808908812">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -750,7 +763,8 @@ feis-kling45-preview-prompt/
 │   ├── 49-itspixieverse-glass-crucible-45s.md # 社区精选：PIXEL 熔金大剑对决首尾帧
 │   ├── 50-edizkan-how-clouds-are-made-30s.md # 社区精选：Edizkan 白毛小兽一镜到底造云
 │   ├── 51-janmexico-ember-kitchen-45s.md # 社区精选：Jan 写实美食广告火焰厨房14镜
-│   └── 52-tomw852-out-of-my-way-45s.md # 社区精选：TomW 精灵少女重力 sakuga 拆地铁怪
+│   ├── 52-tomw852-out-of-my-way-45s.md # 社区精选：TomW 精灵少女重力 sakuga 拆地铁怪
+│   └── 53-sexinfochina-warhammer40k-45s.md # 社区精选：AI大骆驼 战锤40K三幕长镜头单关键帧
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
