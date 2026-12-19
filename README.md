@@ -704,6 +704,30 @@
       <p><a href="gallery/57-anjmaxx-shibuya-swordsmen-36s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/anjmaxx/status/2134199227677040842">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/58-nicuks-cyborg-geisha-dragons-45s.md">
+        <img src="assets/gallery/58-nicuks-cyborg-geisha-dragons-45s-cover.jpg" alt="58 赛博艺伎与双龙41镜对决" width="100%" />
+      </a>
+      <p>
+        <strong>58 · 赛博艺伎与双龙 41 镜对决</strong><br />
+        <sub>作者 <a href="https://x.com/Nicuks_">Nico Kohl @Nicuks_</a> · 45s · 纯文生零参考图</sub>
+      </p>
+      <p>41 镜硬切塞进 45 秒：每镜 CAMERA/MOVE 加逐秒 ACT、FACE、BODY 三条动作链。</p>
+      <p><a href="gallery/58-nicuks-cyborg-geisha-dragons-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Nicuks_/status/2134265053801296317">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/59-abulu8-brickstreet-burn-45s.md">
+        <img src="assets/gallery/59-abulu8-brickstreet-burn-45s-cover.jpg" alt="59 积木小镇枪战 BRICKSTREET BURN" width="100%" />
+      </a>
+      <p>
+        <strong>59 · 积木小镇枪战《BRICKSTREET BURN》</strong><br />
+        <sub>作者 <a href="https://x.com/abulu8">Syed Abuthahir @abulu8</a> · 45s · 手持 DV 积木动画</sub>
+      </p>
+      <p>八段式先锁后拍：对白地图、手持瑕疵、谁不在画内，逐项写死。</p>
+      <p><a href="gallery/59-abulu8-brickstreet-burn-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/abulu8/status/2134273613725667623">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -817,7 +841,9 @@ feis-kling45-preview-prompt/
 │   ├── 54-iamzvai-tokusatsu-evolution-45s.md # 社区精选：iamzv 无武器特摄进化变身30镜5图参考
 │   ├── 55-kaizenbuild-kiiro-eme-chase-32s.md # 社区精选：Kaizen Kiiro与EME屋顶追逐救猫JSON提示词
 │   ├── 56-mrdascreates-radio-static-sakuga-30s.md # 社区精选：Mr Das 电台静电怪glitch sakuga短提示词
-│   └── 57-anjmaxx-shibuya-swordsmen-36s.md # 社区精选：anj 涩谷十字路口双剑客16镜时间表
+│   ├── 57-anjmaxx-shibuya-swordsmen-36s.md # 社区精选：anj 涩谷十字路口双剑客16镜时间表
+│   ├── 58-nicuks-cyborg-geisha-dragons-45s.md # 社区精选：Nico Kohl 赛博艺伎双龙41镜逐秒动作链
+│   └── 59-abulu8-brickstreet-burn-45s.md # 社区精选：abulu8 积木小镇枪战手持DV八段式
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
