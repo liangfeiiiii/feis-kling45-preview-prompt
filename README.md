@@ -667,7 +667,32 @@
       <p><a href="gallery/54-iamzvai-tokusatsu-evolution-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/iamzvai/status/2134151748591710358">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/55-kaizenbuild-kiiro-eme-chase-32s.md">
+        <img src="assets/gallery/55-kaizenbuild-kiiro-eme-chase-32s-cover.jpg" alt="55 Kiiro 与 EME 屋顶追逐" width="100%" />
+      </a>
+      <p>
+        <strong>55 · 屋顶追逐救猫《Kiiro vs EME》</strong><br />
+        <sub>作者 <a href="https://x.com/kaizenbuild">Kaizen @kaizenbuild</a> · 32s · 单首帧 JSON</sub>
+      </p>
+      <p>高速段光点化、三段慢动作露脸：15 镜 JSON 加独立音频时间轴。</p>
+      <p><a href="gallery/55-kaizenbuild-kiiro-eme-chase-32s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/kaizenbuild/status/2134181464866435359">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/56-mrdascreates-radio-static-sakuga-30s.md">
+        <img src="assets/gallery/56-mrdascreates-radio-static-sakuga-30s-cover.jpg" alt="56 电台静电怪 glitch sakuga" width="100%" />
+      </a>
+      <p>
+        <strong>56 · 电台静电怪 glitch sakuga</strong><br />
+        <sub>作者 <a href="https://x.com/MrDasCreates">Mr Das @MrDasCreates</a> · 30s · 首帧绑定</sub>
+      </p>
+      <p>三千多字符写完 30 秒：压抑、glitch 混战、模拟胶片收尾三段切换。</p>
+      <p><a href="gallery/56-mrdascreates-radio-static-sakuga-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MrDasCreates/status/2134182809262829827">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
+
 
 ---
 
@@ -776,7 +801,9 @@ feis-kling45-preview-prompt/
 │   ├── 51-janmexico-ember-kitchen-45s.md # 社区精选：Jan 写实美食广告火焰厨房14镜
 │   ├── 52-tomw852-out-of-my-way-45s.md # 社区精选：TomW 精灵少女重力 sakuga 拆地铁怪
 │   ├── 53-sexinfochina-warhammer40k-45s.md # 社区精选：AI大骆驼 战锤40K三幕长镜头单关键帧
-│   └── 54-iamzvai-tokusatsu-evolution-45s.md # 社区精选：iamzv 无武器特摄进化变身30镜5图参考
+│   ├── 54-iamzvai-tokusatsu-evolution-45s.md # 社区精选：iamzv 无武器特摄进化变身30镜5图参考
+│   ├── 55-kaizenbuild-kiiro-eme-chase-32s.md # 社区精选：Kaizen Kiiro与EME屋顶追逐救猫JSON提示词
+│   └── 56-mrdascreates-radio-static-sakuga-30s.md # 社区精选：Mr Das 电台静电怪glitch sakuga短提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
