@@ -765,6 +765,15 @@
       <p><a href="gallery/62-imhealmachine-cut-to-black-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/imhealmachine/status/2134283494721536183">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/63-ginacostag-skate-hillside-town-45s.md">
+        <img src="assets/gallery/63-ginacostag-skate-hillside-town-45s-cover.jpg" alt="63 少女滑板滑下山城一镜到底" width="100%" />
+      </a>
+      <p>
+        <strong>63 · 少女滑板滑下山城一镜到底</strong><br />
+        <sub>作者 <a href="https://x.com/ginacostag_">Gina Acosta @ginacostag_</a> · 45s · 手绘动画一镜到底</sub>
+      </p>
+      <p>一句提示词无参考图跑满 45 秒，地标当节拍，终点写明停法。</p>
+      <p><a href="gallery/63-ginacostag-skate-hillside-town-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ginacostag_/status/2134310235301142830">原帖视频 ↗</a></p>
     </td>
   </tr>
 </table>
@@ -885,7 +894,8 @@ feis-kling45-preview-prompt/
 │   ├── 59-abulu8-brickstreet-burn-45s.md # 社区精选：abulu8 积木小镇枪战手持DV八段式
 │   ├── 60-primee32-kitchen-comeback-20s.md # 社区精选：Primee32 写实真人厨房三连拍反击竖屏短剧
 │   ├── 61-andikur-knife-fight-15s.md    # 社区精选：Andikur 2.5D无描边概念画刀战
-│   └── 62-imhealmachine-cut-to-black-45s.md # 社区精选：imhealmachine 水墨女剑客拆楼两版提示词
+│   ├── 62-imhealmachine-cut-to-black-45s.md # 社区精选：imhealmachine 水墨女剑客拆楼两版提示词
+│   └── 63-ginacostag-skate-hillside-town-45s.md # 社区精选：Gina Acosta 少女滑板滑下山城一镜到底短提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
