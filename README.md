@@ -619,6 +619,30 @@
       <p><a href="gallery/50-edizkan-how-clouds-are-made-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/edizkan_/status/2134057117195583896">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/51-janmexico-ember-kitchen-45s.md">
+        <img src="assets/gallery/51-janmexico-ember-kitchen-45s-cover.jpg" alt="51 火焰厨房14镜" width="100%" />
+      </a>
+      <p>
+        <strong>51 · 《Ember Kitchen》火焰厨房 14 镜</strong><br />
+        <sub>作者 <a href="https://x.com/janmexico">Jan @janmexico</a> · 45s · 文生视频</sub>
+      </p>
+      <p>写实美食广告：胶片器材先行，14 镜每镜一个卖点，无音乐纯现场音。</p>
+      <p><a href="gallery/51-janmexico-ember-kitchen-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2134091670119411964">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/52-tomw852-out-of-my-way-45s.md">
+        <img src="assets/gallery/52-tomw852-out-of-my-way-45s-cover.jpg" alt="52 精灵少女重力拆地铁怪" width="100%" />
+      </a>
+      <p>
+        <strong>52 · 《Out of my way》重力 sakuga</strong><br />
+        <sub>作者 <a href="https://x.com/Tomw852">Tom𝕎 @Tomw852</a> · 45s · 单首帧</sub>
+      </p>
+      <p>MJ v9 首帧加一手一线锁：精灵少女用方向重力拆解地铁怪物。</p>
+      <p><a href="gallery/52-tomw852-out-of-my-way-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Tomw852/status/2134093104445628747">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -724,7 +748,9 @@ feis-kling45-preview-prompt/
 │   ├── 47-tsukasa-oni-no-ko-45s.md # 社区精选：つかさ《鬼の子》山峡决战日文提示词
 │   ├── 48-abulu8-flooded-server-cathedral-45s.md # 社区精选：abulu8 积木定格服务器大教堂参考黑客帝国
 │   ├── 49-itspixieverse-glass-crucible-45s.md # 社区精选：PIXEL 熔金大剑对决首尾帧
-│   └── 50-edizkan-how-clouds-are-made-30s.md # 社区精选：Edizkan 白毛小兽一镜到底造云
+│   ├── 50-edizkan-how-clouds-are-made-30s.md # 社区精选：Edizkan 白毛小兽一镜到底造云
+│   ├── 51-janmexico-ember-kitchen-45s.md # 社区精选：Jan 写实美食广告火焰厨房14镜
+│   └── 52-tomw852-out-of-my-way-45s.md # 社区精选：TomW 精灵少女重力 sakuga 拆地铁怪
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
