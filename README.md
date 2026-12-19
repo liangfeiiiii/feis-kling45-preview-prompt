@@ -728,6 +728,45 @@
       <p><a href="gallery/59-abulu8-brickstreet-burn-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/abulu8/status/2134273613725667623">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/60-primee32-kitchen-comeback-20s.md">
+        <img src="assets/gallery/60-primee32-kitchen-comeback-20s-cover.jpg" alt="60 厨房三连拍反击短剧" width="100%" />
+      </a>
+      <p>
+        <strong>60 · 厨房三连拍反击短剧</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 20s · 写实真人竖屏</sub>
+      </p>
+      <p>媒介声明放第一段，硬切点写到小数秒，左右手逐镜锁定。</p>
+      <p><a href="gallery/60-primee32-kitchen-comeback-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2134289246240243784">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/61-andikur-knife-fight-15s.md">
+        <img src="assets/gallery/61-andikur-knife-fight-15s-cover.jpg" alt="61 2.5D无描边概念画刀战" width="100%" />
+      </a>
+      <p>
+        <strong>61 · 2.5D 无描边概念画刀战</strong><br />
+        <sub>作者 <a href="https://x.com/Andikur_x">Andikur @Andikur_x</a> · 15s · 无描边数字绘画</sub>
+      </p>
+      <p>画风用未完成感定义，特效全靠笔触，力量体系锁死物理层。</p>
+      <p><a href="gallery/61-andikur-knife-fight-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Andikur_x/status/2134287326411161969">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/62-imhealmachine-cut-to-black-45s.md">
+        <img src="assets/gallery/62-imhealmachine-cut-to-black-45s-cover.jpg" alt="62 水墨女剑客拆楼 Cut to Black" width="100%" />
+      </a>
+      <p>
+        <strong>62 · 水墨女剑客拆楼《Cut to Black》</strong><br />
+        <sub>作者 <a href="https://x.com/imhealmachine">imhealingmachine @imhealmachine</a> · 45s · 炭笔水墨两版提示词</sub>
+      </p>
+      <p>First Try 与 Second Try 两版全文对照，设定表首图加轴线锁定。</p>
+      <p><a href="gallery/62-imhealmachine-cut-to-black-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/imhealmachine/status/2134283494721536183">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+    </td>
+  </tr>
 </table>
 
 
@@ -843,7 +882,10 @@ feis-kling45-preview-prompt/
 │   ├── 56-mrdascreates-radio-static-sakuga-30s.md # 社区精选：Mr Das 电台静电怪glitch sakuga短提示词
 │   ├── 57-anjmaxx-shibuya-swordsmen-36s.md # 社区精选：anj 涩谷十字路口双剑客16镜时间表
 │   ├── 58-nicuks-cyborg-geisha-dragons-45s.md # 社区精选：Nico Kohl 赛博艺伎双龙41镜逐秒动作链
-│   └── 59-abulu8-brickstreet-burn-45s.md # 社区精选：abulu8 积木小镇枪战手持DV八段式
+│   ├── 59-abulu8-brickstreet-burn-45s.md # 社区精选：abulu8 积木小镇枪战手持DV八段式
+│   ├── 60-primee32-kitchen-comeback-20s.md # 社区精选：Primee32 写实真人厨房三连拍反击竖屏短剧
+│   ├── 61-andikur-knife-fight-15s.md    # 社区精选：Andikur 2.5D无描边概念画刀战
+│   └── 62-imhealmachine-cut-to-black-45s.md # 社区精选：imhealmachine 水墨女剑客拆楼两版提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
