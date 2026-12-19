@@ -691,6 +691,19 @@
       <p><a href="gallery/56-mrdascreates-radio-static-sakuga-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MrDasCreates/status/2134182809262829827">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/57-anjmaxx-shibuya-swordsmen-36s.md">
+        <img src="assets/gallery/57-anjmaxx-shibuya-swordsmen-36s-cover.jpg" alt="57 涩谷十字路口双剑客对决" width="100%" />
+      </a>
+      <p>
+        <strong>57 · 涩谷十字路口双剑客对决</strong><br />
+        <sub>作者 <a href="https://x.com/anjmaxx">anj @anjmaxx</a> · 36s · 单条提示词</sub>
+      </p>
+      <p>16 镜逐秒时间表先行：角色、焦段、音频全锁定，慢动作只给穿身一瞬。</p>
+      <p><a href="gallery/57-anjmaxx-shibuya-swordsmen-36s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/anjmaxx/status/2134199227677040842">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -803,7 +816,8 @@ feis-kling45-preview-prompt/
 │   ├── 53-sexinfochina-warhammer40k-45s.md # 社区精选：AI大骆驼 战锤40K三幕长镜头单关键帧
 │   ├── 54-iamzvai-tokusatsu-evolution-45s.md # 社区精选：iamzv 无武器特摄进化变身30镜5图参考
 │   ├── 55-kaizenbuild-kiiro-eme-chase-32s.md # 社区精选：Kaizen Kiiro与EME屋顶追逐救猫JSON提示词
-│   └── 56-mrdascreates-radio-static-sakuga-30s.md # 社区精选：Mr Das 电台静电怪glitch sakuga短提示词
+│   ├── 56-mrdascreates-radio-static-sakuga-30s.md # 社区精选：Mr Das 电台静电怪glitch sakuga短提示词
+│   └── 57-anjmaxx-shibuya-swordsmen-36s.md # 社区精选：anj 涩谷十字路口双剑客16镜时间表
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
