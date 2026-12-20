@@ -896,6 +896,21 @@
       <p><a href="gallery/73-heyabhishek-lost-wind-chime-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HeyAbhishek/status/2134624136303722518">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/74-pound75423-tesla-vs-edison-45s.md">
+        <img src="assets/gallery/74-pound75423-tesla-vs-edison-45s-cover.jpg" alt="74 特斯拉对爱迪生电流之战一镜到底" width="100%" />
+      </a>
+      <p>
+        <strong>74 · 特斯拉对爱迪生 电流之战一镜到底</strong><br />
+        <sub>作者 <a href="https://x.com/pound75423">Good FortuneX @pound75423</a> · 45s · 一镜到底</sub>
+      </p>
+      <p>暖黄对冷白灯光当记分牌，六段分秒叙事，三句台词收尾。</p>
+      <p><a href="gallery/74-pound75423-tesla-vs-edison-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/pound75423/status/2134651364303421664">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+    </td>
+  </tr>
 </table>
 
 
@@ -1026,7 +1041,8 @@ feis-kling45-preview-prompt/
 │   ├── 70-ponzponz15-taisho-romance-26s.md     # 社区精选：ぽんず 大正浪漫无限推镜一镜到底
 │   ├── 71-primee32-roses-vs-daisy-24s.md       # 社区精选：Primee32 50朵玫瑰对1朵雏菊双线对比
 │   ├── 72-tngtng192073-eva-unit01-awakening-7s.md  # 社区精选：Wasabi Bear EVA初号机觉醒纯文生
-│   └── 73-heyabhishek-lost-wind-chime-15s.md    # 社区精选：HeyAbhishek 分镜板到成片风铃短片
+│   ├── 73-heyabhishek-lost-wind-chime-15s.md    # 社区精选：HeyAbhishek 分镜板到成片风铃短片
+│   └── 74-pound75423-tesla-vs-edison-45s.md     # 社区精选：Good FortuneX 特斯拉对爱迪生电流之战一镜到底
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
