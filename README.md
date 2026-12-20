@@ -824,6 +824,30 @@
       <p><a href="gallery/67-milk75423-colonel-vs-clown-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/milk75423/status/2134495712893403553">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/68-nicuks-clan-head-iron-fan-45s.md">
+        <img src="assets/gallery/68-nicuks-clan-head-iron-fan-45s-cover.jpg" alt="68 宗族女首领铁扇迎战夜袭者" width="100%" />
+      </a>
+      <p>
+        <strong>68 · 宗族女首领铁扇迎战夜袭者</strong><br />
+        <sub>作者 <a href="https://x.com/Nicuks_">Nico Kohl @Nicuks_</a> · 45s · 2.5D动画纯文生</sub>
+      </p>
+      <p>零参考图 36 镜硬切，逐秒 ACT/FACE/BODY，发型与烟的状态锁。</p>
+      <p><a href="gallery/68-nicuks-clan-head-iron-fan-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Nicuks_/status/2134562368688734439">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/69-mgfx29-ink-monk-red-threads-45s.md">
+        <img src="assets/gallery/69-mgfx29-ink-monk-red-threads-45s-cover.jpg" alt="69 水墨僧对红线傀儡" width="100%" />
+      </a>
+      <p>
+        <strong>69 · 水墨僧对红线傀儡</strong><br />
+        <sub>作者 <a href="https://x.com/mgfx29">MUSTAFA @mgfx29</a> · 45s · 2.5D动画首尾帧</sub>
+      </p>
+      <p>约 30 短镜硬切，能力物理化，黑墨对红线，血月睁眼收尾。</p>
+      <p><a href="gallery/69-mgfx29-ink-monk-red-threads-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/mgfx29/status/2134563333751918783">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -947,7 +971,9 @@ feis-kling45-preview-prompt/
 │   ├── 64-primee32-tall-boyfriend-stool-20s.md  # 社区精选：Primee32 高个男友够不着踩凳反转竖屏一镜
 │   ├── 65-itspixieverse-dawncrest-storm-knight-45s.md # 社区精选：PIXEL 风暴骑士单首帧游戏CG预告
 │   ├── 66-janmexico-neon-supercar-chase-45s.md # 社区精选：Jan 霓虹雨夜双超跑城市追逐
-│   └── 67-milk75423-colonel-vs-clown-45s.md  # 社区精选：POUND 巴黎街头炸鸡爷爷对决汉堡小丑
+│   ├── 67-milk75423-colonel-vs-clown-45s.md  # 社区精选：POUND 巴黎街头炸鸡爷爷对决汉堡小丑
+│   ├── 68-nicuks-clan-head-iron-fan-45s.md  # 社区精选：Nico Kohl 宗族女首领铁扇迎战夜袭者
+│   └── 69-mgfx29-ink-monk-red-threads-45s.md  # 社区精选：MUSTAFA 水墨僧对红线傀儡
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
