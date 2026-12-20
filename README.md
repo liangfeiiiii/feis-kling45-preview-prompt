@@ -920,6 +920,30 @@
       <p><a href="gallery/75-goodmanprotocol-cabaret-concert-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Goodmanprotocol/status/2134664373356650588">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/76-primee32-caesar-cleopatra-bathroom-25s.md">
+        <img src="assets/gallery/76-primee32-caesar-cleopatra-bathroom-25s-cover.jpg" alt="76 凯撒被赶出浴室抱爆米花" width="100%" />
+      </a>
+      <p>
+        <strong>76 · 凯撒被赶出浴室，抱着爆米花回来</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 25s · 写实真人喜剧短剧</sub>
+      </p>
+      <p>11 镜硬切时间点写死，每镜一动作一句台词，爆米花桶当包袱道具。</p>
+      <p><a href="gallery/76-primee32-caesar-cleopatra-bathroom-25s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2134693769366630785">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/77-leayaana-hotel-elevator-lipstick-10s.md">
+        <img src="assets/gallery/77-leayaana-hotel-elevator-lipstick-10s-cover.jpg" alt="77 老酒店电梯涂口红转头直视镜头" width="100%" />
+      </a>
+      <p>
+        <strong>77 · 老酒店电梯涂完口红，转头直视镜头</strong><br />
+        <sub>作者 <a href="https://x.com/leayaana">Leayana @leayaana</a> · 10s · JSON 字段化提示词</sub>
+      </p>
+      <p>九字段 JSON 拆工种，四拍小动作链，缓慢推镜落到直视镜头。</p>
+      <p><a href="gallery/77-leayaana-hotel-elevator-lipstick-10s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/leayaana/status/2134696329960153282">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1052,7 +1076,9 @@ feis-kling45-preview-prompt/
 │   ├── 72-tngtng192073-eva-unit01-awakening-7s.md  # 社区精选：Wasabi Bear EVA初号机觉醒纯文生
 │   ├── 73-heyabhishek-lost-wind-chime-15s.md    # 社区精选：HeyAbhishek 分镜板到成片风铃短片
 │   ├── 74-pound75423-tesla-vs-edison-45s.md     # 社区精选：Good FortuneX 特斯拉对爱迪生电流之战一镜到底
-│   └── 75-goodmanprotocol-cabaret-concert-45s.md # 社区精选：Saul Goodman 午夜歌舞厅红羽扇演唱会
+│   ├── 75-goodmanprotocol-cabaret-concert-45s.md # 社区精选：Saul Goodman 午夜歌舞厅红羽扇演唱会
+│   ├── 76-primee32-caesar-cleopatra-bathroom-25s.md # 社区精选：Primee32 凯撒克利奥帕特拉浴室喜剧短剧
+│   └── 77-leayaana-hotel-elevator-lipstick-10s.md # 社区精选：Leayana 老酒店电梯涂口红JSON提示词
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
