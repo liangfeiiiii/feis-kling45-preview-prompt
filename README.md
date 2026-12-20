@@ -848,6 +848,30 @@
       <p><a href="gallery/69-mgfx29-ink-monk-red-threads-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/mgfx29/status/2134563333751918783">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/70-ponzponz15-taisho-romance-26s.md">
+        <img src="assets/gallery/70-ponzponz15-taisho-romance-26s-cover.jpg" alt="70 大正浪漫无限推镜一镜到底" width="100%" />
+      </a>
+      <p>
+        <strong>70 · 大正浪漫无限推镜一镜到底</strong><br />
+        <sub>作者 <a href="https://x.com/ponzponz15">ぽんず @ponzponz15</a> · 26s · 手绘2D一镜到底</sub>
+      </p>
+      <p>唱针到裙摆琴键到袖口跑道，嵌套 Zoom 只拉远一次揭晓。</p>
+      <p><a href="gallery/70-ponzponz15-taisho-romance-26s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ponzponz15/status/2134591789365670358">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/71-primee32-roses-vs-daisy-24s.md">
+        <img src="assets/gallery/71-primee32-roses-vs-daisy-24s-cover.jpg" alt="71 50朵玫瑰对1朵雏菊双线对比" width="100%" />
+      </a>
+      <p>
+        <strong>71 · 50 朵玫瑰对 1 朵雏菊双线对比</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 24s · 竖屏真人感</sub>
+      </p>
+      <p>冷暖光分双线，五镜硬切写到小数点，分屏收尾合并。</p>
+      <p><a href="gallery/71-primee32-roses-vs-daisy-24s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2134585955038154945">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -973,7 +997,9 @@ feis-kling45-preview-prompt/
 │   ├── 66-janmexico-neon-supercar-chase-45s.md # 社区精选：Jan 霓虹雨夜双超跑城市追逐
 │   ├── 67-milk75423-colonel-vs-clown-45s.md  # 社区精选：POUND 巴黎街头炸鸡爷爷对决汉堡小丑
 │   ├── 68-nicuks-clan-head-iron-fan-45s.md  # 社区精选：Nico Kohl 宗族女首领铁扇迎战夜袭者
-│   └── 69-mgfx29-ink-monk-red-threads-45s.md  # 社区精选：MUSTAFA 水墨僧对红线傀儡
+│   ├── 69-mgfx29-ink-monk-red-threads-45s.md  # 社区精选：MUSTAFA 水墨僧对红线傀儡
+│   ├── 70-ponzponz15-taisho-romance-26s.md     # 社区精选：ぽんず 大正浪漫无限推镜一镜到底
+│   └── 71-primee32-roses-vs-daisy-24s.md       # 社区精选：Primee32 50朵玫瑰对1朵雏菊双线对比
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
