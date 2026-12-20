@@ -944,6 +944,30 @@
       <p><a href="gallery/77-leayaana-hotel-elevator-lipstick-10s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/leayaana/status/2134696329960153282">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/78-edizkan-last-forest-queen-30s.md">
+        <img src="assets/gallery/78-edizkan-last-forest-queen-30s-cover.jpg" alt="78 最后的森林女王巨兽低头群兽跪拜" width="100%" />
+      </a>
+      <p>
+        <strong>78 · 最后的森林女王，群兽跪拜成浪</strong><br />
+        <sub>作者 <a href="https://x.com/edizkan_">Edizkan @edizkan_</a> · 30s · 暗黑奇幻单段运镜链</sub>
+      </p>
+      <p>一条提示词一条运镜链，巨兽低头臣服，跪拜像波浪扩散进森林。</p>
+      <p><a href="gallery/78-edizkan-last-forest-queen-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/edizkan_/status/2134779628132970904">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/79-yeshanghui-mendeleev-vs-darwin-30s.md">
+        <img src="assets/gallery/79-yeshanghui-mendeleev-vs-darwin-30s-cover.jpg" alt="79 门捷列夫对达尔文元素周期表对生命树" width="100%" />
+      </a>
+      <p>
+        <strong>79 · 门捷列夫 vs 达尔文，13 镜 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/yeshanghui">HaiMo 星然 @yeshanghui</a> · 30s · 二维手绘动作戏</sub>
+      </p>
+      <p>三张参考图分工，受力反馈写到帧，一小块弧片埋全片伏笔。</p>
+      <p><a href="gallery/79-yeshanghui-mendeleev-vs-darwin-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/yeshanghui/status/2134789121315057750">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1078,7 +1102,9 @@ feis-kling45-preview-prompt/
 │   ├── 74-pound75423-tesla-vs-edison-45s.md     # 社区精选：Good FortuneX 特斯拉对爱迪生电流之战一镜到底
 │   ├── 75-goodmanprotocol-cabaret-concert-45s.md # 社区精选：Saul Goodman 午夜歌舞厅红羽扇演唱会
 │   ├── 76-primee32-caesar-cleopatra-bathroom-25s.md # 社区精选：Primee32 凯撒克利奥帕特拉浴室喜剧短剧
-│   └── 77-leayaana-hotel-elevator-lipstick-10s.md # 社区精选：Leayana 老酒店电梯涂口红JSON提示词
+│   ├── 77-leayaana-hotel-elevator-lipstick-10s.md # 社区精选：Leayana 老酒店电梯涂口红JSON提示词
+│   ├── 78-edizkan-last-forest-queen-30s.md # 社区精选：Edizkan 最后的森林女王群兽跪拜
+│   └── 79-yeshanghui-mendeleev-vs-darwin-30s.md # 社区精选：HaiMo星然 门捷列夫对达尔文13镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
