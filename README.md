@@ -872,7 +872,32 @@
       <p><a href="gallery/71-primee32-roses-vs-daisy-24s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2134585955038154945">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/72-tngtng192073-eva-unit01-awakening-7s.md">
+        <img src="assets/gallery/72-tngtng192073-eva-unit01-awakening-7s-cover.jpg" alt="72 EVA初号机觉醒纯文生" width="100%" />
+      </a>
+      <p>
+        <strong>72 · EVA 初号机觉醒 7 秒纯文生</strong><br />
+        <sub>作者 <a href="https://x.com/tngtng192073">Wasabi Bear @tngtng192073</a> · 7s · 纯文生视频</sub>
+      </p>
+      <p>无垫图五段时间码，灵魂巨影慢半拍同步，VHS 干扰绑事件。</p>
+      <p><a href="gallery/72-tngtng192073-eva-unit01-awakening-7s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/tngtng192073/status/2134609109760774209">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/73-heyabhishek-lost-wind-chime-15s.md">
+        <img src="assets/gallery/73-heyabhishek-lost-wind-chime-15s-cover.jpg" alt="73 The Lost Wind Chime分镜板到成片" width="100%" />
+      </a>
+      <p>
+        <strong>73 · The Lost Wind Chime 分镜板到成片</strong><br />
+        <sub>作者 <a href="https://x.com/HeyAbhishek">Abhishek @HeyAbhishek</a> · 15s · 分镜板工作流</sub>
+      </p>
+      <p>一张开发板锁角色与八镜，首帧重绘，焦段逐格对位。</p>
+      <p><a href="gallery/73-heyabhishek-lost-wind-chime-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HeyAbhishek/status/2134624136303722518">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
+
 
 
 ---
@@ -999,7 +1024,9 @@ feis-kling45-preview-prompt/
 │   ├── 68-nicuks-clan-head-iron-fan-45s.md  # 社区精选：Nico Kohl 宗族女首领铁扇迎战夜袭者
 │   ├── 69-mgfx29-ink-monk-red-threads-45s.md  # 社区精选：MUSTAFA 水墨僧对红线傀儡
 │   ├── 70-ponzponz15-taisho-romance-26s.md     # 社区精选：ぽんず 大正浪漫无限推镜一镜到底
-│   └── 71-primee32-roses-vs-daisy-24s.md       # 社区精选：Primee32 50朵玫瑰对1朵雏菊双线对比
+│   ├── 71-primee32-roses-vs-daisy-24s.md       # 社区精选：Primee32 50朵玫瑰对1朵雏菊双线对比
+│   ├── 72-tngtng192073-eva-unit01-awakening-7s.md  # 社区精选：Wasabi Bear EVA初号机觉醒纯文生
+│   └── 73-heyabhishek-lost-wind-chime-15s.md    # 社区精选：HeyAbhishek 分镜板到成片风铃短片
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
