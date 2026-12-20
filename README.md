@@ -800,6 +800,19 @@
       <p><a href="gallery/65-itspixieverse-dawncrest-storm-knight-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itsPixieVerse/status/2134386839683563809">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/66-janmexico-neon-supercar-chase-45s.md">
+        <img src="assets/gallery/66-janmexico-neon-supercar-chase-45s-cover.jpg" alt="66 霓虹雨夜双超跑城市追逐" width="100%" />
+      </a>
+      <p>
+        <strong>66 · 霓虹雨夜双超跑城市追逐</strong><br />
+        <sub>作者 <a href="https://x.com/janmexico">Jan @janmexico</a> · 45s · 写实胶片感文生视频</sub>
+      </p>
+      <p>胶片参数头定质感，14 镜每镜一个运镜动作，无音乐纯现场声。</p>
+      <p><a href="gallery/66-janmexico-neon-supercar-chase-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2134454031758115252">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -921,7 +934,8 @@ feis-kling45-preview-prompt/
 │   ├── 62-imhealmachine-cut-to-black-45s.md # 社区精选：imhealmachine 水墨女剑客拆楼两版提示词
 │   ├── 63-ginacostag-skate-hillside-town-45s.md # 社区精选：Gina Acosta 少女滑板滑下山城一镜到底短提示词
 │   ├── 64-primee32-tall-boyfriend-stool-20s.md  # 社区精选：Primee32 高个男友够不着踩凳反转竖屏一镜
-│   └── 65-itspixieverse-dawncrest-storm-knight-45s.md # 社区精选：PIXEL 风暴骑士单首帧游戏CG预告
+│   ├── 65-itspixieverse-dawncrest-storm-knight-45s.md # 社区精选：PIXEL 风暴骑士单首帧游戏CG预告
+│   └── 66-janmexico-neon-supercar-chase-45s.md # 社区精选：Jan 霓虹雨夜双超跑城市追逐
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
