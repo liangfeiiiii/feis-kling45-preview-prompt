@@ -1087,6 +1087,19 @@
       <p><a href="gallery/89-janmexico-liquid-titanium-exploded-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2135072892421361799">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/90-youralphamom-pizza-pinch-bonk-15s.md">
+        <img src="assets/gallery/90-youralphamom-pizza-pinch-bonk-15s-cover.jpg" alt="90 无对白披萨喜剧：捏腰与平底锅" width="100%" />
+      </a>
+      <p>
+        <strong>90 · 无对白披萨喜剧，捏腰换平底锅 15 秒</strong><br />
+        <sub>作者 <a href="https://x.com/YourAlphaMom">Alpha Mom @YourAlphaMom</a> · 15s · DV手持真人喜剧</sub>
+      </p>
+      <p>一句对白没有，笑话全靠眼神和停顿，9 镜硬切最后落在垂下的披萨尖上。</p>
+      <p><a href="gallery/90-youralphamom-pizza-pinch-bonk-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/YourAlphaMom/status/2135111125352288459">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1233,7 +1246,8 @@ feis-kling45-preview-prompt/
 │   ├── 86-justsharon7-pizza-vs-burger-45s.md       # 社区精选：Sharon Riley 披萨大师对汉堡王9段
 │   ├── 87-johnagi168-anime-romance-kiss-30s.md      # 社区精选：John 动漫感情戏上下反向吻13镜
 │   ├── 88-tokyovalentine-space-opera-duel-45s.md    # 社区精选：tokyo_Valentine 太空歌剧逐秒硬切
-│   └── 89-janmexico-liquid-titanium-exploded-45s.md # 社区精选：Jan 零重力产品爆炸拆解14镜
+│   ├── 89-janmexico-liquid-titanium-exploded-45s.md # 社区精选：Jan 零重力产品爆炸拆解14镜
+│   └── 90-youralphamom-pizza-pinch-bonk-15s.md      # 社区精选：Alpha Mom 无对白披萨喜剧9镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
