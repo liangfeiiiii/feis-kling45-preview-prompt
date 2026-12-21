@@ -1039,6 +1039,19 @@
       <p><a href="gallery/85-itspixieverse-empty-air-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itsPixieVerse/status/2134996871945056757">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/86-justsharon7-pizza-vs-burger-45s.md">
+        <img src="assets/gallery/86-justsharon7-pizza-vs-burger-45s-cover.jpg" alt="86 披萨大师 vs 汉堡王：食物属性变招式系统" width="100%" />
+      </a>
+      <p>
+        <strong>86 · 披萨大师 vs 汉堡王 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Just_sharon7">Sharon Riley @Just_sharon7</a> · 45s · 日式动作动漫</sub>
+      </p>
+      <p>食物属性直接变招式系统，9 段时间码打一个完整回合，结尾融合反转回收标题梗。</p>
+      <p><a href="gallery/86-justsharon7-pizza-vs-burger-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Just_sharon7/status/2135012307361202675">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1181,7 +1194,8 @@ feis-kling45-preview-prompt/
 │   ├── 82-sheep-newyear-intangible-45s.md          # 原创实测：非叔的AIGC 非遗小羊过年（皮影窗花与盛世烟花）
 │   ├── 83-imastudio-forest-landslide-disaster-45s.md # 社区精选：Ima Studio 原始森林山体滑坡灾难惊悚14段
 │   ├── 84-imhealmachine-super-robot-wars-45s.md   # 社区精选：imhealingmachine 机战风必杀技演出16段
-│   └── 85-itspixieverse-empty-air-45s.md          # 社区精选：PIXEL EMPTY AIR花瓣旋涡13段
+│   ├── 85-itspixieverse-empty-air-45s.md          # 社区精选：PIXEL EMPTY AIR花瓣旋涡13段
+│   └── 86-justsharon7-pizza-vs-burger-45s.md       # 社区精选：Sharon Riley 披萨大师对汉堡王9段
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
