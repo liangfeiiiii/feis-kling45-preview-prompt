@@ -1099,6 +1099,17 @@
       <p>一句对白没有，笑话全靠眼神和停顿，9 镜硬切最后落在垂下的披萨尖上。</p>
       <p><a href="gallery/90-youralphamom-pizza-pinch-bonk-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/YourAlphaMom/status/2135111125352288459">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/91-leayaana-grand-staircase-gown-8s.md">
+        <img src="assets/gallery/91-leayaana-grand-staircase-gown-8s-cover.jpg" alt="91 一张自拍换上缎面礼服：大理石楼梯" width="100%" />
+      </a>
+      <p>
+        <strong>91 · 一张自拍换上缎面礼服，大理石楼梯缓推 8 秒</strong><br />
+        <sub>作者 <a href="https://x.com/leayaana">Leayana @leayaana</a> · 8s · 照片换装图生视频</sub>
+      </p>
+      <p>九字段 JSON 模板，身份锁写到眼镜，上传自己的照片就能套用。</p>
+      <p><a href="gallery/91-leayaana-grand-staircase-gown-8s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/leayaana/status/2135133410905759846">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1247,7 +1258,8 @@ feis-kling45-preview-prompt/
 │   ├── 87-johnagi168-anime-romance-kiss-30s.md      # 社区精选：John 动漫感情戏上下反向吻13镜
 │   ├── 88-tokyovalentine-space-opera-duel-45s.md    # 社区精选：tokyo_Valentine 太空歌剧逐秒硬切
 │   ├── 89-janmexico-liquid-titanium-exploded-45s.md # 社区精选：Jan 零重力产品爆炸拆解14镜
-│   └── 90-youralphamom-pizza-pinch-bonk-15s.md      # 社区精选：Alpha Mom 无对白披萨喜剧9镜
+│   ├── 90-youralphamom-pizza-pinch-bonk-15s.md      # 社区精选：Alpha Mom 无对白披萨喜剧9镜
+│   └── 91-leayaana-grand-staircase-gown-8s.md       # 社区精选：Leayana 自拍换装大理石楼梯JSON模板
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
