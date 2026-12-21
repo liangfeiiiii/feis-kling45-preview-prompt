@@ -1051,6 +1051,17 @@
       <p>食物属性直接变招式系统，9 段时间码打一个完整回合，结尾融合反转回收标题梗。</p>
       <p><a href="gallery/86-justsharon7-pizza-vs-burger-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Just_sharon7/status/2135012307361202675">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/87-johnagi168-anime-romance-kiss-30s.md">
+        <img src="assets/gallery/87-johnagi168-anime-romance-kiss-30s-cover.jpg" alt="87 动漫感情戏：上下反向的第一吻" width="100%" />
+      </a>
+      <p>
+        <strong>87 · 动漫感情戏，上下反向的第一吻 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/johnAGI168">John @johnAGI168</a> · 30s · 纯文字生成</sub>
+      </p>
+      <p>先写站位几何再写情绪，13 镜硬切配焦段清单，两次吻各只发生一次、跨镜头延续。</p>
+      <p><a href="gallery/87-johnagi168-anime-romance-kiss-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/johnAGI168/status/2135022518264369295">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1195,7 +1206,8 @@ feis-kling45-preview-prompt/
 │   ├── 83-imastudio-forest-landslide-disaster-45s.md # 社区精选：Ima Studio 原始森林山体滑坡灾难惊悚14段
 │   ├── 84-imhealmachine-super-robot-wars-45s.md   # 社区精选：imhealingmachine 机战风必杀技演出16段
 │   ├── 85-itspixieverse-empty-air-45s.md          # 社区精选：PIXEL EMPTY AIR花瓣旋涡13段
-│   └── 86-justsharon7-pizza-vs-burger-45s.md       # 社区精选：Sharon Riley 披萨大师对汉堡王9段
+│   ├── 86-justsharon7-pizza-vs-burger-45s.md       # 社区精选：Sharon Riley 披萨大师对汉堡王9段
+│   └── 87-johnagi168-anime-romance-kiss-30s.md      # 社区精选：John 动漫感情戏上下反向吻13镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
