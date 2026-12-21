@@ -1027,6 +1027,16 @@
       </p>
       <p>参考图静止 0.5 秒硬切，敌人 29 秒才登场，16 段时间码全程蓄力一击。</p>
       <p><a href="gallery/84-imhealmachine-super-robot-wars-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/imhealmachine/status/2134985854158565430">原帖视频 ↗</a></p>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/85-itspixieverse-empty-air-45s.md">
+        <img src="assets/gallery/85-itspixieverse-empty-air-45s-cover.jpg" alt="85 EMPTY AIR 花瓣旋涡抽走脚下空气" width="100%" />
+      </a>
+      <p>
+        <strong>85 · 《EMPTY AIR》花瓣旋涡抽走脚下空气 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/itsPixieVerse">PIXEL @itsPixieVerse</a> · 45s · 日式半写实3D CG</sub>
+      </p>
+      <p>起始帧动画，13 段时间码每段 Cut 加 ACTING 加 SFX，花瓣旋涡抽走对手脚下空气。</p>
+      <p><a href="gallery/85-itspixieverse-empty-air-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itsPixieVerse/status/2134996871945056757">原帖视频 ↗</a></p>
     </td>
   </tr>
 </table>
@@ -1170,7 +1180,8 @@ feis-kling45-preview-prompt/
 │   ├── 81-iamzvai-deep-sea-empress-vs-solar-sovereign-45s.md # 社区精选：iamzv 深海女帝对赤阳君主30镜双变身
 │   ├── 82-sheep-newyear-intangible-45s.md          # 原创实测：非叔的AIGC 非遗小羊过年（皮影窗花与盛世烟花）
 │   ├── 83-imastudio-forest-landslide-disaster-45s.md # 社区精选：Ima Studio 原始森林山体滑坡灾难惊悚14段
-│   └── 84-imhealmachine-super-robot-wars-45s.md   # 社区精选：imhealingmachine 机战风必杀技演出16段
+│   ├── 84-imhealmachine-super-robot-wars-45s.md   # 社区精选：imhealingmachine 机战风必杀技演出16段
+│   └── 85-itspixieverse-empty-air-45s.md          # 社区精选：PIXEL EMPTY AIR花瓣旋涡13段
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
