@@ -1063,6 +1063,30 @@
       <p><a href="gallery/87-johnagi168-anime-romance-kiss-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/johnAGI168/status/2135022518264369295">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/88-tokyovalentine-space-opera-duel-45s.md">
+        <img src="assets/gallery/88-tokyovalentine-space-opera-duel-45s-cover.jpg" alt="88 太空歌剧：一人闯入机器帝国" width="100%" />
+      </a>
+      <p>
+        <strong>88 · 太空歌剧，一人闯入机器帝国 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/tokyo_Valentine">とすくん @tokyo_Valentine</a> · 45s · 逐秒硬切</sub>
+      </p>
+      <p>三视图锁三组角色，45 段逐秒硬切清兵对决，断腕黑场落在金属落地声上。</p>
+      <p><a href="gallery/88-tokyovalentine-space-opera-duel-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/tokyo_Valentine/status/2135065074033435125">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/89-janmexico-liquid-titanium-exploded-45s.md">
+        <img src="assets/gallery/89-janmexico-liquid-titanium-exploded-45s-cover.jpg" alt="89 零重力产品爆炸拆解：Liquid Titanium" width="100%" />
+      </a>
+      <p>
+        <strong>89 · 零重力产品爆炸拆解，Liquid Titanium 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/janmexico">Jan @janmexico</a> · 45s · 纯文生</sub>
+      </p>
+      <p>五件产品零重力拆开又同时飞回，14 镜每镜 3 秒，命名调色统一全片。</p>
+      <p><a href="gallery/89-janmexico-liquid-titanium-exploded-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2135072892421361799">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1207,7 +1231,9 @@ feis-kling45-preview-prompt/
 │   ├── 84-imhealmachine-super-robot-wars-45s.md   # 社区精选：imhealingmachine 机战风必杀技演出16段
 │   ├── 85-itspixieverse-empty-air-45s.md          # 社区精选：PIXEL EMPTY AIR花瓣旋涡13段
 │   ├── 86-justsharon7-pizza-vs-burger-45s.md       # 社区精选：Sharon Riley 披萨大师对汉堡王9段
-│   └── 87-johnagi168-anime-romance-kiss-30s.md      # 社区精选：John 动漫感情戏上下反向吻13镜
+│   ├── 87-johnagi168-anime-romance-kiss-30s.md      # 社区精选：John 动漫感情戏上下反向吻13镜
+│   ├── 88-tokyovalentine-space-opera-duel-45s.md    # 社区精选：tokyo_Valentine 太空歌剧逐秒硬切
+│   └── 89-janmexico-liquid-titanium-exploded-45s.md # 社区精选：Jan 零重力产品爆炸拆解14镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
