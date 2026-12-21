@@ -968,6 +968,19 @@
       <p><a href="gallery/79-yeshanghui-mendeleev-vs-darwin-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/yeshanghui/status/2134789121315057750">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/80-janmexico-neon-rain-night-market-45s.md">
+        <img src="assets/gallery/80-janmexico-neon-rain-night-market-45s-cover.jpg" alt="80 霓虹雨夜市14镜美食蒙太奇" width="100%" />
+      </a>
+      <p>
+        <strong>80 · 霓虹雨夜市，14 镜美食蒙太奇 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/janmexico">Jan @janmexico</a> · 45s · 纯文生一次直出</sub>
+      </p>
+      <p>胶片机身参数定质感，霓虹红青双英雄色，结尾 NO BGM 死命令只留现场声。</p>
+      <p><a href="gallery/80-janmexico-neon-rain-night-market-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2134816208264253913">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1104,7 +1117,8 @@ feis-kling45-preview-prompt/
 │   ├── 76-primee32-caesar-cleopatra-bathroom-25s.md # 社区精选：Primee32 凯撒克利奥帕特拉浴室喜剧短剧
 │   ├── 77-leayaana-hotel-elevator-lipstick-10s.md # 社区精选：Leayana 老酒店电梯涂口红JSON提示词
 │   ├── 78-edizkan-last-forest-queen-30s.md # 社区精选：Edizkan 最后的森林女王群兽跪拜
-│   └── 79-yeshanghui-mendeleev-vs-darwin-30s.md # 社区精选：HaiMo星然 门捷列夫对达尔文13镜
+│   ├── 79-yeshanghui-mendeleev-vs-darwin-30s.md # 社区精选：HaiMo星然 门捷列夫对达尔文13镜
+│   └── 80-janmexico-neon-rain-night-market-45s.md # 社区精选：Jan 霓虹雨夜市14镜美食蒙太奇
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
