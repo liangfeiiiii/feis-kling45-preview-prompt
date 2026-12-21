@@ -1004,7 +1004,17 @@
       <p>单首帧水墨小羊穿越泥塑青花皮影窗花，36s 半拍静音点睛接万家灯火烟花盛世。</p>
       <p><a href="gallery/82-sheep-newyear-intangible-45s.md">查看首帧与完整 45 秒提示词 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+        <td width="50%" align="left" valign="top">
+      <a href="gallery/83-imastudio-forest-landslide-disaster-45s.md">
+        <img src="assets/gallery/83-imastudio-forest-landslide-disaster-45s-cover.jpg" alt="83 原始森林山体滑坡双人灾难惊悚" width="100%" />
+      </a>
+      <p>
+        <strong>83 · 原始森林山体滑坡，灾难惊悚 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/ImaStudio_ai">Ima Studio @ImaStudio_ai</a> · 45s · 双模型分屏对比</sub>
+      </p>
+      <p>灾难四级加码，14 段时间码，摄影器材清单加物理连续性专章。</p>
+      <p><a href="gallery/83-imastudio-forest-landslide-disaster-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ImaStudio_ai/status/2134957256362062022">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1145,7 +1155,8 @@ feis-kling45-preview-prompt/
 │   ├── 79-yeshanghui-mendeleev-vs-darwin-30s.md # 社区精选：HaiMo星然 门捷列夫对达尔文13镜
 │   ├── 80-janmexico-neon-rain-night-market-45s.md # 社区精选：Jan 霓虹雨夜市14镜美食蒙太奇
 │   ├── 81-iamzvai-deep-sea-empress-vs-solar-sovereign-45s.md # 社区精选：iamzv 深海女帝对赤阳君主30镜双变身
-│   └── 82-sheep-newyear-intangible-45s.md          # 原创实测：非叔的AIGC 非遗小羊过年（皮影窗花与盛世烟花）
+│   ├── 82-sheep-newyear-intangible-45s.md          # 原创实测：非叔的AIGC 非遗小羊过年（皮影窗花与盛世烟花）
+│   └── 83-imastudio-forest-landslide-disaster-45s.md # 社区精选：Ima Studio 原始森林山体滑坡灾难惊悚14段
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
