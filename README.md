@@ -992,6 +992,20 @@
       <p><a href="gallery/81-iamzvai-deep-sea-empress-vs-solar-sovereign-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/iamzvai/status/2134853877019324847">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/82-sheep-newyear-intangible-45s.md">
+        <img src="assets/gallery/82-sheep-newyear-cover.jpg" alt="82 非遗小羊过年：皮影窗花与盛世烟花" width="100%" />
+      </a>
+      <p>
+        <strong>82 · 非遗小羊过年：皮影窗花与盛世烟花</strong><br />
+        <sub>作者 <strong>非叔的AIGC</strong> · 45s · 18 段精细切片</sub>
+      </p>
+      <p>单首帧水墨小羊穿越泥塑青花皮影窗花，36s 半拍静音点睛接万家灯火烟花盛世。</p>
+      <p><a href="gallery/82-sheep-newyear-intangible-45s.md">查看首帧与完整 45 秒提示词 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 
@@ -1130,7 +1144,8 @@ feis-kling45-preview-prompt/
 │   ├── 78-edizkan-last-forest-queen-30s.md # 社区精选：Edizkan 最后的森林女王群兽跪拜
 │   ├── 79-yeshanghui-mendeleev-vs-darwin-30s.md # 社区精选：HaiMo星然 门捷列夫对达尔文13镜
 │   ├── 80-janmexico-neon-rain-night-market-45s.md # 社区精选：Jan 霓虹雨夜市14镜美食蒙太奇
-│   └── 81-iamzvai-deep-sea-empress-vs-solar-sovereign-45s.md # 社区精选：iamzv 深海女帝对赤阳君主30镜双变身
+│   ├── 81-iamzvai-deep-sea-empress-vs-solar-sovereign-45s.md # 社区精选：iamzv 深海女帝对赤阳君主30镜双变身
+│   └── 82-sheep-newyear-intangible-45s.md          # 原创实测：非叔的AIGC 非遗小羊过年（皮影窗花与盛世烟花）
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
