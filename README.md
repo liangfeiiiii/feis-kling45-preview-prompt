@@ -1183,6 +1183,19 @@
       <p><a href="gallery/97-mrdascreates-coffee-cup-miniature-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MrDasCreates/status/2135232979379290200">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/98-techhalla-red-wedding-anime-40s.md">
+        <img src="assets/gallery/98-techhalla-red-wedding-anime-40s-cover.jpg" alt="98 红色婚礼日式动画版：烛光宴会厅举杯" width="100%" />
+      </a>
+      <p>
+        <strong>98 · 红色婚礼日式动画版，烛光宴会厅六段崩塌 40 秒</strong><br />
+        <sub>作者 <a href="https://x.com/techhalla">TechHalla @techhalla</a> · 40s · 参考图构图锁</sub>
+      </p>
+      <p>三层构图锁群像，六段从举杯到全场崩塌，王冠状态全程点名。</p>
+      <p><a href="gallery/98-techhalla-red-wedding-anime-40s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/techhalla/status/2135254015067758775">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1337,7 +1350,8 @@ feis-kling45-preview-prompt/
 │   ├── 94-skyebrows-half-speed-fight-15s.md # 社区精选：Skyebrows 半速慢动作打斗0.5x时钟
 │   ├── 95-janmexico-1984-coast-chase-45s.md # 社区精选：Jan 1984黄昏海岸三车追逐15镜
 │   ├── 96-saniaspeaks-home-renovation-anime-45s.md # 社区精选：Sania 情侣装修六段动漫
-│   └── 97-mrdascreates-coffee-cup-miniature-30s.md # 社区精选：Mr Das 咖啡杯微缩世界一镜
+│   ├── 97-mrdascreates-coffee-cup-miniature-30s.md # 社区精选：Mr Das 咖啡杯微缩世界一镜
+│   └── 98-techhalla-red-wedding-anime-40s.md # 社区精选：TechHalla 红色婚礼六段构图锁
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
