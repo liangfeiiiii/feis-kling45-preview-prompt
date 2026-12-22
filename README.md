@@ -1111,6 +1111,30 @@
       <p><a href="gallery/91-leayaana-grand-staircase-gown-8s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/leayaana/status/2135133410905759846">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/92-bydancorral-tech-billionaire-anime-battle-107s.md">
+        <img src="assets/gallery/92-bydancorral-tech-billionaire-anime-battle-107s-cover.jpg" alt="92 科技大佬接力动漫对战：金门大桥" width="100%" />
+      </a>
+      <p>
+        <strong>92 · 科技大佬接力动漫对战，三段拼成 107 秒</strong><br />
+        <sub>作者 <a href="https://x.com/bydancorral">Dan Corral @bydancorral</a> · 107s · 三段拼接接力对战</sub>
+      </p>
+      <p>Sam、Zuck、Bezos、Elon 在金门大桥接力单挑，每段首镜无缝承接上段结尾。</p>
+      <p><a href="gallery/92-bydancorral-tech-billionaire-anime-battle-107s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/bydancorral/status/2135152047393747265">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/93-n1n3vasthr33h-watercolor-hand-dance-15s.md">
+        <img src="assets/gallery/93-n1n3vasthr33h-watercolor-hand-dance-15s-cover.jpg" alt="93 水彩少女手势舞：参考图锁脸" width="100%" />
+      </a>
+      <p>
+        <strong>93 · 水彩少女 15 秒手势舞，参考图锁脸锁装</strong><br />
+        <sub>作者 <a href="https://x.com/N1n3VASthR33H">d!l3+ttant3 @N1n3VASthR33H</a> · 15s · 参考图手势舞</sub>
+      </p>
+      <p>特征清单逐项锁死螺旋瞳孔和碎花袖，五段三秒把手势按拍拆开。</p>
+      <p><a href="gallery/93-n1n3vasthr33h-watercolor-hand-dance-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/N1n3VASthR33H/status/2135155442867446131">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1259,7 +1283,9 @@ feis-kling45-preview-prompt/
 │   ├── 88-tokyovalentine-space-opera-duel-45s.md    # 社区精选：tokyo_Valentine 太空歌剧逐秒硬切
 │   ├── 89-janmexico-liquid-titanium-exploded-45s.md # 社区精选：Jan 零重力产品爆炸拆解14镜
 │   ├── 90-youralphamom-pizza-pinch-bonk-15s.md      # 社区精选：Alpha Mom 无对白披萨喜剧9镜
-│   └── 91-leayaana-grand-staircase-gown-8s.md       # 社区精选：Leayana 自拍换装大理石楼梯JSON模板
+│   ├── 91-leayaana-grand-staircase-gown-8s.md       # 社区精选：Leayana 自拍换装大理石楼梯JSON模板
+│   ├── 92-bydancorral-tech-billionaire-anime-battle-107s.md # 社区精选：Dan Corral 科技大佬接力对战三段拼接
+│   └── 93-n1n3vasthr33h-watercolor-hand-dance-15s.md # 社区精选：d!l3+ttant3 水彩少女手势舞锁脸
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
