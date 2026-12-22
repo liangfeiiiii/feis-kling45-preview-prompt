@@ -1279,6 +1279,30 @@
       <p><a href="gallery/105-aiamfurufuru-shiba-wrestling-anime-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ai_am_furufuru/status/2135341067650343118">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/106-mayz1169-dialga-vs-palkia-45s.md">
+        <img src="assets/gallery/106-mayz1169-dialga-vs-palkia-45s-cover.jpg" alt="106 帝牙卢卡 vs 帕路奇亚：时空双神对决" width="100%" />
+      </a>
+      <p>
+        <strong>106 · 帝牙卢卡 vs 帕路奇亚，时空双神五幕对决 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Mayz1169">Kiki @Mayz1169</a> · 45s · 首帧锁定</sub>
+      </p>
+      <p>首帧即碰撞不给对峙，最高优先级声明双方同时攻防，冰青与品红颜色归属锁死阵营。</p>
+      <p><a href="gallery/106-mayz1169-dialga-vs-palkia-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Mayz1169/status/2135337223889486062">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/107-boninmadrid-anime-mv-beat-law-14s.md">
+        <img src="assets/gallery/107-boninmadrid-anime-mv-beat-law-14s-cover.jpg" alt="107 动漫 MV 副歌卡点：TIMING LAW" width="100%" />
+      </a>
+      <p>
+        <strong>107 · 动漫 MV 副歌卡点，TIMING LAW 逐拍落点 14 秒</strong><br />
+        <sub>作者 <a href="https://x.com/BoninMadrid">Bon @BoninMadrid</a> · 14s副歌 · 151 BPM</sub>
+      </p>
+      <p>卡点写姿势落点不写动作起点，蓄力永远在 HIT 之前，背景当舞伴每镜单独写。</p>
+      <p><a href="gallery/107-boninmadrid-anime-mv-beat-law-14s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/BoninMadrid/status/2135356317141229732">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1441,7 +1465,9 @@ feis-kling45-preview-prompt/
 │   ├── 102-yeshanghui-vangogh-vs-tesla-30s.md # 社区精选：HaiMo 星然 梵高vs特斯拉12镜对决
 │   ├── 103-haithamalhajji-dead-mans-hand-45s.md # 社区精选：Haitham 西部酒馆A/B-roll双生成
 │   ├── 104-tngtng192073-malenia-vs-radahn-45s.md # 社区精选：Wasabi Bear 玛莲妮亚vs拉塔恩纯文生对决
-│   └── 105-aiamfurufuru-shiba-wrestling-anime-45s.md # 社区精选：Furufuru 柴犬摔角手手绘2D喜剧
+│   ├── 105-aiamfurufuru-shiba-wrestling-anime-45s.md # 社区精选：Furufuru 柴犬摔角手手绘2D喜剧
+│   ├── 106-mayz1169-dialga-vs-palkia-45s.md # 社区精选：Kiki 帝牙卢卡vs帕路奇亚双人同时攻防
+│   └── 107-boninmadrid-anime-mv-beat-law-14s.md # 社区精选：Bon 动漫MV副歌TIMING LAW卡点
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
