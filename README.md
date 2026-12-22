@@ -1135,6 +1135,30 @@
       <p><a href="gallery/93-n1n3vasthr33h-watercolor-hand-dance-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/N1n3VASthR33H/status/2135155442867446131">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/94-skyebrows-half-speed-fight-15s.md">
+        <img src="assets/gallery/94-skyebrows-half-speed-fight-15s-cover.jpg" alt="94 半速慢动作打斗：黄运动服侧踢" width="100%" />
+      </a>
+      <p>
+        <strong>94 · 半速慢动作打斗测试，0.5x 时钟压伪影</strong><br />
+        <sub>作者 <a href="https://x.com/Skyebrows">Skye Freeman @Skyebrows</a> · 15s · 一镜到底打斗</sub>
+      </p>
+      <p>相机、拳头、重力、声音全走同一条半速时钟，接触帧明令不许用闪光遮。</p>
+      <p><a href="gallery/94-skyebrows-half-speed-fight-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Skyebrows/status/2135171851370545639">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/95-janmexico-1984-coast-chase-45s.md">
+        <img src="assets/gallery/95-janmexico-1984-coast-chase-45s-cover.jpg" alt="95 1984 金色黄昏海岸追逐：三辆跑车" width="100%" />
+      </a>
+      <p>
+        <strong>95 · 1984 金色黄昏海岸追逐，三辆传奇跑车 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/janmexico">Jan @janmexico</a> · 45s · 纯文生追逐</sub>
+      </p>
+      <p>胶片机身参数加命名调色，15 镜每镜 3 秒，微距与直升机全景交替。</p>
+      <p><a href="gallery/95-janmexico-1984-coast-chase-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2135178562038628806">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1285,7 +1309,9 @@ feis-kling45-preview-prompt/
 │   ├── 90-youralphamom-pizza-pinch-bonk-15s.md      # 社区精选：Alpha Mom 无对白披萨喜剧9镜
 │   ├── 91-leayaana-grand-staircase-gown-8s.md       # 社区精选：Leayana 自拍换装大理石楼梯JSON模板
 │   ├── 92-bydancorral-tech-billionaire-anime-battle-107s.md # 社区精选：Dan Corral 科技大佬接力对战三段拼接
-│   └── 93-n1n3vasthr33h-watercolor-hand-dance-15s.md # 社区精选：d!l3+ttant3 水彩少女手势舞锁脸
+│   ├── 93-n1n3vasthr33h-watercolor-hand-dance-15s.md # 社区精选：d!l3+ttant3 水彩少女手势舞锁脸
+│   ├── 94-skyebrows-half-speed-fight-15s.md # 社区精选：Skyebrows 半速慢动作打斗0.5x时钟
+│   └── 95-janmexico-1984-coast-chase-45s.md # 社区精选：Jan 1984黄昏海岸三车追逐15镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
