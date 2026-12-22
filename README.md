@@ -1231,6 +1231,30 @@
       <p><a href="gallery/101-aiwitholiviaa-norway-travel-film-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Aiwitholiviaa/status/2135305338270441943">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/102-yeshanghui-vangogh-vs-tesla-30s.md">
+        <img src="assets/gallery/102-yeshanghui-vangogh-vs-tesla-30s-cover.jpg" alt="102 梵高 vs 特斯拉：巨型向日葵" width="100%" />
+      </a>
+      <p>
+        <strong>102 · 梵高 vs 特斯拉，向日葵才是终极武器 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/yeshanghui">HaiMo 星然 @yeshanghui</a> · 30s · 历史人物对决</sub>
+      </p>
+      <p>三参考图分工定造型与首帧，12 镜子时码卡攻防，招式复现改结果定胜负。</p>
+      <p><a href="gallery/102-yeshanghui-vangogh-vs-tesla-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/yeshanghui/status/2135250206295998464">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/103-haithamalhajji-dead-mans-hand-45s.md">
+        <img src="assets/gallery/103-haithamalhajji-dead-mans-hand-45s-cover.jpg" alt="103 西部酒馆枪剑混战：影子先到牌桌" width="100%" />
+      </a>
+      <p>
+        <strong>103 · 西部酒馆枪剑混战，A-roll/B-roll 双生成 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/HaithamAlHajji">Haitham Al-Hajji @HaithamAlHajji</a> · 45s×2 · 参考板</sub>
+      </p>
+      <p>同一张四宫格参考板跑两次，第二次不重抽、派第二机位补拍，剪辑留选项。</p>
+      <p><a href="gallery/103-haithamalhajji-dead-mans-hand-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HaithamAlHajji/status/2135102745095098412">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1389,7 +1413,9 @@ feis-kling45-preview-prompt/
 │   ├── 98-techhalla-red-wedding-anime-40s.md # 社区精选：TechHalla 红色婚礼六段构图锁
 │   ├── 99-john3hdx-guangxi-sugarcane-kungfu-45s.md # 社区精选：John3hdx 广西甘蔗地功夫喜剧逐秒分镜
 │   ├── 100-alexallinai-crows-zero-corridor-45s.md # 社区精选：Alex Zhang 热血高校走廊一镜到底
-│   └── 101-aiwitholiviaa-norway-travel-film-30s.md # 社区精选：Olivia Hayes 挪威旅行片九场景硬切
+│   ├── 101-aiwitholiviaa-norway-travel-film-30s.md # 社区精选：Olivia Hayes 挪威旅行片九场景硬切
+│   ├── 102-yeshanghui-vangogh-vs-tesla-30s.md # 社区精选：HaiMo 星然 梵高vs特斯拉12镜对决
+│   └── 103-haithamalhajji-dead-mans-hand-45s.md # 社区精选：Haitham 西部酒馆A/B-roll双生成
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
