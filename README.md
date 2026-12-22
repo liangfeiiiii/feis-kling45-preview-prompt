@@ -1159,6 +1159,30 @@
       <p><a href="gallery/95-janmexico-1984-coast-chase-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2135178562038628806">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/96-saniaspeaks-home-renovation-anime-45s.md">
+        <img src="assets/gallery/96-saniaspeaks-home-renovation-anime-45s-cover.jpg" alt="96 情侣装修旧屋：门廊挂灯" width="100%" />
+      </a>
+      <p>
+        <strong>96 · 情侣装修旧屋，六段爱情动漫短片 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/saniaspeaks_">𝗦𝗮𝗻𝗶𝗮 @saniaspeaks_</a> · 45s · 2D手绘动画</sub>
+      </p>
+      <p>色彩从灰暗渐变到金绿，六段每段一个动词，无对白靠小互动推进感情。</p>
+      <p><a href="gallery/96-saniaspeaks-home-renovation-anime-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/saniaspeaks_/status/2135239384270266829">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/97-mrdascreates-coffee-cup-miniature-30s.md">
+        <img src="assets/gallery/97-mrdascreates-coffee-cup-miniature-30s-cover.jpg" alt="97 咖啡杯微缩世界：牛奶巨浪" width="100%" />
+      </a>
+      <p>
+        <strong>97 · 咖啡杯里的微缩世界，一滴牛奶掀起巨浪 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/MrDasCreates">Mr Das @MrDasCreates</a> · 30s · 一镜尺度转换</sub>
+      </p>
+      <p>单段提示词三幕：推近进村、一滴牛奶成海啸、拉回原杯闭环。</p>
+      <p><a href="gallery/97-mrdascreates-coffee-cup-miniature-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MrDasCreates/status/2135232979379290200">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1311,7 +1335,9 @@ feis-kling45-preview-prompt/
 │   ├── 92-bydancorral-tech-billionaire-anime-battle-107s.md # 社区精选：Dan Corral 科技大佬接力对战三段拼接
 │   ├── 93-n1n3vasthr33h-watercolor-hand-dance-15s.md # 社区精选：d!l3+ttant3 水彩少女手势舞锁脸
 │   ├── 94-skyebrows-half-speed-fight-15s.md # 社区精选：Skyebrows 半速慢动作打斗0.5x时钟
-│   └── 95-janmexico-1984-coast-chase-45s.md # 社区精选：Jan 1984黄昏海岸三车追逐15镜
+│   ├── 95-janmexico-1984-coast-chase-45s.md # 社区精选：Jan 1984黄昏海岸三车追逐15镜
+│   ├── 96-saniaspeaks-home-renovation-anime-45s.md # 社区精选：Sania 情侣装修六段动漫
+│   └── 97-mrdascreates-coffee-cup-miniature-30s.md # 社区精选：Mr Das 咖啡杯微缩世界一镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
