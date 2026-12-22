@@ -1255,6 +1255,30 @@
       <p><a href="gallery/103-haithamalhajji-dead-mans-hand-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HaithamAlHajji/status/2135102745095098412">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/104-tngtng192073-malenia-vs-radahn-45s.md">
+        <img src="assets/gallery/104-tngtng192073-malenia-vs-radahn-45s-cover.jpg" alt="104 玛莲妮亚 vs 拉塔恩：艾奥尼亚之战" width="100%" />
+      </a>
+      <p>
+        <strong>104 · 玛莲妮亚 vs 拉塔恩，艾奥尼亚之战第一幕 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/tngtng192073">Wasabi Bear（芥末辣） @tngtng192073</a> · 45s · 纯文生</sub>
+      </p>
+      <p>无参考图靠角色设定锁造型，义肢锁销松脱埋伏笔，负面提示词按翻车类型分组穷举。</p>
+      <p><a href="gallery/104-tngtng192073-malenia-vs-radahn-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/tngtng192073/status/2135242175759913360">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/105-aiamfurufuru-shiba-wrestling-anime-45s.md">
+        <img src="assets/gallery/105-aiamfurufuru-shiba-wrestling-anime-45s-cover.jpg" alt="105 柴犬变身摔角手：卧室大战蟑螂武士" width="100%" />
+      </a>
+      <p>
+        <strong>105 · 柴犬变身摔角手，卧室大战蟑螂武士 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/ai_am_furufuru">ふるふるの大冒険 @ai_am_furufuru</a> · 45s · 手绘2D</sub>
+      </p>
+      <p>场景地图定死房间方位，运镜按情绪分三档，作画帧率 on twos/on ones 写进风格段。</p>
+      <p><a href="gallery/105-aiamfurufuru-shiba-wrestling-anime-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ai_am_furufuru/status/2135341067650343118">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1415,7 +1439,9 @@ feis-kling45-preview-prompt/
 │   ├── 100-alexallinai-crows-zero-corridor-45s.md # 社区精选：Alex Zhang 热血高校走廊一镜到底
 │   ├── 101-aiwitholiviaa-norway-travel-film-30s.md # 社区精选：Olivia Hayes 挪威旅行片九场景硬切
 │   ├── 102-yeshanghui-vangogh-vs-tesla-30s.md # 社区精选：HaiMo 星然 梵高vs特斯拉12镜对决
-│   └── 103-haithamalhajji-dead-mans-hand-45s.md # 社区精选：Haitham 西部酒馆A/B-roll双生成
+│   ├── 103-haithamalhajji-dead-mans-hand-45s.md # 社区精选：Haitham 西部酒馆A/B-roll双生成
+│   ├── 104-tngtng192073-malenia-vs-radahn-45s.md # 社区精选：Wasabi Bear 玛莲妮亚vs拉塔恩纯文生对决
+│   └── 105-aiamfurufuru-shiba-wrestling-anime-45s.md # 社区精选：Furufuru 柴犬摔角手手绘2D喜剧
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
