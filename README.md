@@ -1207,6 +1207,19 @@
       <p><a href="gallery/99-john3hdx-guangxi-sugarcane-kungfu-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/John3hdx/status/2135290106697367922">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/100-alexallinai-crows-zero-corridor-45s.md">
+        <img src="assets/gallery/100-alexallinai-crows-zero-corridor-45s-cover.jpg" alt="100 热血高校式走廊一镜到底：走廊飞踢" width="100%" />
+      </a>
+      <p>
+        <strong>100 · 热血高校式走廊一镜到底，踹开天台门 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Alex_allinai">Alex Zhang @Alex_allinai</a> · 45s · 一镜到底</sub>
+      </p>
+      <p>首帧逐项继承锁人锁景，走廊打到天台门，重击闪黑白漫画帧。</p>
+      <p><a href="gallery/100-alexallinai-crows-zero-corridor-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alex_allinai/status/2135296033638817924">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1363,7 +1376,8 @@ feis-kling45-preview-prompt/
 │   ├── 96-saniaspeaks-home-renovation-anime-45s.md # 社区精选：Sania 情侣装修六段动漫
 │   ├── 97-mrdascreates-coffee-cup-miniature-30s.md # 社区精选：Mr Das 咖啡杯微缩世界一镜
 │   ├── 98-techhalla-red-wedding-anime-40s.md # 社区精选：TechHalla 红色婚礼六段构图锁
-│   └── 99-john3hdx-guangxi-sugarcane-kungfu-45s.md # 社区精选：John3hdx 广西甘蔗地功夫喜剧逐秒分镜
+│   ├── 99-john3hdx-guangxi-sugarcane-kungfu-45s.md # 社区精选：John3hdx 广西甘蔗地功夫喜剧逐秒分镜
+│   └── 100-alexallinai-crows-zero-corridor-45s.md # 社区精选：Alex Zhang 热血高校走廊一镜到底
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
