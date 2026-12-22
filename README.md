@@ -1195,6 +1195,17 @@
       <p>三层构图锁群像，六段从举杯到全场崩塌，王冠状态全程点名。</p>
       <p><a href="gallery/98-techhalla-red-wedding-anime-40s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/techhalla/status/2135254015067758775">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/99-john3hdx-guangxi-sugarcane-kungfu-45s.md">
+        <img src="assets/gallery/99-john3hdx-guangxi-sugarcane-kungfu-45s-cover.jpg" alt="99 广西老表的甘蔗地：真人功夫喜剧" width="100%" />
+      </a>
+      <p>
+        <strong>99 · 广西老表的甘蔗地，真人功夫喜剧 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/John3hdx">27 @John3hdx</a> · 45s · 中文逐秒分镜</sub>
+      </p>
+      <p>击中反馈先写成七项清单再逐镜调用，八幕逐秒打完五人，最后递甘蔗收尾。</p>
+      <p><a href="gallery/99-john3hdx-guangxi-sugarcane-kungfu-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/John3hdx/status/2135290106697367922">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1351,7 +1362,8 @@ feis-kling45-preview-prompt/
 │   ├── 95-janmexico-1984-coast-chase-45s.md # 社区精选：Jan 1984黄昏海岸三车追逐15镜
 │   ├── 96-saniaspeaks-home-renovation-anime-45s.md # 社区精选：Sania 情侣装修六段动漫
 │   ├── 97-mrdascreates-coffee-cup-miniature-30s.md # 社区精选：Mr Das 咖啡杯微缩世界一镜
-│   └── 98-techhalla-red-wedding-anime-40s.md # 社区精选：TechHalla 红色婚礼六段构图锁
+│   ├── 98-techhalla-red-wedding-anime-40s.md # 社区精选：TechHalla 红色婚礼六段构图锁
+│   └── 99-john3hdx-guangxi-sugarcane-kungfu-45s.md # 社区精选：John3hdx 广西甘蔗地功夫喜剧逐秒分镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
