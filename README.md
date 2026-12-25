@@ -1411,6 +1411,54 @@
       <p>先立颜色归属规则再写逐镜时间码，冲击帧细到 0.1 秒，收尾对撞左右不串色。</p>
       <p><a href="gallery/116-iqrasaifi-frieren-jinwoo-duel-44s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/IqrasaifiAI/status/2136042974261993975">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/117-alextctr-jobs-vs-gates-anime-fight-120s.md">
+        <img src="assets/gallery/117-alextctr-jobs-vs-gates-anime-fight-120s-cover.jpg" alt="117 Jobs vs Gates 两分钟动漫打斗，四段末帧接力" width="100%" />
+      </a>
+      <p>
+        <strong>117 · Jobs vs Gates 两分钟动漫打斗，四段末帧接力</strong><br />
+        <sub>作者 <a href="https://x.com/Alex_TCTR">Alex @Alex_TCTR</a> · 120s · 末帧接力</sub>
+      </p>
+      <p>先写给 LLM 的 brief 定规则，再产出 4 段提示词末帧接力，成本全公开。</p>
+      <p><a href="gallery/117-alextctr-jobs-vs-gates-anime-fight-120s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alex_TCTR/status/2135481176106397834">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/118-johnsmith5912-do-not-go-home-30s.md">
+        <img src="assets/gallery/118-johnsmith5912-do-not-go-home-30s-cover.jpg" alt="118 雨夜街道恐怖短片，警告牌与另一个自己 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>118 · 雨夜街道恐怖短片，警告牌与另一个自己 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/JohnSmith5912">John Smith @JohnSmith5912</a> · 30s · 时间戳分场景</sub>
+      </p>
+      <p>一句警告牵引全片，场景按恐惧阶梯递进，声音单独成段。</p>
+      <p><a href="gallery/118-johnsmith5912-do-not-go-home-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/JohnSmith5912/status/2135731146633949597">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/119-abulu8-kangal-lane-at-dusk-45s.md">
+        <img src="assets/gallery/119-abulu8-kangal-lane-at-dusk-45s-cover.jpg" alt="119 KANGAL 黄昏小巷，14 镜手持 TV 动漫 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>119 · KANGAL 黄昏小巷，14 镜手持 TV 动漫 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/abulu8">Syed Abuthahir @abulu8</a> · 45s · 角色锁定</sub>
+      </p>
+      <p>无参考图先锁角色与对白地图，每镜写清谁不在画内。</p>
+      <p><a href="gallery/119-abulu8-kangal-lane-at-dusk-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/abulu8/status/2135766597512151057">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/120-itamkio-last-angel-no-face-49s.md">
+        <img src="assets/gallery/120-itamkio-last-angel-no-face-49s-cover.jpg" alt="120 无脸天使斩龙，翅膀一致性规则 49 秒" width="100%" />
+      </a>
+      <p>
+        <strong>120 · 无脸天使斩龙，翅膀一致性规则 49 秒</strong><br />
+        <sub>作者 <a href="https://x.com/itamkio">Itamkio @itamkio</a> · 49s · 一致性规则</sub>
+      </p>
+      <p>最容易丢的翅膀写成最高规则，主片外加替换镜头修局部。</p>
+      <p><a href="gallery/120-itamkio-last-angel-no-face-49s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itamkio/status/2136066877411525011">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1585,7 +1633,11 @@ feis-kling45-preview-prompt/
 │   ├── 113-alextctr-charcoal-portrait-45s.md # 社区精选：Alex 炭笔肖像逐笔成形首尾帧
 │   ├── 114-malikai883-mosquito-monster-50s.md # 社区精选：MalikAi 蚊子吵醒怪物动漫喜剧
 │   ├── 115-alinreaper05-elderly-farewell-fleet-45s.md # 社区精选：Alin 老妇人告别地球穿窗转场
-│   └── 116-iqrasaifi-frieren-jinwoo-duel-44s.md # 社区精选：Iqra Saifi 芙莉莲 vs 成振宇双色能量规则
+│   ├── 116-iqrasaifi-frieren-jinwoo-duel-44s.md # 社区精选：Iqra Saifi 芙莉莲 vs 成振宇双色能量规则
+│   ├── 117-alextctr-jobs-vs-gates-anime-fight-120s.md # 社区精选：Alex Jobs vs Gates 四段末帧接力
+│   ├── 118-johnsmith5912-do-not-go-home-30s.md # 社区精选：John Smith 雨夜恐怖警告牌
+│   ├── 119-abulu8-kangal-lane-at-dusk-45s.md # 社区精选：abulu8 黄昏小巷手持动漫
+│   └── 120-itamkio-last-angel-no-face-49s.md # 社区精选：Itamkio 无脸天使翅膀规则
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
