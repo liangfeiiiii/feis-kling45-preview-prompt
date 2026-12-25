@@ -1603,6 +1603,41 @@
       <p>拧罐盖换一个吻的小仪式，出差前他把三罐全提前拧松，闪回翻面。</p>
       <p><a href="gallery/132-serjart7trp-jar-lid-romcom-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/SerJArt7trp/status/2136524707939955051">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/133-huguclubs-rain-city-storyboard-25s.md">
+        <img src="assets/gallery/133-huguclubs-rain-city-storyboard-25s-cover.jpg" alt="133 雨城双姝对决，分镜板逐格锚定 25 秒" width="100%" />
+      </a>
+      <p>
+        <strong>133 · 雨城双姝对决，分镜板逐格锚定 25 秒</strong><br />
+        <sub>作者 <a href="https://x.com/HuguClubs">JamesL @HuguClubs</a> · 25s · 分镜板锚定</sub>
+      </p>
+      <p>30格分镜板逐格点名，9个镜头只引用格号，水滴接跳格、收声音。</p>
+      <p><a href="gallery/133-huguclubs-rain-city-storyboard-25s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HuguClubs/status/2136551553419145378">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/134-heyzoyakhan-cctv-grandma-bear-12s.md">
+        <img src="assets/gallery/134-heyzoyakhan-cctv-grandma-bear-12s-cover.jpg" alt="134 CCTV 夜路，醉奶奶骑熊 12 秒" width="100%" />
+      </a>
+      <p>
+        <strong>134 · CCTV 夜路，醉奶奶骑熊 12 秒</strong><br />
+        <sub>作者 <a href="https://x.com/HeyZoyaKhan">ZOYA ✪ @HeyZoyaKhan</a> · 12s · CCTV伪纪录</sub>
+      </p>
+      <p>固定夜视机位管住镜头，奶奶把熊当驴骑走，蜂蜜瓶一根线。</p>
+      <p><a href="gallery/134-heyzoyakhan-cctv-grandma-bear-12s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HeyZoyaKhan/status/2136535501859336490">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/135-robazem-kaya-double-dagger-12s.md">
+        <img src="assets/gallery/135-robazem-kaya-double-dagger-12s-cover.jpg" alt="135 Kaya 双匕白金斩，合集里的一段 12 秒" width="100%" />
+      </a>
+      <p>
+        <strong>135 · Kaya 双匕白金斩，合集里的一段 12 秒</strong><br />
+        <sub>作者 <a href="https://x.com/robazem">Rob ✌︎ @robazem</a> · 12s段/成片53s · sakuga打斗</sub>
+      </p>
+      <p>设计锁先行，7段招式不断气，白金淡出锁死最后一帧。</p>
+      <p><a href="gallery/135-robazem-kaya-double-dagger-12s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/robazem/status/2136553021324788036">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1793,7 +1828,10 @@ feis-kling45-preview-prompt/
 │   ├── 129-azedai-time-freeze-city-street-45s.md # 社区精选：Amira Zairi 时间冻结城市街道
 │   ├── 130-aanggaamc-breakpoint-nunchaku-45s.md # 社区精选：aanggaamc 双节棍一对十二
 │   ├── 131-naiknelofar788-miniature-skateboard-bedroom-22s.md # 社区精选：simeon-sanai 微缩滑板儿童房
-│   └── 132-serjart7trp-jar-lid-romcom-30s.md # 社区精选：RolfAI 拧不开的罐盖
+│   ├── 132-serjart7trp-jar-lid-romcom-30s.md # 社区精选：RolfAI 拧不开的罐盖
+│   ├── 133-huguclubs-rain-city-storyboard-25s.md # 社区精选：JamesL 雨城分镜板锚定
+│   ├── 134-heyzoyakhan-cctv-grandma-bear-12s.md # 社区精选：ZOYA CCTV奶奶骑熊
+│   └── 135-robazem-kaya-double-dagger-12s.md # 社区精选：Rob Kaya双匕白金斩
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
