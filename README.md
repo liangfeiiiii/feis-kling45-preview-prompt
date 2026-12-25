@@ -1303,6 +1303,102 @@
       <p><a href="gallery/107-boninmadrid-anime-mv-beat-law-14s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/BoninMadrid/status/2135356317141229732">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/108-fattybagz-liberated-robot-meadow-27s.md">
+        <img src="assets/gallery/108-fattybagz-liberated-robot-meadow-27s-cover.jpg" alt="108 机器人女性走过草原与马群，《LIBERATED》诗意科幻 27 秒" width="100%" />
+      </a>
+      <p>
+        <strong>108 · 机器人女性走过草原与马群，《LIBERATED》诗意科幻 27 秒</strong><br />
+        <sub>作者 <a href="https://x.com/fattybagz">fattybagz @fattybagz</a> · 27s · 首尾帧</sub>
+      </p>
+      <p>8 个命名镜头先定情绪弧线，首帧管开场、尾帧管脸，声音段先禁音乐只留环境层。</p>
+      <p><a href="gallery/108-fattybagz-liberated-robot-meadow-27s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/fattybagz/status/2135460459348422811">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/109-kiberalla-grandma-taxi-chase-31s.md">
+        <img src="assets/gallery/109-kiberalla-grandma-taxi-chase-31s-cover.jpg" alt="109 奶奶坐出租车夜城飙车，逐秒分镜喜剧 31 秒" width="100%" />
+      </a>
+      <p>
+        <strong>109 · 奶奶坐出租车夜城飙车，逐秒分镜喜剧 31 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Kiber_Alla">Kiber Alla @Kiber_Alla</a> · 31s · 逐秒分镜</sub>
+      </p>
+      <p>银幕方向单独成段锁死轴线，一镜一个动作首尾相接，笑点靠反应镜不靠台词。</p>
+      <p><a href="gallery/109-kiberalla-grandma-taxi-chase-31s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Kiber_Alla/status/2135747553815826722">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/110-mgfx29-viking-dragon-ocean-41s.md">
+        <img src="assets/gallery/110-mgfx29-viking-dragon-ocean-41s-cover.jpg" alt="110 维京老人海上战海龙，27 镜硬切到巨眼睁开 41 秒" width="100%" />
+      </a>
+      <p>
+        <strong>110 · 维京老人海上战海龙，27 镜硬切到巨眼睁开 41 秒</strong><br />
+        <sub>作者 <a href="https://x.com/mgfx29">MUSTAFA @mgfx29</a> · 41s · 首尾帧</sub>
+      </p>
+      <p>龙头房子大、人永远渺小的体型差铁律，暖金只归主角，结尾先收再翻。</p>
+      <p><a href="gallery/110-mgfx29-viking-dragon-ocean-41s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/mgfx29/status/2135748583140048960">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/111-xabzxbt-horse-goat-terrace-30s.md">
+        <img src="assets/gallery/111-xabzxbt-horse-goat-terrace-30s-cover.jpg" alt="111 马年与羊年露台外打斗，主角只想吃柑橘 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>111 · 马年与羊年露台外打斗，主角只想吃柑橘 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/xabzxbt">Andrew R. @xabzxbt</a> · 30s · 参考表</sub>
+      </p>
+      <p>参考表首帧先声明不是影片，6 面板地图逐格交代，冷暖颜色按阵营锁死。</p>
+      <p><a href="gallery/111-xabzxbt-horse-goat-terrace-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/xabzxbt/status/2135755266675093927">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/112-alinreaper05-orbital-station-45s.md">
+        <img src="assets/gallery/112-alinreaper05-orbital-station-45s-cover.jpg" alt="112 环绕巨型旋转空间站，极光与太阳耀斑一镜到底 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>112 · 环绕巨型旋转空间站，极光与太阳耀斑一镜到底 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Alin_Reaper05">Alin @Alin_Reaper05</a> · 45s · 单段提示词</sub>
+      </p>
+      <p>约 90 词一条轨道运镜撑满 45 秒，小无人机衬尺度，NASA 摄影感定质感。</p>
+      <p><a href="gallery/112-alinreaper05-orbital-station-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alin_Reaper05/status/2135819370450546759">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/113-alextctr-charcoal-portrait-45s.md">
+        <img src="assets/gallery/113-alextctr-charcoal-portrait-45s-cover.jpg" alt="113 空白素描纸上炭笔肖像逐笔成形，首尾帧 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>113 · 空白素描纸上炭笔肖像逐笔成形，首尾帧 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Alex_TCTR">Alex | TCTR @Alex_TCTR</a> · 45s · 首尾帧</sub>
+      </p>
+      <p>首尾帧钉死结果，15 段逐笔顺序照真实作画，三次换工具写成时间表。</p>
+      <p><a href="gallery/113-alextctr-charcoal-portrait-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alex_TCTR/status/2135841956060332215">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/114-malikai883-mosquito-monster-50s.md">
+        <img src="assets/gallery/114-malikai883-mosquito-monster-50s-cover.jpg" alt="114 蚊子吵醒沉睡怪物的日式动漫喜剧 50 秒" width="100%" />
+      </a>
+      <p>
+        <strong>114 · 蚊子吵醒沉睡怪物的日式动漫喜剧 50 秒</strong><br />
+        <sub>作者 <a href="https://x.com/MalikAi883">MalikAi @MalikAi883</a> · 50s · 场景段</sub>
+      </p>
+      <p>字段齐全的新手模板结构，一只蚊子触发能量爆发，成片跑偏处已注明。</p>
+      <p><a href="gallery/114-malikai883-mosquito-monster-50s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MalikAi883/status/2136002651125121423">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/115-alinreaper05-elderly-farewell-fleet-45s.md">
+        <img src="assets/gallery/115-alinreaper05-elderly-farewell-fleet-45s-cover.jpg" alt="115 老妇人在飞船内与地球告别，迁移舰队启程 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>115 · 老妇人在飞船内与地球告别，迁移舰队启程 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Alin_Reaper05">Alin @Alin_Reaper05</a> · 45s · 单段提示词</sub>
+      </p>
+      <p>镜头滑过倒影穿窗转场，一张地球照片当情感锚点，亲密与宏大一镜接完。</p>
+      <p><a href="gallery/115-alinreaper05-elderly-farewell-fleet-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alin_Reaper05/status/2136036393147384134">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1467,7 +1563,15 @@ feis-kling45-preview-prompt/
 │   ├── 104-tngtng192073-malenia-vs-radahn-45s.md # 社区精选：Wasabi Bear 玛莲妮亚vs拉塔恩纯文生对决
 │   ├── 105-aiamfurufuru-shiba-wrestling-anime-45s.md # 社区精选：Furufuru 柴犬摔角手手绘2D喜剧
 │   ├── 106-mayz1169-dialga-vs-palkia-45s.md # 社区精选：Kiki 帝牙卢卡vs帕路奇亚双人同时攻防
-│   └── 107-boninmadrid-anime-mv-beat-law-14s.md # 社区精选：Bon 动漫MV副歌TIMING LAW卡点
+│   ├── 107-boninmadrid-anime-mv-beat-law-14s.md # 社区精选：Bon 动漫MV副歌TIMING LAW卡点
+│   ├── 108-fattybagz-liberated-robot-meadow-27s.md # 社区精选：fattybagz 机器人女性草原首尾帧诗意科幻
+│   ├── 109-kiberalla-grandma-taxi-chase-31s.md # 社区精选：Kiber Alla 奶奶出租车逐秒分镜飙车喜剧
+│   ├── 110-mgfx29-viking-dragon-ocean-41s.md # 社区精选：MUSTAFA 维京老人战海龙体型差铁律
+│   ├── 111-xabzxbt-horse-goat-terrace-30s.md # 社区精选：Andrew R. 马年羊年参考表露台打斗
+│   ├── 112-alinreaper05-orbital-station-45s.md # 社区精选：Alin 空间站轨道运镜单段提示词
+│   ├── 113-alextctr-charcoal-portrait-45s.md # 社区精选：Alex 炭笔肖像逐笔成形首尾帧
+│   ├── 114-malikai883-mosquito-monster-50s.md # 社区精选：MalikAi 蚊子吵醒怪物动漫喜剧
+│   └── 115-alinreaper05-elderly-farewell-fleet-45s.md # 社区精选：Alin 老妇人告别地球穿窗转场
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
