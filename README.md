@@ -1519,6 +1519,20 @@
       <p><a href="gallery/125-alinreaper05-eclipse-dyson-swarm-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alin_Reaper05/status/2136350670257037385">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/126-sheep-newyear-four-dimensions-45s.md">
+        <img src="assets/gallery/126-sheep-newyear-four-dimensions-cover.jpg" alt="126 2027喜气羊羊：一个都不能少 四次元破壁贺岁" width="100%" />
+      </a>
+      <p>
+        <strong>126 · 2027 喜气羊羊：一个都不能少（四次元破壁）</strong><br />
+        <sub>作者 <strong>非叔的AIGC</strong> · 45s · 1080p 单首帧实测</sub>
+      </p>
+      <p>原创五福萌羊 2D 撕纸进 3D 庙会，中段炸回 2D 粗墨线银魂颜艺抓出没下班的马哥，再跃回 2D 绘本拜年闭环。</p>
+      <p><a href="gallery/126-sheep-newyear-four-dimensions-45s.md">查看首帧、成片高光与完整 45 秒提示词 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 
@@ -1701,7 +1715,8 @@ feis-kling45-preview-prompt/
 │   ├── 122-creaitivelabs-noodle-stall-four-model-test-8s.md # 社区精选：ReAiLity Labs 面摊四模型对照
 │   ├── 123-yaoxiao38111-newton-vs-mendel-45s.md # 社区精选：小梦 牛顿vs孟德尔科学家大战
 │   ├── 124-zarairahh-courtyard-sakuga-duel-30s.md # 社区精选：Zara 黑白双姝庭院sakuga对决
-│   └── 125-alinreaper05-eclipse-dyson-swarm-45s.md # 社区精选：Alin 宇航员日全食戴森群
+│   ├── 125-alinreaper05-eclipse-dyson-swarm-45s.md # 社区精选：Alin 宇航员日全食戴森群
+│   └── 126-sheep-newyear-four-dimensions-45s.md    # 原创实测：非叔的AIGC 四次元破壁贺岁《一个都不能少》
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
