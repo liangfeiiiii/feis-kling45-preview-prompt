@@ -1399,6 +1399,19 @@
       <p><a href="gallery/115-alinreaper05-elderly-farewell-fleet-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alin_Reaper05/status/2136036393147384134">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/116-iqrasaifi-frieren-jinwoo-duel-44s.md">
+        <img src="assets/gallery/116-iqrasaifi-frieren-jinwoo-duel-44s-cover.jpg" alt="116 芙莉莲 vs 成振宇木厅对决，双色能量规则锁全片 44 秒" width="100%" />
+      </a>
+      <p>
+        <strong>116 · 芙莉莲 vs 成振宇木厅对决，双色能量规则锁全片 44 秒</strong><br />
+        <sub>作者 <a href="https://x.com/IqrasaifiAI">Iqra Saifi @IqrasaifiAI</a> · 44s · 双色能量规则</sub>
+      </p>
+      <p>先立颜色归属规则再写逐镜时间码，冲击帧细到 0.1 秒，收尾对撞左右不串色。</p>
+      <p><a href="gallery/116-iqrasaifi-frieren-jinwoo-duel-44s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/IqrasaifiAI/status/2136042974261993975">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1571,7 +1584,8 @@ feis-kling45-preview-prompt/
 │   ├── 112-alinreaper05-orbital-station-45s.md # 社区精选：Alin 空间站轨道运镜单段提示词
 │   ├── 113-alextctr-charcoal-portrait-45s.md # 社区精选：Alex 炭笔肖像逐笔成形首尾帧
 │   ├── 114-malikai883-mosquito-monster-50s.md # 社区精选：MalikAi 蚊子吵醒怪物动漫喜剧
-│   └── 115-alinreaper05-elderly-farewell-fleet-45s.md # 社区精选：Alin 老妇人告别地球穿窗转场
+│   ├── 115-alinreaper05-elderly-farewell-fleet-45s.md # 社区精选：Alin 老妇人告别地球穿窗转场
+│   └── 116-iqrasaifi-frieren-jinwoo-duel-44s.md # 社区精选：Iqra Saifi 芙莉莲 vs 成振宇双色能量规则
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
