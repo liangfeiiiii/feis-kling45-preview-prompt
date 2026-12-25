@@ -1567,6 +1567,30 @@
       <p><a href="gallery/129-azedai-time-freeze-city-street-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/azed_ai/status/2136461269398143288">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/130-aanggaamc-breakpoint-nunchaku-45s.md">
+        <img src="assets/gallery/130-aanggaamc-breakpoint-nunchaku-45s-cover.jpg" alt="130 BREAKPOINT II 双节棍一对十二，屋顶停车场 45 秒段" width="100%" />
+      </a>
+      <p>
+        <strong>130 · BREAKPOINT II 双节棍一对十二，屋顶停车场 45 秒段</strong><br />
+        <sub>作者 <a href="https://x.com/aanggaamc">aanggaamc @aanggaamc</a> · 45s段/成片137s · 武器接触锁</sub>
+      </p>
+      <p>参考板三分区锁身份、武器与起始帧，每一击必须真打中，十二人持续围攻不排队。</p>
+      <p><a href="gallery/130-aanggaamc-breakpoint-nunchaku-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/aanggaamc/status/2136503548196360395">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/131-naiknelofar788-miniature-skateboard-bedroom-22s.md">
+        <img src="assets/gallery/131-naiknelofar788-miniature-skateboard-bedroom-22s-cover.jpg" alt="131 微缩女孩滑板闯儿童房，巨型积木一镜到底 22 秒" width="100%" />
+      </a>
+      <p>
+        <strong>131 · 微缩女孩滑板闯儿童房，巨型积木一镜到底 22 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Naiknelofar788">simeon-sanai @Naiknelofar788</a> · 22s · 微缩尺度</sub>
+      </p>
+      <p>极低机位贴背跟拍，三阶段速度递进，滑进关上的玩具箱消失收尾。</p>
+      <p><a href="gallery/131-naiknelofar788-miniature-skateboard-bedroom-22s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Naiknelofar788/status/2136504000866619424">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1753,7 +1777,9 @@ feis-kling45-preview-prompt/
 │   ├── 126-sheep-newyear-four-dimensions-45s.md    # 原创实测：非叔的AIGC 四次元破壁贺岁《一个都不能少》
 │   ├── 127-mayz1169-sumi-e-umbrella-dragon-lantern-36s.md # 社区精选：Kiki 水墨红伞斩纸龙灯
 │   ├── 128-milk75423-santa-vs-jesus-45s.md # 社区精选：POUND 圣诞老人vs耶稣浮世绘对决
-│   └── 129-azedai-time-freeze-city-street-45s.md # 社区精选：Amira Zairi 时间冻结城市街道
+│   ├── 129-azedai-time-freeze-city-street-45s.md # 社区精选：Amira Zairi 时间冻结城市街道
+│   ├── 130-aanggaamc-breakpoint-nunchaku-45s.md # 社区精选：aanggaamc 双节棍一对十二
+│   └── 131-naiknelofar788-miniature-skateboard-bedroom-22s.md # 社区精选：simeon-sanai 微缩滑板儿童房
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
