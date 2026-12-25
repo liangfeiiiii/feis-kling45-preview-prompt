@@ -1495,6 +1495,30 @@
       <p><a href="gallery/123-yaoxiao38111-newton-vs-mendel-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/YaoXiao38111/status/2136320940636262622">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/124-zarairahh-courtyard-sakuga-duel-30s.md">
+        <img src="assets/gallery/124-zarairahh-courtyard-sakuga-duel-30s-cover.jpg" alt="124 黑白双姝校园庭院 sakuga 对决 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>124 · 黑白双姝校园庭院 sakuga 对决 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/ZaraIrahh">Zara @ZaraIrahh</a> · 30s · sakuga</sub>
+      </p>
+      <p>反击者对进攻者先分工，10 段×3 秒打满，允许作画变形换速度感。</p>
+      <p><a href="gallery/124-zarairahh-courtyard-sakuga-duel-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ZaraIrahh/status/2136329902324658452">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/125-alinreaper05-eclipse-dyson-swarm-45s.md">
+        <img src="assets/gallery/125-alinreaper05-eclipse-dyson-swarm-45s-cover.jpg" alt="125 宇航员与日全食，黑盘拆成戴森群 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>125 · 宇航员与日全食，黑盘拆成戴森群 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Alin_Reaper05">Alin @Alin_Reaper05</a> · 45s · 单段提示词</sub>
+      </p>
+      <p>人全程不动，黑盘拆成戴森群漏出金光。609 字符单段跑满 45 秒。</p>
+      <p><a href="gallery/125-alinreaper05-eclipse-dyson-swarm-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alin_Reaper05/status/2136350670257037385">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1675,7 +1699,9 @@ feis-kling45-preview-prompt/
 │   ├── 120-itamkio-last-angel-no-face-49s.md # 社区精选：Itamkio 无脸天使翅膀规则
 │   ├── 121-masonmosen-snow-globe-model-test-12s.md # 社区精选：MasonMosen 雪景球双模型对照
 │   ├── 122-creaitivelabs-noodle-stall-four-model-test-8s.md # 社区精选：ReAiLity Labs 面摊四模型对照
-│   └── 123-yaoxiao38111-newton-vs-mendel-45s.md # 社区精选：小梦 牛顿vs孟德尔科学家大战
+│   ├── 123-yaoxiao38111-newton-vs-mendel-45s.md # 社区精选：小梦 牛顿vs孟德尔科学家大战
+│   ├── 124-zarairahh-courtyard-sakuga-duel-30s.md # 社区精选：Zara 黑白双姝庭院sakuga对决
+│   └── 125-alinreaper05-eclipse-dyson-swarm-45s.md # 社区精选：Alin 宇航员日全食戴森群
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
