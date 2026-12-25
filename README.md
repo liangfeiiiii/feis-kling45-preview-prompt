@@ -1531,6 +1531,30 @@
       <p>原创五福萌羊 2D 撕纸进 3D 庙会，中段炸回 2D 粗墨线银魂颜艺抓出没下班的马哥，再跃回 2D 绘本拜年闭环。</p>
       <p><a href="gallery/126-sheep-newyear-four-dimensions-45s.md">查看首帧、成片高光与完整 45 秒提示词 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/127-mayz1169-sumi-e-umbrella-dragon-lantern-36s.md">
+        <img src="assets/gallery/127-mayz1169-sumi-e-umbrella-dragon-lantern-36s-cover.jpg" alt="127 水墨红伞少女斩纸龙灯 36 秒" width="100%" />
+      </a>
+      <p>
+        <strong>127 · 水墨红伞少女斩纸龙灯，狐面纸偶屋顶战 36 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Mayz1169">Kiki @Mayz1169</a> · 36s · 水墨锁定</sub>
+      </p>
+      <p>黑白灰只留红伞与霓虹刃口，敌人全是纸，斩碎成纸屑再变烟花。</p>
+      <p><a href="gallery/127-mayz1169-sumi-e-umbrella-dragon-lantern-36s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Mayz1169/status/2136417125720039842">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/128-milk75423-santa-vs-jesus-45s.md">
+        <img src="assets/gallery/128-milk75423-santa-vs-jesus-45s-cover.jpg" alt="128 圣诞老人 vs 耶稣，浮世绘线条四幕对决 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>128 · 圣诞老人 vs 耶稣，浮世绘线条四幕对决 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/milk75423">【POUND】 @milk75423</a> · 45s · 招式表先行</sub>
+      </p>
+      <p>先定两套招式表再排 18 镜，七连击集徽记引爆，大招对撞后平局和解。</p>
+      <p><a href="gallery/128-milk75423-santa-vs-jesus-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/milk75423/status/2136420344345117015">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -1716,7 +1740,9 @@ feis-kling45-preview-prompt/
 │   ├── 123-yaoxiao38111-newton-vs-mendel-45s.md # 社区精选：小梦 牛顿vs孟德尔科学家大战
 │   ├── 124-zarairahh-courtyard-sakuga-duel-30s.md # 社区精选：Zara 黑白双姝庭院sakuga对决
 │   ├── 125-alinreaper05-eclipse-dyson-swarm-45s.md # 社区精选：Alin 宇航员日全食戴森群
-│   └── 126-sheep-newyear-four-dimensions-45s.md    # 原创实测：非叔的AIGC 四次元破壁贺岁《一个都不能少》
+│   ├── 126-sheep-newyear-four-dimensions-45s.md    # 原创实测：非叔的AIGC 四次元破壁贺岁《一个都不能少》
+│   ├── 127-mayz1169-sumi-e-umbrella-dragon-lantern-36s.md # 社区精选：Kiki 水墨红伞斩纸龙灯
+│   └── 128-milk75423-santa-vs-jesus-45s.md # 社区精选：POUND 圣诞老人vs耶稣浮世绘对决
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
