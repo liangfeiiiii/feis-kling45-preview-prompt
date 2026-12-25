@@ -1591,6 +1591,19 @@
       <p><a href="gallery/131-naiknelofar788-miniature-skateboard-bedroom-22s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Naiknelofar788/status/2136504000866619424">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/132-serjart7trp-jar-lid-romcom-30s.md">
+        <img src="assets/gallery/132-serjart7trp-jar-lid-romcom-30s-cover.jpg" alt="132 拧不开的罐盖，无对白浪漫喜剧 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>132 · 拧不开的罐盖，无对白浪漫喜剧 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/SerJArt7trp">RolfAI @SerJArt7trp</a> · 30s · 道具叙事</sub>
+      </p>
+      <p>拧罐盖换一个吻的小仪式，出差前他把三罐全提前拧松，闪回翻面。</p>
+      <p><a href="gallery/132-serjart7trp-jar-lid-romcom-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/SerJArt7trp/status/2136524707939955051">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1779,7 +1792,8 @@ feis-kling45-preview-prompt/
 │   ├── 128-milk75423-santa-vs-jesus-45s.md # 社区精选：POUND 圣诞老人vs耶稣浮世绘对决
 │   ├── 129-azedai-time-freeze-city-street-45s.md # 社区精选：Amira Zairi 时间冻结城市街道
 │   ├── 130-aanggaamc-breakpoint-nunchaku-45s.md # 社区精选：aanggaamc 双节棍一对十二
-│   └── 131-naiknelofar788-miniature-skateboard-bedroom-22s.md # 社区精选：simeon-sanai 微缩滑板儿童房
+│   ├── 131-naiknelofar788-miniature-skateboard-bedroom-22s.md # 社区精选：simeon-sanai 微缩滑板儿童房
+│   └── 132-serjart7trp-jar-lid-romcom-30s.md # 社区精选：RolfAI 拧不开的罐盖
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
