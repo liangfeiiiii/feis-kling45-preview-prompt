@@ -1555,7 +1555,17 @@
       <p>先定两套招式表再排 18 镜，七连击集徽记引爆，大招对撞后平局和解。</p>
       <p><a href="gallery/128-milk75423-santa-vs-jesus-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/milk75423/status/2136420344345117015">原帖视频 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/129-azedai-time-freeze-city-street-45s.md">
+        <img src="assets/gallery/129-azedai-time-freeze-city-street-45s-cover.jpg" alt="129 时间冻结城市街道，尖叫定格、响指恢复 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>129 · 时间冻结城市街道，尖叫定格、响指恢复 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/azed_ai">Amira Zairi @azed_ai</a> · 45s · 旧提示词复用</sub>
+      </p>
+      <p>尖叫冻住整条街，穿行人群顺手改三处小事，响指恢复后逐个回收。</p>
+      <p><a href="gallery/129-azedai-time-freeze-city-street-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/azed_ai/status/2136461269398143288">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1742,7 +1752,8 @@ feis-kling45-preview-prompt/
 │   ├── 125-alinreaper05-eclipse-dyson-swarm-45s.md # 社区精选：Alin 宇航员日全食戴森群
 │   ├── 126-sheep-newyear-four-dimensions-45s.md    # 原创实测：非叔的AIGC 四次元破壁贺岁《一个都不能少》
 │   ├── 127-mayz1169-sumi-e-umbrella-dragon-lantern-36s.md # 社区精选：Kiki 水墨红伞斩纸龙灯
-│   └── 128-milk75423-santa-vs-jesus-45s.md # 社区精选：POUND 圣诞老人vs耶稣浮世绘对决
+│   ├── 128-milk75423-santa-vs-jesus-45s.md # 社区精选：POUND 圣诞老人vs耶稣浮世绘对决
+│   └── 129-azedai-time-freeze-city-street-45s.md # 社区精选：Amira Zairi 时间冻结城市街道
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
