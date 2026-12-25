@@ -1471,6 +1471,20 @@
       <p><a href="gallery/121-masonmosen-snow-globe-model-test-12s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MasonMosen/status/2136280125016789501">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/122-creaitivelabs-noodle-stall-four-model-test-8s.md">
+        <img src="assets/gallery/122-creaitivelabs-noodle-stall-four-model-test-8s-cover.jpg" alt="122 同一提示词四模型对照，雨夜面摊三镜 8 秒" width="100%" />
+      </a>
+      <p>
+        <strong>122 · 同一提示词四模型对照，雨夜面摊三镜 8 秒</strong><br />
+        <sub>作者 <a href="https://x.com/CreaitiveLabs">ReAiLity Labs @CreaitiveLabs</a> · 8s · 模型对照</sub>
+      </p>
+      <p>纯文生不给首帧兜底，火、手、招牌、跨镜同脸一镜考一件。</p>
+      <p><a href="gallery/122-creaitivelabs-noodle-stall-four-model-test-8s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/CreaitiveLabs/status/2136294045928300551">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 
@@ -1649,7 +1663,8 @@ feis-kling45-preview-prompt/
 │   ├── 118-johnsmith5912-do-not-go-home-30s.md # 社区精选：John Smith 雨夜恐怖警告牌
 │   ├── 119-abulu8-kangal-lane-at-dusk-45s.md # 社区精选：abulu8 黄昏小巷手持动漫
 │   ├── 120-itamkio-last-angel-no-face-49s.md # 社区精选：Itamkio 无脸天使翅膀规则
-│   └── 121-masonmosen-snow-globe-model-test-12s.md # 社区精选：MasonMosen 雪景球双模型对照
+│   ├── 121-masonmosen-snow-globe-model-test-12s.md # 社区精选：MasonMosen 雪景球双模型对照
+│   └── 122-creaitivelabs-noodle-stall-four-model-test-8s.md # 社区精选：ReAiLity Labs 面摊四模型对照
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
