@@ -1687,6 +1687,19 @@
       <p><a href="gallery/139-aaliyava-last-ember-anime-duel-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/aaliya_va/status/2136773152667558312">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/140-ozuozuai99-hungry-japan-run-45s.md">
+        <img src="assets/gallery/140-ozuozuai99-hungry-japan-run-45s-cover.jpg" alt="140 腹ぺこ日本縦断，边跑边吃八种食物 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>140 · 腹ぺこ日本縦断，边跑边吃八种食物 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/ozuozuai99">オズ @ozuozuai99</a> · 45s · 美食动画</sub>
+      </p>
+      <p>前景遮挡换场不切镜，一卡一种食物咬一口小一截，184 BPM 音效卡点。</p>
+      <p><a href="gallery/140-ozuozuai99-hungry-japan-run-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ozuozuai99/status/2136831277223530562">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1883,7 +1896,8 @@ feis-kling45-preview-prompt/
 │   ├── 136-noorulain43-furnace-golem-porcelain-duel-44s.md # 社区精选：Noor 熔炉巨像对瓷器自动人偶
 │   ├── 137-ailifehack55-volta-bmx-night-30s.md # 社区精选：AIライフハック 架空BMX大会VOLTA
 │   ├── 138-sakatayasha-snow-portrait-compare-10s.md # 社区精选：Sakata 雪山人像三模型对比
-│   └── 139-aaliyava-last-ember-anime-duel-30s.md # 社区精选：Aaliya THE LAST EMBER紫金对决
+│   ├── 139-aaliyava-last-ember-anime-duel-30s.md # 社区精选：Aaliya THE LAST EMBER紫金对决
+│   └── 140-ozuozuai99-hungry-japan-run-45s.md # 社区精选：オズ 腹ぺこ日本縦断美食跑
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
