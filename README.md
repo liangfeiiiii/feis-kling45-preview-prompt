@@ -1663,6 +1663,19 @@
       <p><a href="gallery/137-ailifehack55-volta-bmx-night-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ai_lifehack55/status/2136683764432437391">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/138-sakatayasha-snow-portrait-compare-10s.md">
+        <img src="assets/gallery/138-sakatayasha-snow-portrait-compare-10s-cover.jpg" alt="138 雪山松树下人像，三模型同题对比 10 秒" width="100%" />
+      </a>
+      <p>
+        <strong>138 · 雪山松树下人像，三模型同题对比 10 秒</strong><br />
+        <sub>作者 <a href="https://x.com/sakatayasha">Sakata @sakatayasha</a> · 10s · 写实人像对比</sub>
+      </p>
+      <p>同一条提示词喂三家，服装执行差异并排可见；手持微晃加轻微失焦去 AI 味。</p>
+      <p><a href="gallery/138-sakatayasha-snow-portrait-compare-10s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/sakatayasha/status/2136706909147115767">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1857,7 +1870,8 @@ feis-kling45-preview-prompt/
 │   ├── 134-heyzoyakhan-cctv-grandma-bear-12s.md # 社区精选：ZOYA CCTV奶奶骑熊
 │   ├── 135-robazem-kaya-double-dagger-12s.md # 社区精选：Rob Kaya双匕白金斩
 │   ├── 136-noorulain43-furnace-golem-porcelain-duel-44s.md # 社区精选：Noor 熔炉巨像对瓷器自动人偶
-│   └── 137-ailifehack55-volta-bmx-night-30s.md # 社区精选：AIライフハック 架空BMX大会VOLTA
+│   ├── 137-ailifehack55-volta-bmx-night-30s.md # 社区精选：AIライフハック 架空BMX大会VOLTA
+│   └── 138-sakatayasha-snow-portrait-compare-10s.md # 社区精选：Sakata 雪山人像三模型对比
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
