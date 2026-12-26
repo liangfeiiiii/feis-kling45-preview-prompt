@@ -1639,6 +1639,19 @@
       <p><a href="gallery/135-robazem-kaya-double-dagger-12s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/robazem/status/2136553021324788036">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/136-noorulain43-furnace-golem-porcelain-duel-44s.md">
+        <img src="assets/gallery/136-noorulain43-furnace-golem-porcelain-duel-44s-cover.jpg" alt="136 熔炉巨像对瓷器自动人偶，沙漠湖面打到轨道 44 秒" width="100%" />
+      </a>
+      <p>
+        <strong>136 · 熔炉巨像对瓷器自动人偶，沙漠湖面打到轨道 44 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Noor_ul_ain43">Noor 🌸 @Noor_ul_ain43</a> · 44s · 写实奇幻打斗</sub>
+      </p>
+      <p>红紫双色锁角色，战场从湖面一路抬到轨道，大招前先静一拍。</p>
+      <p><a href="gallery/136-noorulain43-furnace-golem-porcelain-duel-44s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Noor_ul_ain43/status/2136654527092978145">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -1831,7 +1844,8 @@ feis-kling45-preview-prompt/
 │   ├── 132-serjart7trp-jar-lid-romcom-30s.md # 社区精选：RolfAI 拧不开的罐盖
 │   ├── 133-huguclubs-rain-city-storyboard-25s.md # 社区精选：JamesL 雨城分镜板锚定
 │   ├── 134-heyzoyakhan-cctv-grandma-bear-12s.md # 社区精选：ZOYA CCTV奶奶骑熊
-│   └── 135-robazem-kaya-double-dagger-12s.md # 社区精选：Rob Kaya双匕白金斩
+│   ├── 135-robazem-kaya-double-dagger-12s.md # 社区精选：Rob Kaya双匕白金斩
+│   └── 136-noorulain43-furnace-golem-porcelain-duel-44s.md # 社区精选：Noor 熔炉巨像对瓷器自动人偶
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
