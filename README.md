@@ -1723,7 +1723,41 @@
       <p>16 格分镜板当起始图，网格 0 秒消失，7 段时间码演完救赎反转（龙珠 IP 参考）。</p>
       <p><a href="gallery/142-pabloprompt-ssj4-grandpa-rescue-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/pabloprompt/status/2136826287255691384">原帖视频 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/143-noorulain43-headphones-titan-45s.md">
+        <img src="assets/gallery/143-noorulain43-headphones-titan-45s-cover.jpg" alt="143 别碰她耳机，红青双色锁定的科幻一打百 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>143 · 别碰她耳机，红青双色锁定的科幻一打百 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Noor_ul_ain43">Noor @Noor_ul_ain43</a> · 45s · 写实科幻</sub>
+      </p>
+      <p>耳机是音乐开关也是情绪开关，碎裂即静默，结尾士兵递上自己的耳机闭环。</p>
+      <p><a href="gallery/143-noorulain43-headphones-titan-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Noor_ul_ain43/status/2137010109402546505">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/144-viperstudios4-elf-vs-orc-45s.md">
+        <img src="assets/gallery/144-viperstudios4-elf-vs-orc-45s-cover.jpg" alt="144 精灵剑对兽人锤，编号设定表油画 3D 对决 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>144 · 精灵剑对兽人锤，编号设定表油画 3D 对决 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/viperstudios4">Viper Studios @viperstudios4</a> · 45s · 油画3D奇幻</sub>
+      </p>
+      <p>5 格设定表逐格指派功能，武器特效按人分工且只活在挥砍瞬间，慢动作给配额。</p>
+      <p><a href="gallery/144-viperstudios4-elf-vs-orc-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/viperstudios4/status/2137013117062115726">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/145-metricsmule-desert-race-30s.md">
+        <img src="assets/gallery/145-metricsmule-desert-race-30s-cover.jpg" alt="145 拉力摩托对沙地帆船，9 镜硬切沙漠竞速 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>145 · 拉力摩托对沙地帆船，9 镜硬切沙漠竞速 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/MetricsMule">MetricsMule @MetricsMule</a> · 30s · 写实竞速</sub>
+      </p>
+      <p>先锁 9 镜 8 次硬切，沙子物理单列一段，慢动作只许一镜。</p>
+      <p><a href="gallery/145-metricsmule-desert-race-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MetricsMule/status/2137019125348057556">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1924,7 +1958,10 @@ feis-kling45-preview-prompt/
 │   ├── 139-aaliyava-last-ember-anime-duel-30s.md # 社区精选：Aaliya THE LAST EMBER紫金对决
 │   ├── 140-ozuozuai99-hungry-japan-run-45s.md # 社区精选：オズ 腹ぺこ日本縦断美食跑
 │   ├── 141-yeshanghui-archimedes-vs-hokusai-30s.md # 社区精选：HaiMo星然 阿基米德vs北斋几何浪涛
-│   └── 142-pabloprompt-ssj4-grandpa-rescue-45s.md # 社区精选：PabloPrompt 超四悟空救爷爷4x4分镜
+│   ├── 142-pabloprompt-ssj4-grandpa-rescue-45s.md # 社区精选：PabloPrompt 超四悟空救爷爷4x4分镜
+│   ├── 143-noorulain43-headphones-titan-45s.md # 社区精选：Noor 别碰她耳机红青一打百
+│   ├── 144-viperstudios4-elf-vs-orc-45s.md # 社区精选：Viper 精灵剑对兽人锤油画3D
+│   └── 145-metricsmule-desert-race-30s.md # 社区精选：MetricsMule 沙漠竞速9镜硬切
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
