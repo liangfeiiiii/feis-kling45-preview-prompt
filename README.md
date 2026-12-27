@@ -1879,6 +1879,30 @@
       <p><a href="gallery/155-chigua8888ai-ruby-lens-waltz-5s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137203213594161272">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/156-abulu8-red-brush-lifeline-45s.md">
+        <img src="assets/gallery/156-abulu8-red-brush-lifeline-45s-cover.jpg" alt="156 一道朱砂红笔触跑完一生，45 秒一镜到底" width="100%" />
+      </a>
+      <p>
+        <strong>156 · 一道朱砂红笔触跑完一生，45 秒一镜到底不剪辑</strong><br />
+        <sub>作者 <a href="https://x.com/abulu8">Syed Abuthahir ∞ @abulu8</a> · 45s · 一镜到底长卷</sub>
+      </p>
+      <p>全片只有一道笔触当主角，先接触后变形，前方空白身后留画。</p>
+      <p><a href="gallery/156-abulu8-red-brush-lifeline-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/abulu8/status/2137209175927361667">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/157-heyabhishek-bell-steal-duel-30s.md">
+        <img src="assets/gallery/157-heyabhishek-bell-steal-duel-30s-cover.jpg" alt="157 雪豹双刀对猩猩巨臂，尾巴悄悄偷走金铃 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>157 · 雪豹双刀对猩猩巨臂，尾巴悄悄偷走金铃 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/HeyAbhishek">Abhishek @HeyAbhishek</a> · 30s · 动漫对决</sub>
+      </p>
+      <p>打斗底下埋一个偷铃目标，3 秒一拍，围巾遮住解铃的一瞬。</p>
+      <p><a href="gallery/157-heyabhishek-bell-steal-duel-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HeyAbhishek/status/2137211691540807883">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2091,7 +2115,9 @@ feis-kling45-preview-prompt/
 │   ├── 152-chigua8888ai-blackwhite-ballroom-floating-36s.md # 社区精选：阿肥AIGC 黑白舞厅悬空舞者
 │   ├── 153-chadilahbatai-lantern-cut-compare-30s.md # 社区精选：Chadi 三模型同图同词灯笼一刀斩
 │   ├── 154-creadei-im-fine-part2-42s.md # 社区精选：Crea Dei 我没事第二集剪发救世界
-│   └── 155-chigua8888ai-ruby-lens-waltz-5s.md # 社区精选：阿肥AIGC 红色镜片华尔兹
+│   ├── 155-chigua8888ai-ruby-lens-waltz-5s.md # 社区精选：阿肥AIGC 红色镜片华尔兹
+│   ├── 156-abulu8-red-brush-lifeline-45s.md # 社区精选：Syed Abuthahir 朱砂红笔触一镜到底长卷
+│   └── 157-heyabhishek-bell-steal-duel-30s.md # 社区精选：Abhishek 雪豹偷铃对决
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
