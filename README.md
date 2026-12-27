@@ -1772,6 +1772,30 @@
       <p><a href="gallery/146-ailifehack55-cupnoodle-3min-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ai_lifehack55/status/2137017853329219763">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/147-diplomeme-rainy-morning-vlog-45s.md">
+        <img src="assets/gallery/147-diplomeme-rainy-morning-vlog-45s-cover.jpg" alt="147 雨晨换装 vlog，84度自拍与47度定机位 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>147 · 雨晨换装 vlog，84°自拍与 47°定机位 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Diplomeme">ᴍᴜʀᴘʜʏ @Diplomeme</a> · 45s · 动漫vlog</sub>
+      </p>
+      <p>设定图逐块分工，换装单品逐件亮相，同机位只许人走近走远。</p>
+      <p><a href="gallery/147-diplomeme-rainy-morning-vlog-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Diplomeme/status/2137047276967379350">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/148-7achina-graffiti-skateboard-20s.md">
+        <img src="assets/gallery/148-7achina-graffiti-skateboard-20s-cover.jpg" alt="148 滑板闯进涂鸦世界，实拍与手绘同框 20 秒" width="100%" />
+      </a>
+      <p>
+        <strong>148 · 滑板闯进涂鸦世界，实拍与手绘同框 20 秒</strong><br />
+        <sub>作者 <a href="https://x.com/7achina">Black Lightning @7achina</a> · 20s · 混合媒介</sub>
+      </p>
+      <p>人是实拍、世界是手绘，穿墙换媒介，涂鸦反派靠材质打架。</p>
+      <p><a href="gallery/148-7achina-graffiti-skateboard-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/7achina/status/2137051821000806415">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
     </td>
   </tr>
 </table>
@@ -1977,7 +2001,9 @@ feis-kling45-preview-prompt/
 │   ├── 143-noorulain43-headphones-titan-45s.md # 社区精选：Noor 别碰她耳机红青一打百
 │   ├── 144-viperstudios4-elf-vs-orc-45s.md # 社区精选：Viper 精灵剑对兽人锤油画3D
 │   ├── 145-metricsmule-desert-race-30s.md # 社区精选：MetricsMule 沙漠竞速9镜硬切
-│   └── 146-ailifehack55-cupnoodle-3min-30s.md # 社区精选：AIライフハック 满员球场等泡面16镜
+│   ├── 146-ailifehack55-cupnoodle-3min-30s.md # 社区精选：AIライフハック 满员球场等泡面16镜
+│   ├── 147-diplomeme-rainy-morning-vlog-45s.md # 社区精选：Murphy 雨晨换装vlog双机位
+│   └── 148-7achina-graffiti-skateboard-20s.md # 社区精选：Black Lightning 滑板涂鸦世界
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
