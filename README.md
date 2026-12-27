@@ -1759,6 +1759,21 @@
       <p><a href="gallery/145-metricsmule-desert-race-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/MetricsMule/status/2137019125348057556">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/146-ailifehack55-cupnoodle-3min-30s.md">
+        <img src="assets/gallery/146-ailifehack55-cupnoodle-3min-30s-cover.jpg" alt="146 满员球场等泡面，16镜START/MAIN/END无聊大赛 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>146 · 满员球场等泡面，16 镜 START/MAIN/END 无聊大赛 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/ai_lifehack55">AIライフハック @ai_lifehack55</a> · 30s · 写实喜剧</sub>
+      </p>
+      <p>每镜钉死起始与结束画面，主体极慢、观众正常速，史诗规格拍等泡面。</p>
+      <p><a href="gallery/146-ailifehack55-cupnoodle-3min-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ai_lifehack55/status/2137017853329219763">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+    </td>
+  </tr>
 </table>
 
 
@@ -1961,7 +1976,8 @@ feis-kling45-preview-prompt/
 │   ├── 142-pabloprompt-ssj4-grandpa-rescue-45s.md # 社区精选：PabloPrompt 超四悟空救爷爷4x4分镜
 │   ├── 143-noorulain43-headphones-titan-45s.md # 社区精选：Noor 别碰她耳机红青一打百
 │   ├── 144-viperstudios4-elf-vs-orc-45s.md # 社区精选：Viper 精灵剑对兽人锤油画3D
-│   └── 145-metricsmule-desert-race-30s.md # 社区精选：MetricsMule 沙漠竞速9镜硬切
+│   ├── 145-metricsmule-desert-race-30s.md # 社区精选：MetricsMule 沙漠竞速9镜硬切
+│   └── 146-ailifehack55-cupnoodle-3min-30s.md # 社区精选：AIライフハック 满员球场等泡面16镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
