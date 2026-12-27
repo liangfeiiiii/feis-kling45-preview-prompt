@@ -1903,6 +1903,19 @@
       <p><a href="gallery/157-heyabhishek-bell-steal-duel-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/HeyAbhishek/status/2137211691540807883">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/158-goodmanprotocol-little-messenger-puppy-45s.md">
+        <img src="assets/gallery/158-goodmanprotocol-little-messenger-puppy-45s-cover.jpg" alt="158 红蝴蝶结小狗送金卷轴，五幕奇幻冒险 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>158 · 红蝴蝶结小狗送金卷轴，五幕走完一集奇幻冒险 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Goodmanprotocol">Saul Goodman @Goodmanprotocol</a> · 45s · 3D 奇幻短片</sub>
+      </p>
+      <p>五幕等分时间码，金卷轴一个道具推进全片，对白只留结尾一句。</p>
+      <p><a href="gallery/158-goodmanprotocol-little-messenger-puppy-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Goodmanprotocol/status/2137226444648693984">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2117,7 +2130,8 @@ feis-kling45-preview-prompt/
 │   ├── 154-creadei-im-fine-part2-42s.md # 社区精选：Crea Dei 我没事第二集剪发救世界
 │   ├── 155-chigua8888ai-ruby-lens-waltz-5s.md # 社区精选：阿肥AIGC 红色镜片华尔兹
 │   ├── 156-abulu8-red-brush-lifeline-45s.md # 社区精选：Syed Abuthahir 朱砂红笔触一镜到底长卷
-│   └── 157-heyabhishek-bell-steal-duel-30s.md # 社区精选：Abhishek 雪豹偷铃对决
+│   ├── 157-heyabhishek-bell-steal-duel-30s.md # 社区精选：Abhishek 雪豹偷铃对决
+│   └── 158-goodmanprotocol-little-messenger-puppy-45s.md # 社区精选：Saul Goodman 小狗信使五幕奇幻
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
