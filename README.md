@@ -1699,6 +1699,17 @@
       <p>前景遮挡换场不切镜，一卡一种食物咬一口小一截，184 BPM 音效卡点。</p>
       <p><a href="gallery/140-ozuozuai99-hungry-japan-run-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ozuozuai99/status/2136831277223530562">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/141-yeshanghui-archimedes-vs-hokusai-30s.md">
+        <img src="assets/gallery/141-yeshanghui-archimedes-vs-hokusai-30s-cover.jpg" alt="141 阿基米德 vs 葛饰北斋，几何与浪涛的对决 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>141 · 阿基米德 vs 葛饰北斋，几何与浪涛的对决 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/yeshanghui">HaiMo 星然 @yeshanghui</a> · 30s · 历史人物对决</sub>
+      </p>
+      <p>墨滴、木板、刻痕接力转场，杠杆撬翻整片大海，最后卷成圆环套住富士山。</p>
+      <p><a href="gallery/141-yeshanghui-archimedes-vs-hokusai-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/yeshanghui/status/2136815311966159354">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -1897,7 +1908,8 @@ feis-kling45-preview-prompt/
 │   ├── 137-ailifehack55-volta-bmx-night-30s.md # 社区精选：AIライフハック 架空BMX大会VOLTA
 │   ├── 138-sakatayasha-snow-portrait-compare-10s.md # 社区精选：Sakata 雪山人像三模型对比
 │   ├── 139-aaliyava-last-ember-anime-duel-30s.md # 社区精选：Aaliya THE LAST EMBER紫金对决
-│   └── 140-ozuozuai99-hungry-japan-run-45s.md # 社区精选：オズ 腹ぺこ日本縦断美食跑
+│   ├── 140-ozuozuai99-hungry-japan-run-45s.md # 社区精选：オズ 腹ぺこ日本縦断美食跑
+│   └── 141-yeshanghui-archimedes-vs-hokusai-30s.md # 社区精选：HaiMo星然 阿基米德vs北斋几何浪涛
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
