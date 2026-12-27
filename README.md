@@ -1927,6 +1927,19 @@
       <p><a href="gallery/159-alinreaper05-gas-giant-exploration-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alin_Reaper05/status/2137245125575340080">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/160-chigua8888ai-dancer-courtyard-10s.md">
+        <img src="assets/gallery/160-chigua8888ai-dancer-courtyard-10s-cover.jpg" alt="160 黑底舞者转身换装，庭院在脚下长出来 10 秒" width="100%" />
+      </a>
+      <p>
+        <strong>160 · 黑底舞者转身换装，庭院在脚下长出来 10 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 10s · 现代舞独舞</sub>
+      </p>
+      <p>换装和换景分开写，前 5.5 秒黑底换衣，后半段转身带出庭院。</p>
+      <p><a href="gallery/160-chigua8888ai-dancer-courtyard-10s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137255184774676738">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2143,7 +2156,8 @@ feis-kling45-preview-prompt/
 │   ├── 156-abulu8-red-brush-lifeline-45s.md # 社区精选：Syed Abuthahir 朱砂红笔触一镜到底长卷
 │   ├── 157-heyabhishek-bell-steal-duel-30s.md # 社区精选：Abhishek 雪豹偷铃对决
 │   ├── 158-goodmanprotocol-little-messenger-puppy-45s.md # 社区精选：Saul Goodman 小狗信使五幕奇幻
-   └── 159-alinreaper05-gas-giant-exploration-45s.md # 社区精选：Alin 气态巨行星科考潜入
+│   ├── 159-alinreaper05-gas-giant-exploration-45s.md # 社区精选：Alin 气态巨行星科考潜入
+   └── 160-chigua8888ai-dancer-courtyard-10s.md # 社区精选：阿肥AIGC 黑底舞者转身庭院
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
