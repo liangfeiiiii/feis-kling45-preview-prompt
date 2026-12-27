@@ -1831,6 +1831,20 @@
       <p><a href="gallery/151-primee32-wedding-dress-button-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2137147886970323244">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/152-chigua8888ai-blackwhite-ballroom-floating-36s.md">
+        <img src="assets/gallery/152-chigua8888ai-blackwhite-ballroom-floating-36s-cover.jpg" alt="152 黑白舞厅一半人贴地扭、一半人悬空飘 36 秒" width="100%" />
+      </a>
+      <p>
+        <strong>152 · 黑白舞厅一半人贴地扭、一半人悬空飘 36 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 36s · 黑白怪诞舞厅</sub>
+      </p>
+      <p>一段式短提示词，贴地组当高度参照，悬空组才成立。</p>
+      <p><a href="gallery/152-chigua8888ai-blackwhite-ballroom-floating-36s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137185382307696920">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 
@@ -2039,7 +2053,8 @@ feis-kling45-preview-prompt/
 │   ├── 148-7achina-graffiti-skateboard-20s.md # 社区精选：Black Lightning 滑板涂鸦世界
 │   ├── 149-aiwitholiviaa-rainy-rooftop-katana-45s.md # 社区精选：Olivia Hayes 雨夜天台刀战
 │   ├── 150-noorulain43-did-you-eat-phone-war-45s.md # 社区精选：Noor 手机开战妈妈来电
-│   └── 151-primee32-wedding-dress-button-20s.md # 社区精选：Primee32 婚纱拉链与纽扣崩飞
+│   ├── 151-primee32-wedding-dress-button-20s.md # 社区精选：Primee32 婚纱拉链与纽扣崩飞
+│   └── 152-chigua8888ai-blackwhite-ballroom-floating-36s.md # 社区精选：阿肥AIGC 黑白舞厅悬空舞者
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
