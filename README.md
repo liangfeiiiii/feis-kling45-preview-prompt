@@ -1939,6 +1939,17 @@
       <p>换装和换景分开写，前 5.5 秒黑底换衣，后半段转身带出庭院。</p>
       <p><a href="gallery/160-chigua8888ai-dancer-courtyard-10s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137255184774676738">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/161-primee32-snowball-wife-15s.md">
+        <img src="assets/gallery/161-primee32-snowball-wife-15s-cover.jpg" alt="161 雪球打错了地方，妻子在门口全看见了 15 秒" width="100%" />
+      </a>
+      <p>
+        <strong>161 · 雪球打错了地方，妻子在门口全看见了 15 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 15s · 竖屏喜剧短剧</sub>
+      </p>
+      <p>五镜硬切无对白，雪痕当状态锁，最后一镜不许切、弧线揭示妻子。</p>
+      <p><a href="gallery/161-primee32-snowball-wife-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2137273562511880301">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -2157,7 +2168,8 @@ feis-kling45-preview-prompt/
 │   ├── 157-heyabhishek-bell-steal-duel-30s.md # 社区精选：Abhishek 雪豹偷铃对决
 │   ├── 158-goodmanprotocol-little-messenger-puppy-45s.md # 社区精选：Saul Goodman 小狗信使五幕奇幻
 │   ├── 159-alinreaper05-gas-giant-exploration-45s.md # 社区精选：Alin 气态巨行星科考潜入
-   └── 160-chigua8888ai-dancer-courtyard-10s.md # 社区精选：阿肥AIGC 黑底舞者转身庭院
+   ├── 160-chigua8888ai-dancer-courtyard-10s.md # 社区精选：阿肥AIGC 黑底舞者转身庭院
+   └── 161-primee32-snowball-wife-15s.md # 社区精选：Primee32 雪球打错地方妻子目睹
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
