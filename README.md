@@ -1819,6 +1819,17 @@
       <p>三幕闹剧转温情，手机拟人化有开关，音乐 36 秒才进场。</p>
       <p><a href="gallery/150-noorulain43-did-you-eat-phone-war-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Noor_ul_ain43/status/2137091523183309203">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/151-primee32-wedding-dress-button-20s.md">
+        <img src="assets/gallery/151-primee32-wedding-dress-button-20s-cover.jpg" alt="151 婚纱拉链崩开、丈夫旧西装纽扣崩飞打脸 20 秒" width="100%" />
+      </a>
+      <p>
+        <strong>151 · 婚纱拉链崩开、丈夫旧西装纽扣崩飞打脸 20 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 20s · 真人浪漫喜剧</sub>
+      </p>
+      <p>全片只许一个夸张点，道具状态锁加 HARD MOMENTS 逐条防翻车。</p>
+      <p><a href="gallery/151-primee32-wedding-dress-button-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2137147886970323244">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -2027,7 +2038,8 @@ feis-kling45-preview-prompt/
 │   ├── 147-diplomeme-rainy-morning-vlog-45s.md # 社区精选：Murphy 雨晨换装vlog双机位
 │   ├── 148-7achina-graffiti-skateboard-20s.md # 社区精选：Black Lightning 滑板涂鸦世界
 │   ├── 149-aiwitholiviaa-rainy-rooftop-katana-45s.md # 社区精选：Olivia Hayes 雨夜天台刀战
-│   └── 150-noorulain43-did-you-eat-phone-war-45s.md # 社区精选：Noor 手机开战妈妈来电
+│   ├── 150-noorulain43-did-you-eat-phone-war-45s.md # 社区精选：Noor 手机开战妈妈来电
+│   └── 151-primee32-wedding-dress-button-20s.md # 社区精选：Primee32 婚纱拉链与纽扣崩飞
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
