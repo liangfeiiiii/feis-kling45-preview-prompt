@@ -1843,7 +1843,41 @@
       <p>一段式短提示词，贴地组当高度参照，悬空组才成立。</p>
       <p><a href="gallery/152-chigua8888ai-blackwhite-ballroom-floating-36s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137185382307696920">原帖视频 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/153-chadilahbatai-lantern-cut-compare-30s.md">
+        <img src="assets/gallery/153-chadilahbatai-lantern-cut-compare-30s-cover.jpg" alt="153 雨夜屋顶三灯笼一刀斩，三模型同图同词对比 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>153 · 雨夜屋顶三灯笼一刀斩，三模型同图同词对比 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chadilahbatai">Chadi | Building Glorify @chadilahbatai</a> · 30s · 模型对比</sub>
+      </p>
+      <p>390 字符动作链一次生成无重抽，Kling 格的场景漂移也看得见。</p>
+      <p><a href="gallery/153-chadilahbatai-lantern-cut-compare-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chadilahbatai/status/2137201935186878788">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/154-creadei-im-fine-part2-42s.md">
+        <img src="assets/gallery/154-creadei-im-fine-part2-42s-cover.jpg" alt="154 「我没事」第二集，注意到她剪了头发世界才停下 42 秒" width="100%" />
+      </a>
+      <p>
+        <strong>154 · 「我没事」第二集：注意到她剪了头发，世界才停下 42 秒</strong><br />
+        <sub>作者 <a href="https://x.com/crea_dei">Crea Dei @crea_dei</a> · 42s · 动漫喜剧</sub>
+      </p>
+      <p>先写世界规则再写 17 镜，6 张参考图逐张分工，静音点钉在台词上。</p>
+      <p><a href="gallery/154-creadei-im-fine-part2-42s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/crea_dei/status/2137202838120124700">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/155-chigua8888ai-ruby-lens-waltz-5s.md">
+        <img src="assets/gallery/155-chigua8888ai-ruby-lens-waltz-5s-cover.jpg" alt="155 红色镜片里藏一场华尔兹，烟花金光扫过镜框 5 秒" width="100%" />
+      </a>
+      <p>
+        <strong>155 · 红色镜片里藏一场华尔兹，烟花金光扫过镜框 5 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 5s · 镜片倒影</sub>
+      </p>
+      <p>构图百分比钉死，人物只转头几度，最大动作留给镜片里的舞者。</p>
+      <p><a href="gallery/155-chigua8888ai-ruby-lens-waltz-5s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137203213594161272">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -2054,7 +2088,10 @@ feis-kling45-preview-prompt/
 │   ├── 149-aiwitholiviaa-rainy-rooftop-katana-45s.md # 社区精选：Olivia Hayes 雨夜天台刀战
 │   ├── 150-noorulain43-did-you-eat-phone-war-45s.md # 社区精选：Noor 手机开战妈妈来电
 │   ├── 151-primee32-wedding-dress-button-20s.md # 社区精选：Primee32 婚纱拉链与纽扣崩飞
-│   └── 152-chigua8888ai-blackwhite-ballroom-floating-36s.md # 社区精选：阿肥AIGC 黑白舞厅悬空舞者
+│   ├── 152-chigua8888ai-blackwhite-ballroom-floating-36s.md # 社区精选：阿肥AIGC 黑白舞厅悬空舞者
+│   ├── 153-chadilahbatai-lantern-cut-compare-30s.md # 社区精选：Chadi 三模型同图同词灯笼一刀斩
+│   ├── 154-creadei-im-fine-part2-42s.md # 社区精选：Crea Dei 我没事第二集剪发救世界
+│   └── 155-chigua8888ai-ruby-lens-waltz-5s.md # 社区精选：阿肥AIGC 红色镜片华尔兹
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
