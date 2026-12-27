@@ -1807,6 +1807,19 @@
       <p><a href="gallery/149-aiwitholiviaa-rainy-rooftop-katana-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Aiwitholiviaa/status/2137056108422512968">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/150-noorulain43-did-you-eat-phone-war-45s.md">
+        <img src="assets/gallery/150-noorulain43-did-you-eat-phone-war-45s-cover.jpg" alt="150 手机震个不停，他跟它开战，最后发现是妈妈来电 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>150 · 手机震个不停，他跟它开战，最后发现是妈妈来电 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Noor_ul_ain43">Noor 🌸 @Noor_ul_ain43</a> · 45s · 手绘动画</sub>
+      </p>
+      <p>三幕闹剧转温情，手机拟人化有开关，音乐 36 秒才进场。</p>
+      <p><a href="gallery/150-noorulain43-did-you-eat-phone-war-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Noor_ul_ain43/status/2137091523183309203">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2013,7 +2026,8 @@ feis-kling45-preview-prompt/
 │   ├── 146-ailifehack55-cupnoodle-3min-30s.md # 社区精选：AIライフハック 满员球场等泡面16镜
 │   ├── 147-diplomeme-rainy-morning-vlog-45s.md # 社区精选：Murphy 雨晨换装vlog双机位
 │   ├── 148-7achina-graffiti-skateboard-20s.md # 社区精选：Black Lightning 滑板涂鸦世界
-│   └── 149-aiwitholiviaa-rainy-rooftop-katana-45s.md # 社区精选：Olivia Hayes 雨夜天台刀战
+│   ├── 149-aiwitholiviaa-rainy-rooftop-katana-45s.md # 社区精选：Olivia Hayes 雨夜天台刀战
+│   └── 150-noorulain43-did-you-eat-phone-war-45s.md # 社区精选：Noor 手机开战妈妈来电
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
