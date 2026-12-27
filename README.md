@@ -1711,6 +1711,20 @@
       <p><a href="gallery/141-yeshanghui-archimedes-vs-hokusai-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/yeshanghui/status/2136815311966159354">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/142-pabloprompt-ssj4-grandpa-rescue-45s.md">
+        <img src="assets/gallery/142-pabloprompt-ssj4-grandpa-rescue-45s-cover.jpg" alt="142 超四悟空救爷爷，4×4 分镜图一镜演完 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>142 · 超四悟空救爷爷，4×4 分镜图一镜演完 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/pabloprompt">Pablo Prompt @pabloprompt</a> · 45s · 分镜板动画</sub>
+      </p>
+      <p>16 格分镜板当起始图，网格 0 秒消失，7 段时间码演完救赎反转（龙珠 IP 参考）。</p>
+      <p><a href="gallery/142-pabloprompt-ssj4-grandpa-rescue-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/pabloprompt/status/2136826287255691384">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 
@@ -1909,7 +1923,8 @@ feis-kling45-preview-prompt/
 │   ├── 138-sakatayasha-snow-portrait-compare-10s.md # 社区精选：Sakata 雪山人像三模型对比
 │   ├── 139-aaliyava-last-ember-anime-duel-30s.md # 社区精选：Aaliya THE LAST EMBER紫金对决
 │   ├── 140-ozuozuai99-hungry-japan-run-45s.md # 社区精选：オズ 腹ぺこ日本縦断美食跑
-│   └── 141-yeshanghui-archimedes-vs-hokusai-30s.md # 社区精选：HaiMo星然 阿基米德vs北斋几何浪涛
+│   ├── 141-yeshanghui-archimedes-vs-hokusai-30s.md # 社区精选：HaiMo星然 阿基米德vs北斋几何浪涛
+│   └── 142-pabloprompt-ssj4-grandpa-rescue-45s.md # 社区精选：PabloPrompt 超四悟空救爷爷4x4分镜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
