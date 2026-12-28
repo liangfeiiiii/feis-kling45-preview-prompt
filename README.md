@@ -1999,6 +1999,20 @@
       <p><a href="gallery/165-noorulain43-last-scale-pangolin-40s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Noor_ul_ain43/status/2137377848067543534">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/166-aiwitholiviaa-underground-robot-fight-45s.md">
+        <img src="assets/gallery/166-aiwitholiviaa-underground-robot-fight-45s-cover.jpg" alt="166 地下车站单挑三米机器人，步枪被打掉就换发射器 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>166 · 地下车站单挑三米机器人，步枪被打掉就换发射器 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Aiwitholiviaa">Olivia Hayes @Aiwitholiviaa</a> · 45s · 真人写实科幻打斗</sub>
+      </p>
+      <p>武器状态机写进 CONTINUITY，红色只留三处，15 镜逐镜标焦段角度。</p>
+      <p><a href="gallery/166-aiwitholiviaa-underground-robot-fight-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Aiwitholiviaa/status/2137427893630435527">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top"></td>
+  </tr>
 </table>
 
 
@@ -2222,7 +2236,8 @@ feis-kling45-preview-prompt/
    ├── 162-claudecodedev-elf-girl-mv-15s.md # 社区精选：ClaudeCode_dev 精灵少女9机位MV
    ├── 163-chigua8888ai-orange-diver-loop-45s.md # 社区精选：阿肥AIGC 橙衣潜水员七世界下坠循环
    ├── 164-alfariz220-gravity-vs-time-reversal-45s.md # 社区精选：Elfariz 重力对时间倒流姐弟
-   └── 165-noorulain43-last-scale-pangolin-40s.md # 社区精选：Noor 小穿山甲守护者打退盗猎者
+   ├── 165-noorulain43-last-scale-pangolin-40s.md # 社区精选：Noor 小穿山甲守护者打退盗猎者
+   └── 166-aiwitholiviaa-underground-robot-fight-45s.md # 社区精选：Olivia 地下车站单挑机器人
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
