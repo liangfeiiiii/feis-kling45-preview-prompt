@@ -2035,7 +2035,17 @@
       <p>设定图当首帧先声明不是正片，留白当街道，18 镜连续性剪辑。</p>
       <p><a href="gallery/168-chigua8888ai-minotaur-comic-gutter-40s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137476378111168762">原帖视频 ↗</a></p>
     </td>
-    <td width="50%" align="left" valign="top"></td>
+        <td width="50%" align="left" valign="top">
+      <a href="gallery/169-itxsarmadd-puppy-guardians-ink-demon-35s.md">
+        <img src="assets/gallery/169-itxsarmadd-puppy-guardians-ink-demon-35s-cover.jpg" alt="169 两只小狗变肌肉守护者，半夜打退画里爬出的墨妖 35 秒" width="100%" />
+      </a>
+      <p>
+        <strong>169 · 两只小狗变肌肉守护者，半夜打退画里爬出的墨妖 35 秒</strong><br />
+        <sub>作者 <a href="https://x.com/itxsarmadd">Sarmad Tahir @itxsarmadd</a> · 35s · 手绘日漫守护者打斗</sub>
+      </p>
+      <p>变身只变身体不换脸，别吵醒主人当转折，面具裂纹累积到碎。</p>
+      <p><a href="gallery/169-itxsarmadd-puppy-guardians-ink-demon-35s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itxsarmadd/status/2137497245406937340">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -2263,7 +2273,8 @@ feis-kling45-preview-prompt/
    ├── 165-noorulain43-last-scale-pangolin-40s.md # 社区精选：Noor 小穿山甲守护者打退盗猎者
    ├── 166-aiwitholiviaa-underground-robot-fight-45s.md # 社区精选：Olivia 地下车站单挑机器人
    ├── 167-barneteth-koi-six-worlds-45s.md # 社区精选：Barnet 筷子追鲤鱼穿六个材料世界
-   └── 168-chigua8888ai-minotaur-comic-gutter-40s.md # 社区精选：阿肥AIGC 牛头人漫画留白战场
+   ├── 168-chigua8888ai-minotaur-comic-gutter-40s.md # 社区精选：阿肥AIGC 牛头人漫画留白战场
+   └── 169-itxsarmadd-puppy-guardians-ink-demon-35s.md # 社区精选：Sarmad Tahir 小狗守护者打墨妖
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
