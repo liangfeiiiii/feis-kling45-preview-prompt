@@ -2132,6 +2132,30 @@
       <p><a href="gallery/176-johnmy07-neon-rooftop-duel-40s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/john_my07/status/2137556176825180309">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/177-goodmanprotocol-last-game-sunset-45s.md">
+        <img src="assets/gallery/177-goodmanprotocol-last-game-sunset-45s-cover.jpg" alt="177 雨后球场落日前最后一局 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>177 · 雨后球场，落日前最后一局 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Goodmanprotocol">Saul Goodman @Goodmanprotocol</a> · 45s · 吉卜力风 3D 短片</sub>
+      </p>
+      <p>五幕只讲一个邀请，雨后湿地面反射金色夕阳串起全片。</p>
+      <p><a href="gallery/177-goodmanprotocol-last-game-sunset-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Goodmanprotocol/status/2137592709665927646">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/178-kaizenbuild-kiiro-vs-giant-33s.md">
+        <img src="assets/gallery/178-kaizenbuild-kiiro-vs-giant-33s-cover.jpg" alt="178 小个子 KIIRO 对巨人 33 秒" width="100%" />
+      </a>
+      <p>
+        <strong>178 · 小个子 KIIRO 全力打不展开双臂的巨人 33 秒</strong><br />
+        <sub>作者 <a href="https://x.com/kaizenbuild">Kaizen @kaizenbuild</a> · 33s · 9:16 竖屏打斗</sub>
+      </p>
+      <p>额头 X 标记当左右罗盘防镜像，每一击跨镜同侧同肢体。</p>
+      <p><a href="gallery/178-kaizenbuild-kiiro-vs-giant-33s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/kaizenbuild/status/2137534916518723723">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
     </td>
   </tr>
 </table>
@@ -2368,7 +2392,9 @@ feis-kling45-preview-prompt/
    ├── 173-berryxia-umbrella-moved-45s.md # 社区精选：Berryxia.AI 伞往这边挪了
    ├── 174-sdof5257-ranch-goose-76s.md # 社区精选：Hesdof 农场狼抓羊鹅收尾
    ├── 175-alinreaper05-alien-megacity-shadow-45s.md # 社区精选：Alin 外星舰队矩阵压城
-   └── 176-johnmy07-neon-rooftop-duel-40s.md # 社区精选：Johnn 红月霓虹天台双人对决
+   ├── 176-johnmy07-neon-rooftop-duel-40s.md # 社区精选：Johnn 红月霓虹天台双人对决
+   ├── 177-goodmanprotocol-last-game-sunset-45s.md # 社区精选：Saul Goodman 雨后球场落日前最后一局
+   └── 178-kaizenbuild-kiiro-vs-giant-33s.md # 社区精选：Kaizen KIIRO 对不展开双臂的巨人
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
