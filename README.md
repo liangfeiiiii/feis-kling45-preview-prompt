@@ -2108,6 +2108,15 @@
       <p><a href="gallery/174-sdof5257-ranch-goose-76s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/sdof5257/status/2137533227371991288">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/175-alinreaper05-alien-megacity-shadow-45s.md">
+        <img src="assets/gallery/175-alinreaper05-alien-megacity-shadow-45s-cover.jpg" alt="175 外星舰队矩阵压城 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>175 · 晨光未来城被阴影扫过，外星舰队矩阵压城 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Alin_Reaper05">Alin @Alin_Reaper05</a> · 45s · 科幻第一接触</sub>
+      </p>
+      <p>700 字符六句话：行人停步、阴影扫街、千台机器同步下降、巨构吞城。</p>
+      <p><a href="gallery/175-alinreaper05-alien-megacity-shadow-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Alin_Reaper05/status/2137541427986911260">原帖视频 ↗</a></p>
     </td>
   </tr>
 </table>
@@ -2342,7 +2351,8 @@ feis-kling45-preview-prompt/
    ├── 171-mayz1169-sea-dragon-oar-41s.md # 社区精选：Kiki 木桨少女单挑珊瑚海龙
    ├── 172-primee32-salt-shaker-blame-28s.md # 社区精选：Primee32 妻子撒盐嫁祸丈夫
    ├── 173-berryxia-umbrella-moved-45s.md # 社区精选：Berryxia.AI 伞往这边挪了
-   └── 174-sdof5257-ranch-goose-76s.md # 社区精选：Hesdof 农场狼抓羊鹅收尾
+   ├── 174-sdof5257-ranch-goose-76s.md # 社区精选：Hesdof 农场狼抓羊鹅收尾
+   └── 175-alinreaper05-alien-megacity-shadow-45s.md # 社区精选：Alin 外星舰队矩阵压城
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
