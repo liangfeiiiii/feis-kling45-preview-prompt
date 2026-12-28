@@ -1951,7 +1951,45 @@
       <p><a href="gallery/161-primee32-snowball-wife-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2137273562511880301">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/162-claudecodedev-elf-girl-mv-15s.md">
+        <img src="assets/gallery/162-claudecodedev-elf-girl-mv-15s-cover.jpg" alt="162 一张上半身图，9 机位切出 15 秒精灵少女 MV" width="100%" />
+      </a>
+      <p>
+        <strong>162 · 一张上半身图，9 机位切出 15 秒精灵少女 MV</strong><br />
+        <sub>作者 <a href="https://x.com/ClaudeCode_dev">@ClaudeCode_dev</a> · 15s · 竖屏打歌 MV</sub>
+      </p>
+      <p>未见的下半身逐件写死，四机位编号硬切，表情逐拍换。</p>
+      <p><a href="gallery/162-claudecodedev-elf-girl-mv-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ClaudeCode_dev/status/2137342949654700199">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/163-chigua8888ai-orange-diver-loop-45s.md">
+        <img src="assets/gallery/163-chigua8888ai-orange-diver-loop-45s-cover.jpg" alt="163 橙衣潜水员坠过七个世界，45 秒回到跳板" width="100%" />
+      </a>
+      <p>
+        <strong>163 · 橙衣潜水员坠过七个世界，45 秒回到跳板</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 45s · 一镜下坠循环</sub>
+      </p>
+      <p>橙色当追踪锚点，上一幕结尾变下一幕开头，头盔倒影接回起点。</p>
+      <p><a href="gallery/163-chigua8888ai-orange-diver-loop-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137343762431172803">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/164-alfariz220-gravity-vs-time-reversal-45s.md">
+        <img src="assets/gallery/164-alfariz220-gravity-vs-time-reversal-45s-cover.jpg" alt="164 姐姐三次倒流一秒，弟弟的小指还在求救 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>164 · 姐姐三次倒流一秒，弟弟的小指还在求救 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/alfariz220">Elfariz @alfariz220</a> · 45s · 真人写实动作</sub>
+      </p>
+      <p>纯文字生成，三枚水晶计数锁，重力规则与小指锚点撑满 45 秒。</p>
+      <p><a href="gallery/164-alfariz220-gravity-vs-time-reversal-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/alfariz220/status/2137352495689281896">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
+
 
 
 
@@ -2169,7 +2207,10 @@ feis-kling45-preview-prompt/
 │   ├── 158-goodmanprotocol-little-messenger-puppy-45s.md # 社区精选：Saul Goodman 小狗信使五幕奇幻
 │   ├── 159-alinreaper05-gas-giant-exploration-45s.md # 社区精选：Alin 气态巨行星科考潜入
    ├── 160-chigua8888ai-dancer-courtyard-10s.md # 社区精选：阿肥AIGC 黑底舞者转身庭院
-   └── 161-primee32-snowball-wife-15s.md # 社区精选：Primee32 雪球打错地方妻子目睹
+   ├── 161-primee32-snowball-wife-15s.md # 社区精选：Primee32 雪球打错地方妻子目睹
+   ├── 162-claudecodedev-elf-girl-mv-15s.md # 社区精选：ClaudeCode_dev 精灵少女9机位MV
+   ├── 163-chigua8888ai-orange-diver-loop-45s.md # 社区精选：阿肥AIGC 橙衣潜水员七世界下坠循环
+   └── 164-alfariz220-gravity-vs-time-reversal-45s.md # 社区精选：Elfariz 重力对时间倒流姐弟
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
