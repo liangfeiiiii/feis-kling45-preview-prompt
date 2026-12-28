@@ -2071,6 +2071,45 @@
       <p><a href="gallery/171-mayz1169-sea-dragon-oar-41s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Mayz1169/status/2137520122726318556">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/172-primee32-salt-shaker-blame-28s.md">
+        <img src="assets/gallery/172-primee32-salt-shaker-blame-28s-cover.jpg" alt="172 妻子撒盐嫁祸丈夫 28 秒" width="100%" />
+      </a>
+      <p>
+        <strong>172 · 妻子先把盐全倒了，再嫁祸丈夫 28 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 28s · 真人夫妻喜剧</sub>
+      </p>
+      <p>同一盐罐盖翻车两遍，观众先知情，台词只留 6 句。</p>
+      <p><a href="gallery/172-primee32-salt-shaker-blame-28s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2137528995704955120">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/173-berryxia-umbrella-moved-45s.md">
+        <img src="assets/gallery/173-berryxia-umbrella-moved-45s-cover.jpg" alt="173 伞往这边挪了 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>173 · 《伞往这边挪了》流浪幼犬雨夜三挪 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/berryxia">Berryxia.AI @berryxia</a> · 45s · 手绘无对白</sub>
+      </p>
+      <p>伞挪开、伞挪过来、老狗挪半个身位，一个动作讲完。</p>
+      <p><a href="gallery/173-berryxia-umbrella-moved-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/berryxia/status/2137530512835322312">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/174-sdof5257-ranch-goose-76s.md">
+        <img src="assets/gallery/174-sdof5257-ranch-goose-76s-cover.jpg" alt="174 农场狼抓羊鹅收尾 76 秒" width="100%" />
+      </a>
+      <p>
+        <strong>174 · 狼抓羊，平底锅扫帚齐上，最后鹅说了算 76 秒</strong><br />
+        <sub>作者 <a href="https://x.com/sdof5257">Hesdof @sdof5257</a> · 76s · 3D 农场喜剧</sub>
+      </p>
+      <p>逐镜字段表写提示词，公开的 5 镜覆盖开场 25 秒。</p>
+      <p><a href="gallery/174-sdof5257-ranch-goose-76s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/sdof5257/status/2137533227371991288">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+    </td>
+  </tr>
 </table>
 
 
@@ -2300,7 +2339,10 @@ feis-kling45-preview-prompt/
    ├── 168-chigua8888ai-minotaur-comic-gutter-40s.md # 社区精选：阿肥AIGC 牛头人漫画留白战场
    ├── 169-itxsarmadd-puppy-guardians-ink-demon-35s.md # 社区精选：Sarmad Tahir 小狗守护者打墨妖
    ├── 170-lvalics-rubber-man-harbour-15s.md # 社区精选：Valics Lehel 真人橡皮人港口变形
-   └── 171-mayz1169-sea-dragon-oar-41s.md # 社区精选：Kiki 木桨少女单挑珊瑚海龙
+   ├── 171-mayz1169-sea-dragon-oar-41s.md # 社区精选：Kiki 木桨少女单挑珊瑚海龙
+   ├── 172-primee32-salt-shaker-blame-28s.md # 社区精选：Primee32 妻子撒盐嫁祸丈夫
+   ├── 173-berryxia-umbrella-moved-45s.md # 社区精选：Berryxia.AI 伞往这边挪了
+   └── 174-sdof5257-ranch-goose-76s.md # 社区精选：Hesdof 农场狼抓羊鹅收尾
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典

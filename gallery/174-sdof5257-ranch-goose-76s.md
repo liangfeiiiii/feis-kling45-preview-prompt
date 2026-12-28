@@ -1,0 +1,85 @@
+# 174｜狼抓羊，平底锅扫帚齐上，最后鹅说了算 76 秒（@sdof5257）
+
+![首帧](../assets/gallery/174-sdof5257-ranch-goose-76s-firstframe.jpg)
+
+- **原作者**：Hesdof（[@sdof5257](https://x.com/sdof5257)）
+- **原帖与视频直达**：[https://x.com/sdof5257/status/2137533227371991288](https://x.com/sdof5257/status/2137533227371991288)（2026-12-28 20:57 发布，正文称 Full prompt below）
+- **作者公开提示词的帖子**：同原帖正文，提示词全文 15,516 字符
+- **热度**：5 赞 / 770 查看 / 1 回复（约 21:23 核查）
+- **模型与规格**：作者自述 Kling 4.5 Preview on OpenArt；成片 76.0 秒、3840×2160、24fps。注意公开提示词只有 5 个镜头、时长合计 25 秒，覆盖的是开场段（羊吃草、狼露面、扫帚平底锅进场），成片后段的鹅大战与全家福不在这份公开提示词内，应是后续分段生成未一并公开
+- **核心标签**：`逐镜字段表` · `角色编号化` · `音效写进镜头` · `服装状态延续`
+
+> 出处说明：原帖标注付费合作，OpenArt 推广语境已注明；原创农场喜剧，角色为作者自有设定（HESDOF/BUNIWI），无具名 IP 参考。提示词逐字取自原帖正文（正文末尾接口带出的查看数数字已剔除，不属提示词）。封面取成片 38 秒鹅展翅帧裁 4:3，首帧取 0.5 秒原生 16:9，均已 ffmpeg 压缩（宽上限 1152、-q:v 6）。
+
+---
+
+## 一、为什么这条值得收（可复用心法）
+
+1. **每镜一张字段表，不写散文**
+   Shot Number、Duration、Location、Shot Size、Camera Movement、Sound Effects、Visual Effects、Visual Content Description、Dialogue、Characters、Wardrobe、Scene & Prop，逐镜同构。长片分段生成时，字段表比段落更容易逐项改、逐项查漏。
+2. **角色编号化，服装逐镜复述**
+   全程 Character A–E 指代，每镜再把服装状态写一遍，包括靴子掉了之后左脚只剩袜子、裤腿沾草渍。状态延续靠复述，不靠模型记性。
+3. **音效是镜头的一部分**
+   第一镜就写死口哨在焦点落到灌木时戛然而止、换两声低音提琴拨弦。声音转折点和画面转折点绑在同一帧，喜剧节奏才对得上。
+4. **笑点先埋在反应里**
+   狼喊完开饭，羊只抬眼、继续嚼草。反派的威胁被猎物的无视消解，后面扫帚平底锅进场才有落差。先写反应，再写动作。
+5. **公开范围要看清**
+   这份提示词只到第 5 镜，学的是字段表写法，不是整部 76 秒的完整配方。引用时别把后段鹅的戏份算到这份提示词头上。
+
+---
+
+## 二、完整原版提示词（可直接参考/复用结构）
+
+作者公开原文：[https://x.com/sdof5257/status/2137533227371991288](https://x.com/sdof5257/status/2137533227371991288)
+
+```text
+Shot Number: Shot 1, Duration: 4 seconds, Location: HESDOF Ranch lawn, HESDOF Town, Los Angeles, USA.
+Shot Size: Ranch wide shot slowly transitioning to a medium close-up of Character D and Character E, then foreground blurs out as focus pulls to a close-up of the background bushes. Camera Movement: Low-angle dolly slowly tracking forward, paired with a smooth rack focus.
+Sound Effects: Ambient bed of a lighthearted, lazy Western whistle and morning breeze; primary foley of Character D and Character E chewing grass in metronome-like unison (“crunch, crunch”) plus one soft, crisp “jingle”; the instant focus hits the bushes, the whistle cuts off abruptly into two sneaky, low cello plucks (“plunk—plunk!”), accompanied by the faint “rustle-rustle” of shaking bush leaves.
+Visual Effects: [15] Volumetric Light (golden morning sunlight angling from the east/screen-right through the wooden fence, creating visible warm light shafts and floating grass dust) + [16] Depth of Field Blur (focal plane glides smoothly from Character D and Character E in the foreground to the bushes behind, sharply highlighting the glint in Character C’s eyes).
+Visual Content Description: Warm golden morning sunlight slants from the east (screen-right) across the wooden ranch fence in visible shafts of light, fine grass dust drifting in the air. Character D in the screen-right mid-background (body facing screen-right, rump facing the screen-left bushes, half a chewed blade of bright green grass left at the corner of its mouth) and Character E at the screen-right foreground edge chew grass in perfectly synchronized rhythm, Character D’s small brass bell gently swaying. As the camera pushes forward, Character E suddenly stops chewing with the grass blade held sideways in its mouth, keeping its head still while shifting only its eyeballs coldly toward the bushes in the screen-left rear background; the blurred screen-left background bushes shake violently left and right, shedding leaves to reveal Character C’s gleaming yellow-green eyes and stiffly perked dark gray ears.
+Dialogue: None.
+Characters: Character D, Character E, Character C.
+Character Wardrobe Description: Character D wears thick, fluffy, cloud-curled pure white sheep wool, a thin worn dark brown leather collar around its neck with a matte brass round bell hanging in front, and half a chewed blade of tender green grass showing at the corner of its mouth; Character E wears short, dense warm cream-white wool dusted with a few specks of dry hay, an upward-curling tuft of wool on its head, and a blade of grass held sideways in its mouth; Character C wears thick, dense matte wild wolf fur (dark gray on the back, pale gray-white on the underside), with only its neatly upright dark gray ears visible between the bushes.
+Scene & Prop Description: Weathered American Western horizontal timber fences with rusty nails running across the background; lush emerald ranch grass lightly dotted with morning dew and scattered white daisies; a dense cluster of low wild bushes (deep green mixed with dry yellow leaves) shaking violently in the screen-left background, with a few warm sunlit bits of golden hay scattered around.
+
+Shot Number: Shot 2, Duration: 6 seconds, Location: Beside the bushes, HESDOF Ranch, HESDOF Town, Los Angeles, USA.
+Shot Size: Ground-hugging low-angle medium shot, cutting to an overhead close-up of the face and grass at the exact moment of impact, then pulling back to an eye-level medium shot as it stands up. Camera Movement: Low-altitude lateral tracking shot hugging the ground, snapping to a dead stop on the slip frame, then easing back slightly to leave full room for the “forced face-saving push-up.”
+Sound Effects: One sneaky tiptoe cello pluck (“plink!”) immediately followed by a crisp crunch-slip on a pebble (“scritch—whoop!”), slamming straight into a heavy, dull faceplant (“splat!”); then all audio drops instantly to zero for 1 full second of absolute dead silence with only a faint breeze; followed by one deeply serious, breath-holding exhale (“huff—”) during the push-up, ending with a light flicking “pat” as dust is brushed off the nose.
+Visual Effects: [02] Radial Blur (at the slip frame, blur compresses and radiates from Character C’s face to amplify the sudden weightless wipeout) + [20] Chibi Deformation (after 1 second of dead silence, Character C instantly shrinks into a round-headed, stubby chibi form with exaggeratedly stiff limbs while forcing a dignified push-up, snapping back to normal proportions the instant it dusts itself off).
+Visual Content Description: Warm golden morning sunlight slants from screen-right. In the screen-right mid-background, Character D stays in place (body facing screen-right, rump facing the screen-left bushes) peacefully grazing with half a chewed blade of green grass at the corner of its mouth; at the screen-right foreground edge, Character E stands coldly watching with a blade of grass sideways in its mouth. On screen-left, Character C creeps out of the bushes in a cartoon-villain semi-upright crouch, taking just one exaggerated tiptoe sneaking step before its right foot lands on a smooth little pebble and slips—with a brief radial blur stop, both feet fly off the ground and Character C slams straight face-first into the grass, kicking up a small ring of clipped blades. After 1 full second of absolute stillness, Character C pops into a round-headed chibi body, grim-faced and desperate to save face, solemnly executing one textbook-perfect push-up on the spot; popping back to normal proportions as it rises, Character C seriously brushes grass specks off its nose with a forepaw and locks its gaze onto Character D on screen-right.
+Dialogue: None.
+Characters: Character C, Character D, Character E.
+Character Wardrobe Description: Character C wears thick, smooth charcoal-gray and pale silver-gray wild wolf fur, picking up specks of crushed green grass and dust on its nose, brow, and chest after the fall (rounder, fluffier outline during chibi deformation), returning to neat fur after dusting off; Character D wears thick fluffy pure white wool, a thin dark brown leather collar with a matte brass bell, and half a chewed blade of green grass at the corner of its mouth; Character E wears thick cream-white wool with its signature curly tuft on top and a blade of grass held sideways in its mouth.
+Scene & Prop Description: Rough-branched low bushes on screen-left with fallen green leaf bits; a pigeon-egg-sized, smooth grayish-white river pebble in the center of the grass; soft short grass and slightly damp ranch soil, pressed into a shallow dent around the landing spot with fine kicked-up grass bits and dust.
+
+Shot Number: Shot 3, Duration: 6 seconds, Location: Central lawn, HESDOF Ranch, HESDOF Town, Los Angeles, USA.
+Shot Size: Eye-level two-shot medium close-up (framing Character C’s smug expression and Character D’s deadpan stare side by side). Camera Movement: Subtle slow push-in until Character C finishes its line, then completely locked static camera—using zero movement to magnify the awkward staring contest.
+Sound Effects: Opens with Character C’s smug, boastful chest chuckle over a low bass bed; the instant the dialogue ends, the music cuts out like an unplugged cable (“zzzt—!”) into lonely, whistling wind; a soft cheek-puff blow from Character D (“pff—”) and a tiny damp “pat” as the grass sticks to the nose, finishing with one flat, deadpan, slightly off-key bleat (“meh…”) and a crisp single water-drop “plink” for the cold sweat.
+Visual Effects: [16] Depth of Field Blur (heavily softens and strips away background distractions, locking tight onto the suffocating stare-down between Character C and Character D) + [100] Silent Negative-Space Emotion Container (the final half-second freezes completely to push the sudden awkwardness to peak comedic tension).
+Visual Content Description: Warm golden morning sunlight falls from screen-right across the central lawn. Character C strides toward screen-right and smoothly tucks plump Character D under its camera-facing right arm against its right waist (facing camera-right with zero obstruction), smugly bending down to bring its face level with Character D, flashing a row of white teeth to deliver its line. The instant it finishes, the background softens into blur—suspended in midair, Character D shows zero struggle, slowly turns its head, locks its lifeless, flat eyes onto Character C inches away, puffs its cheeks with a gentle “pff,” and blows the half-chewed wet green grass blade squarely onto the center of Character C’s nose bridge. Character C’s mouth twitches and freezes stiffly as one huge, glistening drop of cold sweat slides slowly down its temple.
+Dialogue: Character C says: “Dinner’s served tonight, chubby lamb!”
+Characters: Character C, Character D.
+Character Wardrobe Description: Character C wears dense charcoal-gray and pale silver-gray wolf fur, chest fur bristling slightly as it puffs out its chest, with half a wet dark-green grass blade plastered dead-center on its nose bridge; Character D wears thick marshmallow-like pure white curled wool, its dark brown leather collar and matte brass round bell tilting slightly sideways as it’s held up, its belly wool indented by Character C’s right arm.
+Scene & Prop Description: Central open lawn and distant timber fence blurred into soft warm color washes; the matte brass round bell at Character D’s neck (about ping-pong ball size with faint scuff marks); half a flat, tender green grass blade with chewed edges glistening faintly in the light.
+
+Shot Number: Shot 4, Duration: 5 seconds, Location: Barn doorway, HESDOF Ranch, HESDOF Town, Los Angeles, USA.
+Shot Size: Ultra-low-angle extreme wide shot rapidly cutting into a waist-up medium close-up of Character B. Camera Movement: Ultra-low-angle upward crash zoom / rapid push-in, adding one crisp impact shake as the door slams open before braking to a rock-solid stop.
+Sound Effects: Thunderous boom of a heavy wooden door kicked wide open (“BANG—!”) mixed with splintering wood specks, followed immediately by an imposing, Western-epic giant gong (“GONG————!”), finishing with the brisk whoosh of a broom landing on a shoulder (“WHOOSH!”) and snapping fabric in the wind.
+Visual Effects: [05] Flash-White Transition (a single blinding white opening frame to ignite Character B’s heroic drop-in) + [77] Charge-Up Pose Muscular Tension (the instant Character B plants a foot and drops low, a white ring of ground-hugging dust billows outward with taut fabric ripples).
+Visual Content Description: Entering on a dazzling golden morning flash-white, the red wooden barn double doors on screen-left (west side) burst violently open, slamming against the walls and shaking loose fine wood dust. Warm morning side-front light from the east (screen-right) illuminates Character B standing dead-center in the doorway, casting shadows inward toward the screen-left barn; Character B steps forward, dropping low as a white ring of dust explodes outward underfoot, while a roaring cross-breeze straight out of the barn interior blows Character B’s silver-white hair straight toward screen-right. Blue eyes locked sharply on screen-right, Character B grips the thick white-ash-handled broom firmly in the left hand and rests it across the shoulder, shirt hems whipping fiercely in the wind—pausing solidly to deliver the line in an effortlessly badass entrance.
+Dialogue: Character B says: “Put down my fluffball!”
+Characters: Character B.
+Character Wardrobe Description: Character B wears a washed cotton red-white-and-black plaid short-sleeve shirt (hem tied into a neat knot, collar slightly open, hems snapping toward screen-right in the cross-breeze), washed light-blue frayed denim shorts, a dark brown wide leather belt with a distressed metal square buckle, and slightly dusty brown vintage lace-up ankle boots—crisp Western styling, silver-white hair streaming straight toward screen-right.
+Scene & Prop Description: Classic distressed red-painted double wooden barn doors on screen-left (weathered paint, white cross-bracing, black cast-iron hinges), flaking tiny red paint chips on impact; a ~1.5-meter farm broom with a thick white-ash handle, tightly bound stiff golden sorghum-straw bristles, and fine metal binding wire.
+
+Shot Number: Shot 5, Duration: 4 seconds, Location: Beside the west hay bales, HESDOF Ranch, HESDOF Town, Los Angeles, USA.
+Shot Size: Ground-hugging low-angle medium shot (keeping both Character A’s full-body belly-slide path and deadpan tough-guy face clearly visible). Camera Movement: High-speed low-altitude lateral tracking shot from screen-left to screen-right, briefly catching the tossed boot left behind before locking back tightly onto sliding Character A.
+Sound Effects: A heroic brass charge fanfare plays for half a beat before getting cut off by a comical downward slide whistle (“whee—whoop!”) as the shoelace gets stepped on; a cartoon “zip—!” as the tan boot tumbles off behind, continuous screeching “zzzt-zzzt-zzzt” belly-sliding across grass, and a ridiculously flashy metallic “ting~” the exact moment Character A flips back its bangs.
+Visual Effects: [01] Horizontal Motion Blur (background and grass stretch into blazing horizontal color streaks, maximizing Character A’s ground-rocket speed) + [04] Whip/Motion Blur Transition (tail end smears rapidly to the right to seamlessly match the next shot’s screeching stop).
+Visual Content Description: Warm golden morning sunlight slants from screen-right as the background streaks into intense horizontal motion blur. Holding a heavy matte-black frying pan high in the left hand, Character A charges heroically from in front of the west rectangular bound hay bales beside the barn (screen-left). Just two strides in, Character A’s right boot stomps squarely onto the trailing long lace of the left boot—yanked sharply backward, the left foot slips straight out as the tan leather boot spins backward onto the grass behind (screen-left), leaving only a pure white cotton sock on the left foot. Carried forward by full running momentum, Character A dives belly-first and rockets across the turf toward screen-right, kicking grass clippings backward toward screen-left and outward along the ground—yet Character A keeps an utterly unbothered, brooding tough-guy expression, red hair whipping toward screen-left, swollen left eye squinted fiercely at screen-right, even casually raising the free right hand to sweep back fluttering bangs with effortless elegance.
+Dialogue: None.
+Characters: Character A.
+Character Wardrobe Description: Character A wears a slightly wrinkled pure white cotton crewneck short-sleeve T-shirt under washed medium-blue distressed brass-buckle denim overalls (faintly frayed chest pocket edge; knees and front quickly picking up fresh green grass stains and dirt smudges during the slide), a muddy laced tan leather boot on the right foot, and only a slightly grass-specked ribbed pure white cotton sock on the left foot after the left boot comes off behind.
+Scene & Prop Description: Stacked west rectangular bound hay bales beside the barn on screen-left (tightly tied with twine, crisp straw edges); a heavy matte-black cast-iron large frying pan gripped in Character A’s left hand (solid long handle); the single worn tan leather boot left behind on the screen-left grass with its long brown lace sprawled out; a long streak of torn green grass bits and dusty soil trailing back toward screen-left.
+```
