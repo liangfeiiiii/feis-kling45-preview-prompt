@@ -2204,6 +2204,15 @@
       <p><a href="gallery/182-ozuozuai99-summit-bento-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ozuozuai99/status/2137656546909978942">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/183-janmexico-thunder-girl-94s.md">
+        <img src="assets/gallery/183-janmexico-thunder-girl-94s-cover.jpg" alt="183 雷电女孩骑神兽冲风暴 94 秒" width="100%" />
+      </a>
+      <p>
+        <strong>183 · LA NIÑA DEL TRUENO，骑彩绘神兽冲进风暴 94 秒</strong><br />
+        <sub>作者 <a href="https://x.com/janmexico">Jan @janmexico</a> · 94s · 手绘动画短片</sub>
+      </p>
+      <p>四格参考表当首帧剪掉开场，11 镜 30 秒风暴大战段提示词。</p>
+      <p><a href="gallery/183-janmexico-thunder-girl-94s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2137662449310425486">原帖视频 ↗</a></p>
     </td>
   </tr>
 </table>
@@ -2446,7 +2455,8 @@ feis-kling45-preview-prompt/
    ├── 179-chigua8888ai-ramen-brawl-30s.md # 社区精选：阿肥AIGC 拉面店混战一碗面不洒
    ├── 180-primee32-leopard-dress-30s.md # 社区精选：Primee32 妻子要新裙子丈夫打豹子
    ├── 181-youralphamom-upside-down-umbrella-15s.md # 社区精选：Alpha Mom 倒伞接雨沙漠喝水
-   └── 182-ozuozuai99-summit-bento-45s.md # 社区精选：オズ 山顶便当樱桃朝日
+   ├── 182-ozuozuai99-summit-bento-45s.md # 社区精选：オズ 山顶便当樱桃朝日
+   └── 183-janmexico-thunder-girl-94s.md # 社区精选：Jan 雷电女孩骑神兽冲风暴
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
