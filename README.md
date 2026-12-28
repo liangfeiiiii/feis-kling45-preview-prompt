@@ -2180,6 +2180,30 @@
       <p><a href="gallery/180-primee32-leopard-dress-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2137639450851103001">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/181-youralphamom-upside-down-umbrella-15s.md">
+        <img src="assets/gallery/181-youralphamom-upside-down-umbrella-15s-cover.jpg" alt="181 倒伞接雨沙漠喝水 15 秒" width="100%" />
+      </a>
+      <p>
+        <strong>181 · 倒伞接雨，沙漠里喝给他看 15 秒</strong><br />
+        <sub>作者 <a href="https://x.com/YourAlphaMom">Alpha Mom @YourAlphaMom</a> · 15s · 真人视觉喜剧</sub>
+      </p>
+      <p>软管第一帧就在场，闪切沙漠只换环境不换人。</p>
+      <p><a href="gallery/181-youralphamom-upside-down-umbrella-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/YourAlphaMom/status/2137654577574920559">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/182-ozuozuai99-summit-bento-45s.md">
+        <img src="assets/gallery/182-ozuozuai99-summit-bento-45s-cover.jpg" alt="182 山顶便当樱桃朝日 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>182 · 夜明けの山頂弁当，樱桃对着朝日吃 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/ozuozuai99">オズ @ozuozuai99</a> · 45s · 手绘美食动画</sub>
+      </p>
+      <p>声音先行，进食流程一条规则管住五样食物。</p>
+      <p><a href="gallery/182-ozuozuai99-summit-bento-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ozuozuai99/status/2137656546909978942">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
     </td>
   </tr>
 </table>
@@ -2420,7 +2444,9 @@ feis-kling45-preview-prompt/
    ├── 177-goodmanprotocol-last-game-sunset-45s.md # 社区精选：Saul Goodman 雨后球场落日前最后一局
    ├── 178-kaizenbuild-kiiro-vs-giant-33s.md # 社区精选：Kaizen KIIRO 对不展开双臂的巨人
    ├── 179-chigua8888ai-ramen-brawl-30s.md # 社区精选：阿肥AIGC 拉面店混战一碗面不洒
-   └── 180-primee32-leopard-dress-30s.md # 社区精选：Primee32 妻子要新裙子丈夫打豹子
+   ├── 180-primee32-leopard-dress-30s.md # 社区精选：Primee32 妻子要新裙子丈夫打豹子
+   ├── 181-youralphamom-upside-down-umbrella-15s.md # 社区精选：Alpha Mom 倒伞接雨沙漠喝水
+   └── 182-ozuozuai99-summit-bento-45s.md # 社区精选：オズ 山顶便当樱桃朝日
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
