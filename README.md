@@ -1987,6 +1987,17 @@
       <p>纯文字生成，三枚水晶计数锁，重力规则与小指锚点撑满 45 秒。</p>
       <p><a href="gallery/164-alfariz220-gravity-vs-time-reversal-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/alfariz220/status/2137352495689281896">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/165-noorulain43-last-scale-pangolin-40s.md">
+        <img src="assets/gallery/165-noorulain43-last-scale-pangolin-40s-cover.jpg" alt="165 小穿山甲额头那片裂鳞亮了，40 秒打退三个盗猎者" width="100%" />
+      </a>
+      <p>
+        <strong>165 · 小穿山甲额头那片裂鳞亮了，40 秒打退三个盗猎者</strong><br />
+        <sub>作者 <a href="https://x.com/Noor_ul_ain43">Noor 🌸 @Noor_ul_ain43</a> · 40s · 2D 动漫动作</sub>
+      </p>
+      <p>裂鳞当双形态锚点，琥珀金是唯一力量色，音效逐秒对时间码。</p>
+      <p><a href="gallery/165-noorulain43-last-scale-pangolin-40s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Noor_ul_ain43/status/2137377848067543534">原帖视频 ↗</a></p>
+    </td>
   </tr>
 </table>
 
@@ -2210,7 +2221,8 @@ feis-kling45-preview-prompt/
    ├── 161-primee32-snowball-wife-15s.md # 社区精选：Primee32 雪球打错地方妻子目睹
    ├── 162-claudecodedev-elf-girl-mv-15s.md # 社区精选：ClaudeCode_dev 精灵少女9机位MV
    ├── 163-chigua8888ai-orange-diver-loop-45s.md # 社区精选：阿肥AIGC 橙衣潜水员七世界下坠循环
-   └── 164-alfariz220-gravity-vs-time-reversal-45s.md # 社区精选：Elfariz 重力对时间倒流姐弟
+   ├── 164-alfariz220-gravity-vs-time-reversal-45s.md # 社区精选：Elfariz 重力对时间倒流姐弟
+   └── 165-noorulain43-last-scale-pangolin-40s.md # 社区精选：Noor 小穿山甲守护者打退盗猎者
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
