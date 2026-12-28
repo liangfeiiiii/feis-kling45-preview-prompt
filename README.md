@@ -2156,6 +2156,30 @@
       <p><a href="gallery/178-kaizenbuild-kiiro-vs-giant-33s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/kaizenbuild/status/2137534916518723723">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/179-chigua8888ai-ramen-brawl-30s.md">
+        <img src="assets/gallery/179-chigua8888ai-ramen-brawl-30s-cover.jpg" alt="179 拉面店混战一碗面不洒 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>179 · 拉面店混战里，一碗面不洒 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 30s · 真人动作喜剧</sub>
+      </p>
+      <p>左手托盘写死不变，厨房到圆窗五站一镜到底。</p>
+      <p><a href="gallery/179-chigua8888ai-ramen-brawl-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137622511143784770">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/180-primee32-leopard-dress-30s.md">
+        <img src="assets/gallery/180-primee32-leopard-dress-30s-cover.jpg" alt="180 妻子要新裙子丈夫打豹子 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>180 · 妻子要新裙子，丈夫去打豹子 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 30s · 史前真人喜剧</sub>
+      </p>
+      <p>甩镜串三场景，笑容 15.3 秒消失，打斗用黑屏省掉。</p>
+      <p><a href="gallery/180-primee32-leopard-dress-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2137639450851103001">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
     </td>
   </tr>
 </table>
@@ -2394,7 +2418,9 @@ feis-kling45-preview-prompt/
    ├── 175-alinreaper05-alien-megacity-shadow-45s.md # 社区精选：Alin 外星舰队矩阵压城
    ├── 176-johnmy07-neon-rooftop-duel-40s.md # 社区精选：Johnn 红月霓虹天台双人对决
    ├── 177-goodmanprotocol-last-game-sunset-45s.md # 社区精选：Saul Goodman 雨后球场落日前最后一局
-   └── 178-kaizenbuild-kiiro-vs-giant-33s.md # 社区精选：Kaizen KIIRO 对不展开双臂的巨人
+   ├── 178-kaizenbuild-kiiro-vs-giant-33s.md # 社区精选：Kaizen KIIRO 对不展开双臂的巨人
+   ├── 179-chigua8888ai-ramen-brawl-30s.md # 社区精选：阿肥AIGC 拉面店混战一碗面不洒
+   └── 180-primee32-leopard-dress-30s.md # 社区精选：Primee32 妻子要新裙子丈夫打豹子
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
