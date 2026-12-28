@@ -2011,6 +2011,30 @@
       <p>武器状态机写进 CONTINUITY，红色只留三处，15 镜逐镜标焦段角度。</p>
       <p><a href="gallery/166-aiwitholiviaa-underground-robot-fight-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Aiwitholiviaa/status/2137427893630435527">原帖视频 ↗</a></p>
     </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/167-barneteth-koi-six-worlds-45s.md">
+        <img src="assets/gallery/167-barneteth-koi-six-worlds-45s-cover.jpg" alt="167 一双筷子追小鲤鱼穿过六个材料世界，最后装回一幅画 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>167 · 一双筷子追小鲤鱼穿过六个材料世界，最后装回一幅画 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/barnet_eth">Barnet @barnet_eth</a> · 45s · 非遗材料动画喜剧</sub>
+      </p>
+      <p>换材料不换骨架，朱砂点当转场锚点，纯文生视频首尾闭环。</p>
+      <p><a href="gallery/167-barneteth-koi-six-worlds-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/barnet_eth/status/2137473548570734838">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/168-chigua8888ai-minotaur-comic-gutter-40s.md">
+        <img src="assets/gallery/168-chigua8888ai-minotaur-comic-gutter-40s-cover.jpg" alt="168 牛头人一头撞破漫画边框，格子间的留白成了战场 40 秒" width="100%" />
+      </a>
+      <p>
+        <strong>168 · 牛头人一头撞破漫画边框，格子间的留白成了战场 40 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 40s · 黑白墨绘漫画打斗</sub>
+      </p>
+      <p>设定图当首帧先声明不是正片，留白当街道，18 镜连续性剪辑。</p>
+      <p><a href="gallery/168-chigua8888ai-minotaur-comic-gutter-40s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137476378111168762">原帖视频 ↗</a></p>
+    </td>
     <td width="50%" align="left" valign="top"></td>
   </tr>
 </table>
@@ -2237,7 +2261,9 @@ feis-kling45-preview-prompt/
    ├── 163-chigua8888ai-orange-diver-loop-45s.md # 社区精选：阿肥AIGC 橙衣潜水员七世界下坠循环
    ├── 164-alfariz220-gravity-vs-time-reversal-45s.md # 社区精选：Elfariz 重力对时间倒流姐弟
    ├── 165-noorulain43-last-scale-pangolin-40s.md # 社区精选：Noor 小穿山甲守护者打退盗猎者
-   └── 166-aiwitholiviaa-underground-robot-fight-45s.md # 社区精选：Olivia 地下车站单挑机器人
+   ├── 166-aiwitholiviaa-underground-robot-fight-45s.md # 社区精选：Olivia 地下车站单挑机器人
+   ├── 167-barneteth-koi-six-worlds-45s.md # 社区精选：Barnet 筷子追鲤鱼穿六个材料世界
+   └── 168-chigua8888ai-minotaur-comic-gutter-40s.md # 社区精选：阿肥AIGC 牛头人漫画留白战场
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
