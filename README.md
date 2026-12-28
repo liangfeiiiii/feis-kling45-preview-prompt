@@ -2047,6 +2047,30 @@
       <p><a href="gallery/169-itxsarmadd-puppy-guardians-ink-demon-35s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/itxsarmadd/status/2137497245406937340">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/170-lvalics-rubber-man-harbour-15s.md">
+        <img src="assets/gallery/170-lvalics-rubber-man-harbour-15s-cover.jpg" alt="170 真人橡皮人港口变形 15 秒" width="100%" />
+      </a>
+      <p>
+        <strong>170 · 真人橡皮人：港口老头脖子伸成潜望镜 15 秒</strong><br />
+        <sub>作者 <a href="https://x.com/lvalics">Valics Lehel @lvalics</a> · 15s · 真人卡通变形</sub>
+      </p>
+      <p>变形规则块定节拍，皮肤保持写实，只许身体破规矩。</p>
+      <p><a href="gallery/170-lvalics-rubber-man-harbour-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/lvalics/status/2137513164879040993">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/171-mayz1169-sea-dragon-oar-41s.md">
+        <img src="assets/gallery/171-mayz1169-sea-dragon-oar-41s-cover.jpg" alt="171 木桨少女单挑珊瑚海龙 41 秒" width="100%" />
+      </a>
+      <p>
+        <strong>171 · 木桨少女夕阳盐滩单挑珊瑚海龙 41 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Mayz1169">Kiki @Mayz1169</a> · 41s · 手绘日漫巨龙战</sub>
+      </p>
+      <p>先输三段再反击，青色裂纹代血，剪影帧打高潮。</p>
+      <p><a href="gallery/171-mayz1169-sea-dragon-oar-41s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Mayz1169/status/2137520122726318556">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2274,7 +2298,9 @@ feis-kling45-preview-prompt/
    ├── 166-aiwitholiviaa-underground-robot-fight-45s.md # 社区精选：Olivia 地下车站单挑机器人
    ├── 167-barneteth-koi-six-worlds-45s.md # 社区精选：Barnet 筷子追鲤鱼穿六个材料世界
    ├── 168-chigua8888ai-minotaur-comic-gutter-40s.md # 社区精选：阿肥AIGC 牛头人漫画留白战场
-   └── 169-itxsarmadd-puppy-guardians-ink-demon-35s.md # 社区精选：Sarmad Tahir 小狗守护者打墨妖
+   ├── 169-itxsarmadd-puppy-guardians-ink-demon-35s.md # 社区精选：Sarmad Tahir 小狗守护者打墨妖
+   ├── 170-lvalics-rubber-man-harbour-15s.md # 社区精选：Valics Lehel 真人橡皮人港口变形
+   └── 171-mayz1169-sea-dragon-oar-41s.md # 社区精选：Kiki 木桨少女单挑珊瑚海龙
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
