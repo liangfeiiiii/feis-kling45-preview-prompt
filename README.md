@@ -2252,6 +2252,39 @@
       <p><a href="gallery/186-vastxie-watercolor-paint-build-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/vastxie/status/2137730660798550290">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/187-imastudio-ai-ink-wukong-army-35s.md">
+        <img src="assets/gallery/187-imastudio-ai-ink-wukong-army-35s-cover.jpg" alt="187 水墨悟空一人打一军 35 秒" width="100%" />
+      </a>
+      <p>
+        <strong>187 · 水墨悟空一人打一军，镜头被动作拽着跑 35 秒</strong><br />
+        <sub>作者 <a href="https://x.com/ImaStudio_ai">Ima Studio @ImaStudio_ai</a> · 35s · 水墨格斗动画</sub>
+      </p>
+      <p>运镜规则先于分镜，水墨当速度线与遮挡转场。</p>
+      <p><a href="gallery/187-imastudio-ai-ink-wukong-army-35s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/ImaStudio_ai/status/2137736079667257702">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/188-noor-ul-ain43-opera-chalk-duel-45s.md">
+        <img src="assets/gallery/188-noor-ul-ain43-opera-chalk-duel-45s-cover.jpg" alt="188 指挥家对粉笔画家 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>188 · 指挥家对粉笔画家，歌剧院舞台斗法 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Noor_ul_ain43">Noor @Noor_ul_ain43</a> · 45s · 手绘舞台动画</sub>
+      </p>
+      <p>红乐谱对白粉笔，回合制斗法，画门离场收尾。</p>
+      <p><a href="gallery/188-noor-ul-ain43-opera-chalk-duel-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Noor_ul_ain43/status/2137738306880446605">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/189-chigua8888ai-kronos-ember-hole-30s.md">
+        <img src="assets/gallery/189-chigua8888ai-kronos-ember-hole-30s-cover.jpg" alt="189 巨人腹部圆洞框住日出 30 秒" width="100%" />
+      </a>
+      <p>
+        <strong>189 · 巨人腹部的圆洞，到了日出刚好框住她 30 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 30s · 手绘神话短片</sub>
+      </p>
+      <p>先写结尾，第 8 镜留洞，第 13 镜日光穿过去。</p>
+      <p><a href="gallery/189-chigua8888ai-kronos-ember-hole-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137746188556509483">原帖视频 ↗</a></p>
     </td>
   </tr>
 </table>
