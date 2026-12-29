@@ -2215,6 +2215,21 @@
       <p><a href="gallery/183-janmexico-thunder-girl-94s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2137662449310425486">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/184-chigua8888ai-mist-giant-bridge-20s.md">
+        <img src="assets/gallery/184-chigua8888ai-mist-giant-bridge-20s-cover.jpg" alt="184 桥头灯灭雾巨人睁眼 20 秒" width="100%" />
+      </a>
+      <p>
+        <strong>184 · 桥头的灯一灭，雾里睁开一双眼睛 20 秒</strong><br />
+        <sub>作者 <a href="https://x.com/chigua8888ai">阿肥AIGC @chigua8888ai</a> · 20s · 手绘动画短片</sub>
+      </p>
+      <p>5 图参考关联，石桥当尺子量雾巨人的体量。</p>
+      <p><a href="gallery/184-chigua8888ai-mist-giant-bridge-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137692459010543834">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+    </td>
+  </tr>
 </table>
 
 
@@ -2456,7 +2471,8 @@ feis-kling45-preview-prompt/
    ├── 180-primee32-leopard-dress-30s.md # 社区精选：Primee32 妻子要新裙子丈夫打豹子
    ├── 181-youralphamom-upside-down-umbrella-15s.md # 社区精选：Alpha Mom 倒伞接雨沙漠喝水
    ├── 182-ozuozuai99-summit-bento-45s.md # 社区精选：オズ 山顶便当樱桃朝日
-   └── 183-janmexico-thunder-girl-94s.md # 社区精选：Jan 雷电女孩骑神兽冲风暴
+   ├── 183-janmexico-thunder-girl-94s.md # 社区精选：Jan 雷电女孩骑神兽冲风暴
+   └── 184-chigua8888ai-mist-giant-bridge-20s.md # 社区精选：阿肥AIGC 桥头灯灭雾巨人睁眼
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
