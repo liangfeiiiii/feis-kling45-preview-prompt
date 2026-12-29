@@ -2228,6 +2228,30 @@
       <p><a href="gallery/184-chigua8888ai-mist-giant-bridge-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137692459010543834">原帖视频 ↗</a></p>
     </td>
     <td width="50%" align="left" valign="top">
+      <a href="gallery/185-sdof5257-wolf-king-mushroom-wig-48s.md">
+        <img src="assets/gallery/185-sdof5257-wolf-king-mushroom-wig-48s-cover.jpg" alt="185 妹妹拔掉狼王蘑菇假发 48 秒" width="100%" />
+      </a>
+      <p>
+        <strong>185 · 妹妹拔掉狼王的蘑菇假发，敲着光头问这蛋怎么还是热的 48 秒</strong><br />
+        <sub>作者 <a href="https://x.com/sdof5257">Hesdof @sdof5257</a> · 48s · 森林喜剧动画</sub>
+      </p>
+      <p>5 镜九字段结构化，0.4 秒静默拍，肿眼左右互换当笑点。</p>
+      <p><a href="gallery/185-sdof5257-wolf-king-mushroom-wig-48s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/sdof5257/status/2137730310611816458">原帖视频 ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/186-vastxie-watercolor-paint-build-20s.md">
+        <img src="assets/gallery/186-vastxie-watercolor-paint-build-20s-cover.jpg" alt="186 水彩颜料从靴子往上画人 20 秒" width="100%" />
+      </a>
+      <p>
+        <strong>186 · 水彩颜料从靴子往上把人画出来，Kling 对 MAGI-2.5 同词对比 20 秒</strong><br />
+        <sub>作者 <a href="https://x.com/vastxie">弎水 @vastxie</a> · 20s · 水彩成形动画</sub>
+      </p>
+      <p>颜料即建造材料，单图身份锁，材质分笔法自下而上生长。</p>
+      <p><a href="gallery/186-vastxie-watercolor-paint-build-20s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/vastxie/status/2137730660798550290">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
     </td>
   </tr>
 </table>
@@ -2472,7 +2496,9 @@ feis-kling45-preview-prompt/
    ├── 181-youralphamom-upside-down-umbrella-15s.md # 社区精选：Alpha Mom 倒伞接雨沙漠喝水
    ├── 182-ozuozuai99-summit-bento-45s.md # 社区精选：オズ 山顶便当樱桃朝日
    ├── 183-janmexico-thunder-girl-94s.md # 社区精选：Jan 雷电女孩骑神兽冲风暴
-   └── 184-chigua8888ai-mist-giant-bridge-20s.md # 社区精选：阿肥AIGC 桥头灯灭雾巨人睁眼
+   ├── 184-chigua8888ai-mist-giant-bridge-20s.md # 社区精选：阿肥AIGC 桥头灯灭雾巨人睁眼
+   ├── 185-sdof5257-wolf-king-mushroom-wig-48s.md # 社区精选：Hesdof 妹妹拔掉狼王蘑菇假发
+   └── 186-vastxie-watercolor-paint-build-20s.md # 社区精选：弎水 水彩颜料从靴子往上画人
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
