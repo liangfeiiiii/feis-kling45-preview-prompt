@@ -2287,6 +2287,30 @@
       <p><a href="gallery/189-chigua8888ai-kronos-ember-hole-30s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/chigua8888ai/status/2137746188556509483">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/190-fishtofu3-storm-train-duel-24s.md">
+        <img src="assets/gallery/190-fishtofu3-storm-train-duel-24s-cover.jpg" alt="190 暴雨列车双剑对决 24 秒" width="100%" />
+      </a>
+      <p>
+        <strong>190 · 暴雨蒸汽列车上，橙焰弯刀对青雷长剑 24 秒</strong><br />
+        <sub>作者 <a href="https://x.com/fishtofu3">赛博FishTofu @fishtofu3</a> · 24s · 二维手绘动作动画</sub>
+      </p>
+      <p>逐秒分镜每秒硬切，双色武器锁人，断链收尾。</p>
+      <p><a href="gallery/190-fishtofu3-storm-train-duel-24s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/fishtofu3/status/2137750983732269179">原帖视频 ↗</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/191-janmexico-night-workshop-clay-90s.md">
+        <img src="assets/gallery/191-janmexico-night-workshop-clay-90s-cover.jpg" alt="191 夜里的工作坊黏土短片 90 秒" width="100%" />
+      </a>
+      <p>
+        <strong>191 · 夜里的工作坊，三个破玩具去垃圾车救娃娃 90 秒</strong><br />
+        <sub>作者 <a href="https://x.com/janmexico">Jan @janmexico</a> · 90s · 黏土定格短片</sub>
+      </p>
+      <p>四格设定表首帧，玩具高度机位，一条红线串完救援段。</p>
+      <p><a href="gallery/191-janmexico-night-workshop-clay-90s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2137753022897770935">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2531,7 +2555,12 @@ feis-kling45-preview-prompt/
    ├── 183-janmexico-thunder-girl-94s.md # 社区精选：Jan 雷电女孩骑神兽冲风暴
    ├── 184-chigua8888ai-mist-giant-bridge-20s.md # 社区精选：阿肥AIGC 桥头灯灭雾巨人睁眼
    ├── 185-sdof5257-wolf-king-mushroom-wig-48s.md # 社区精选：Hesdof 妹妹拔掉狼王蘑菇假发
-   └── 186-vastxie-watercolor-paint-build-20s.md # 社区精选：弎水 水彩颜料从靴子往上画人
+   ├── 186-vastxie-watercolor-paint-build-20s.md # 社区精选：弎水 水彩颜料从靴子往上画人
+   ├── 187-imastudio-ai-ink-wukong-army-35s.md # 社区精选：Ima Studio 水墨悟空一人打一军
+   ├── 188-noor-ul-ain43-opera-chalk-duel-45s.md # 社区精选：Noor 指挥家对粉笔画家歌剧院斗法
+   ├── 189-chigua8888ai-kronos-ember-hole-30s.md # 社区精选：阿肥AIGC 巨人腹部圆洞框住日出
+   ├── 190-fishtofu3-storm-train-duel-24s.md # 社区精选：赛博FishTofu 暴雨列车橙焰弯刀对青雷长剑
+   └── 191-janmexico-night-workshop-clay-90s.md # 社区精选：Jan 夜里的工作坊黏土玩具救援
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
