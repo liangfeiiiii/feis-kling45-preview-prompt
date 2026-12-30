@@ -2311,6 +2311,19 @@
       <p><a href="gallery/191-janmexico-night-workshop-clay-90s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/janmexico/status/2137753022897770935">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/192-glitterpixely-2d-girl-carnival-fox-45s.md">
+        <img src="assets/gallery/192-glitterpixely-2d-girl-carnival-fox-45s-cover.jpg" alt="192 2D 女孩游乐场套圈 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>192 · 2D 女孩进真实游乐场，套圈赢下毛绒狐狸 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/GlitterPixely">Glitter Gal @GlitterPixely</a> · 45s · 2.5D 双介质分离</sub>
+      </p>
+      <p>只有女孩是平面手绘，其余全是 35mm 实拍，靠阳光、风和接触面连起来。</p>
+      <p><a href="gallery/192-glitterpixely-2d-girl-carnival-fox-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/GlitterPixely/status/2137915970224025950">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2560,7 +2573,8 @@ feis-kling45-preview-prompt/
    ├── 188-noor-ul-ain43-opera-chalk-duel-45s.md # 社区精选：Noor 指挥家对粉笔画家歌剧院斗法
    ├── 189-chigua8888ai-kronos-ember-hole-30s.md # 社区精选：阿肥AIGC 巨人腹部圆洞框住日出
    ├── 190-fishtofu3-storm-train-duel-24s.md # 社区精选：赛博FishTofu 暴雨列车橙焰弯刀对青雷长剑
-   └── 191-janmexico-night-workshop-clay-90s.md # 社区精选：Jan 夜里的工作坊黏土玩具救援
+   ├── 191-janmexico-night-workshop-clay-90s.md # 社区精选：Jan 夜里的工作坊黏土玩具救援
+   └── 192-glitterpixely-2d-girl-carnival-fox-45s.md # 社区精选：GlitterPixely 2D女孩进真实游乐场套圈
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
