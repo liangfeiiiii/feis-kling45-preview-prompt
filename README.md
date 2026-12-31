@@ -2324,6 +2324,19 @@
       <p><a href="gallery/192-glitterpixely-2d-girl-carnival-fox-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/GlitterPixely/status/2137915970224025950">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/193-primee32-grandma-patches-jeans-15s.md">
+        <img src="assets/gallery/193-primee32-grandma-patches-jeans-15s-cover.jpg" alt="193 奶奶补破洞牛仔裤 15 秒" width="100%" />
+      </a>
+      <p>
+        <strong>193 · 奶奶连夜把破洞牛仔裤全补上花布 15 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 15s · 代际误会喜剧</sub>
+      </p>
+      <p>破洞是时尚，奶奶看成穷：六个洞加领口，全缝上同一块小花布。</p>
+      <p><a href="gallery/193-primee32-grandma-patches-jeans-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2138354685530534133">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2574,7 +2587,8 @@ feis-kling45-preview-prompt/
    ├── 189-chigua8888ai-kronos-ember-hole-30s.md # 社区精选：阿肥AIGC 巨人腹部圆洞框住日出
    ├── 190-fishtofu3-storm-train-duel-24s.md # 社区精选：赛博FishTofu 暴雨列车橙焰弯刀对青雷长剑
    ├── 191-janmexico-night-workshop-clay-90s.md # 社区精选：Jan 夜里的工作坊黏土玩具救援
-   └── 192-glitterpixely-2d-girl-carnival-fox-45s.md # 社区精选：GlitterPixely 2D女孩进真实游乐场套圈
+   ├── 192-glitterpixely-2d-girl-carnival-fox-45s.md # 社区精选：GlitterPixely 2D女孩进真实游乐场套圈
+   └── 193-primee32-grandma-patches-jeans-15s.md # 社区精选：Primee32 奶奶补破洞牛仔裤
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
