@@ -2350,6 +2350,19 @@
       <p><a href="gallery/194-primee32-trash-bag-head-trick-13s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2138647750925303856">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/195-doctorwasif-time-gravity-collide-45s.md">
+        <img src="assets/gallery/195-doctorwasif-time-gravity-collide-45s-cover.jpg" alt="195 时间与重力相撞 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>195 · 时间与重力相撞：引力少女对时间剑士 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/doctorwasif">WasifAI @doctorwasif</a> · 45s · 双能力动漫对决</sub>
+      </p>
+      <p>1,173 字符短词撑满 45 秒：靛蓝重力对金色时间，废城黄昏打到对峙定格。</p>
+      <p><a href="gallery/195-doctorwasif-time-gravity-collide-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/doctorwasif/status/2138875862972067876">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2602,7 +2615,8 @@ feis-kling45-preview-prompt/
    ├── 191-janmexico-night-workshop-clay-90s.md # 社区精选：Jan 夜里的工作坊黏土玩具救援
    ├── 192-glitterpixely-2d-girl-carnival-fox-45s.md # 社区精选：GlitterPixely 2D女孩进真实游乐场套圈
    ├── 193-primee32-grandma-patches-jeans-15s.md # 社区精选：Primee32 奶奶补破洞牛仔裤
-   └── 194-primee32-trash-bag-head-trick-13s.md # 社区精选：Primee32 垃圾袋套头技巧
+   ├── 194-primee32-trash-bag-head-trick-13s.md # 社区精选：Primee32 垃圾袋套头技巧
+   └── 195-doctorwasif-time-gravity-collide-45s.md # 社区精选：WasifAI 时间与重力相撞
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
