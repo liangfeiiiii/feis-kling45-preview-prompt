@@ -2337,6 +2337,19 @@
       <p><a href="gallery/193-primee32-grandma-patches-jeans-15s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2138354685530534133">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/194-primee32-trash-bag-head-trick-13s.md">
+        <img src="assets/gallery/194-primee32-trash-bag-head-trick-13s-cover.jpg" alt="194 垃圾袋套头技巧 13 秒" width="100%" />
+      </a>
+      <p>
+        <strong>194 · 丈夫套不进垃圾袋，妻子把袋套他头上再扣垃圾桶 13 秒</strong><br />
+        <sub>作者 <a href="https://x.com/Primee32">Primee32 @Primee32</a> · 13s · 夫妻生活喜剧</sub>
+      </p>
+      <p>一镜到底的生活真招：袋套头、桶扣上、翻边取下，垃圾袋就套好了。</p>
+      <p><a href="gallery/194-primee32-trash-bag-head-trick-13s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/Primee32/status/2138647750925303856">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2588,7 +2601,8 @@ feis-kling45-preview-prompt/
    ├── 190-fishtofu3-storm-train-duel-24s.md # 社区精选：赛博FishTofu 暴雨列车橙焰弯刀对青雷长剑
    ├── 191-janmexico-night-workshop-clay-90s.md # 社区精选：Jan 夜里的工作坊黏土玩具救援
    ├── 192-glitterpixely-2d-girl-carnival-fox-45s.md # 社区精选：GlitterPixely 2D女孩进真实游乐场套圈
-   └── 193-primee32-grandma-patches-jeans-15s.md # 社区精选：Primee32 奶奶补破洞牛仔裤
+   ├── 193-primee32-grandma-patches-jeans-15s.md # 社区精选：Primee32 奶奶补破洞牛仔裤
+   └── 194-primee32-trash-bag-head-trick-13s.md # 社区精选：Primee32 垃圾袋套头技巧
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
