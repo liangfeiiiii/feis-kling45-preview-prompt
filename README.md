@@ -2363,6 +2363,19 @@
       <p><a href="gallery/195-doctorwasif-time-gravity-collide-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/doctorwasif/status/2138875862972067876">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/196-aiwithsynthia-chicken-soup-cart-newyear-45s.md">
+        <img src="assets/gallery/196-aiwithsynthia-chicken-soup-cart-newyear-45s-cover.jpg" alt="196 一碗鸡汤点亮跨年夜 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>196 · 一碗鸡汤点亮跨年夜：Hana 的雪夜汤车 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/AIwithSynthia">Synthia @AIwithSynthia</a> · 45s · 3D 动画跨年短片</sub>
+      </p>
+      <p>1,306 字符八段拍点：递给雪精灵一碗热汤，整条雪夜灯笼街被金光点亮。</p>
+      <p><a href="gallery/196-aiwithsynthia-chicken-soup-cart-newyear-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/AIwithSynthia/status/2138876130866377085">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2616,7 +2629,8 @@ feis-kling45-preview-prompt/
    ├── 192-glitterpixely-2d-girl-carnival-fox-45s.md # 社区精选：GlitterPixely 2D女孩进真实游乐场套圈
    ├── 193-primee32-grandma-patches-jeans-15s.md # 社区精选：Primee32 奶奶补破洞牛仔裤
    ├── 194-primee32-trash-bag-head-trick-13s.md # 社区精选：Primee32 垃圾袋套头技巧
-   └── 195-doctorwasif-time-gravity-collide-45s.md # 社区精选：WasifAI 时间与重力相撞
+   ├── 195-doctorwasif-time-gravity-collide-45s.md # 社区精选：WasifAI 时间与重力相撞
+   └── 196-aiwithsynthia-chicken-soup-cart-newyear-45s.md # 社区精选：Synthia 一碗鸡汤点亮跨年夜
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
