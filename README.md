@@ -2376,6 +2376,19 @@
       <p><a href="gallery/196-aiwithsynthia-chicken-soup-cart-newyear-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/AIwithSynthia/status/2138876130866377085">原帖视频 ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
+      <a href="gallery/197-aiwithsynthia-snow-town-couple-date-45s.md">
+        <img src="assets/gallery/197-aiwithsynthia-snow-town-couple-date-45s-cover.jpg" alt="197 雪镇情侣冬日约会 45 秒" width="100%" />
+      </a>
+      <p>
+        <strong>197 · 雪镇情侣冬日约会：红玫瑰、热可可与山顶烟花 45 秒</strong><br />
+        <sub>作者 <a href="https://x.com/AIwithSynthia">Synthia @AIwithSynthia</a> · 45s · 3D 动画浪漫短片</sub>
+      </p>
+      <p>803 字符五段拍点：雪覆日本小镇里送玫瑰、喝热可可、打雪仗，山顶相拥看烟花。</p>
+      <p><a href="gallery/197-aiwithsynthia-snow-town-couple-date-45s.md">查看拆解与提示词 ↗</a> &nbsp;·&nbsp; <a href="https://x.com/AIwithSynthia/status/2139244960402767901">原帖视频 ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 
@@ -2630,7 +2643,8 @@ feis-kling45-preview-prompt/
    ├── 193-primee32-grandma-patches-jeans-15s.md # 社区精选：Primee32 奶奶补破洞牛仔裤
    ├── 194-primee32-trash-bag-head-trick-13s.md # 社区精选：Primee32 垃圾袋套头技巧
    ├── 195-doctorwasif-time-gravity-collide-45s.md # 社区精选：WasifAI 时间与重力相撞
-   └── 196-aiwithsynthia-chicken-soup-cart-newyear-45s.md # 社区精选：Synthia 一碗鸡汤点亮跨年夜
+   ├── 196-aiwithsynthia-chicken-soup-cart-newyear-45s.md # 社区精选：Synthia 一碗鸡汤点亮跨年夜
+   └── 197-aiwithsynthia-snow-town-couple-date-45s.md # 社区精选：Synthia 雪镇情侣冬日约会
 ├── references/
 │   ├── model-architecture-and-guide.md          # 模型深度理解、4段式架构、15项检查清单与排错手册
 │   ├── camera-motion-audio-vocab.md             # 去否定词正向替代对照表、运镜、物理惯性与音频词典
